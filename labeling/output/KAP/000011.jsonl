@@ -1,0 +1,39 @@
+{"n": "n01", "label": "positive", "confidence": "high", "reason": "cash dividend proposal gross 14.25 TL/share, ~5bn TL total", "record_id": "kap:1113040", "company": "FROTO"}
+{"n": "n02", "label": "positive", "confidence": "medium", "reason": "wind plant capacity raised 24 to 27.6 MW, new licence; small", "record_id": "kap:1113058", "company": "AYEN"}
+{"n": "n03", "label": "positive", "confidence": "high", "reason": "January passengers up 56%, capacity up 39%, load factor 80.7%", "record_id": "kap:1113081", "company": "THYAO"}
+{"n": "n04", "label": "neutral", "confidence": "medium", "reason": "10M TL earthquake donation, small relative to size", "record_id": "kap:1113082", "company": "SELEC"}
+{"n": "n05", "label": "neutral", "confidence": "high", "reason": "1.5M TL earthquake donation, negligible", "record_id": "kap:1113099", "company": "EGGUB"}
+{"n": "n06", "label": "positive", "confidence": "high", "reason": "65M TL share buyback program announced", "record_id": "kap:1113107", "company": "KATMR"}
+{"n": "n07", "label": "positive", "confidence": "high", "reason": "buyback limits increased, 2.25bn TL max", "record_id": "kap:1113141", "company": "HALKB"}
+{"n": "n08", "label": "negative", "confidence": "high", "reason": "Bucharest bus tender win reversed by appeal; re-evaluation ordered", "record_id": "kap:1113144", "company": "KARSN"}
+{"n": "n09", "label": "neutral", "confidence": "high", "reason": "routine executive reshuffle", "record_id": "kap:1113149", "company": "KORDS"}
+{"n": "n10", "label": "positive", "confidence": "high", "reason": "buyback limit raised to 1bn TL for price stability", "record_id": "kap:1113181", "company": "VAKBN"}
+{"n": "n11", "label": "positive", "confidence": "high", "reason": "new ~54M USD export contract", "record_id": "kap:1113215", "company": "OTKAR"}
+{"n": "n12", "label": "neutral", "confidence": "medium", "reason": "600% bonus issue from internal sources, no value change", "record_id": "kap:1113216", "company": "TUPRS"}
+{"n": "n13", "label": "positive", "confidence": "high", "reason": "2022 net profit up 475% to 24bn TL", "record_id": "kap:1113217", "company": "VAKBN"}
+{"n": "n14", "label": "neutral", "confidence": "high", "reason": "intermediary notice on tender offer for another company", "record_id": "kap:1113223", "company": "ISMEN"}
+{"n": "n15", "label": "positive", "confidence": "high", "reason": "buyback up to 500M TL, 11M shares", "record_id": "kap:1113226", "company": "ISMEN"}
+{"n": "n16", "label": "negative", "confidence": "medium", "reason": "no dividend proposed despite 1.2bn TL profit", "record_id": "kap:1113229", "company": "OTKAR"}
+{"n": "n17", "label": "neutral", "confidence": "medium", "reason": "400% bonus issue from internal reserves", "record_id": "kap:1113234", "company": "OTKAR"}
+{"n": "n18", "label": "positive", "confidence": "high", "reason": "buyback fund up to 2bn TL started", "record_id": "kap:1113256", "company": "EREGL"}
+{"n": "n19", "label": "positive", "confidence": "high", "reason": "2022 net profit up 306%, revenue up 235%", "record_id": "kap:1113258", "company": "TAVHL"}
+{"n": "n20", "label": "neutral", "confidence": "high", "reason": "notice that financials were published; figures reported separately", "record_id": "kap:1113262", "company": "TAVHL"}
+{"n": "n21", "label": "positive", "confidence": "high", "reason": "9bn TL buyback program over 3 years", "record_id": "kap:1113265", "company": "THYAO"}
+{"n": "n22", "label": "positive", "confidence": "high", "reason": "buyback up to 3bn TL, 330M shares", "record_id": "kap:1113266", "company": "ISCTR"}
+{"n": "n23", "label": "positive", "confidence": "medium", "reason": "2025 guidance raised; 2023 targets given, unreadable in parts", "record_id": "kap:1113271", "company": "TAVHL"}
+{"n": "n24", "label": "negative", "confidence": "medium", "reason": "no dividend due to heavy investment and funding costs", "record_id": "kap:1113274", "company": "TAVHL"}
+{"n": "n25", "label": "neutral", "confidence": "medium", "reason": "Lagos tender process ongoing, no new development", "record_id": "kap:1113275", "company": "TAVHL"}
+{"n": "n26", "label": "negative", "confidence": "high", "reason": "~250 stores permanently closed, warehouse damage from quake", "record_id": "kap:1113277", "company": "BIMAS"}
+{"n": "n27", "label": "positive", "confidence": "high", "reason": "buyback up to 500M TL approved", "record_id": "kap:1113305", "company": "SASA"}
+{"n": "n28", "label": "neutral", "confidence": "high", "reason": "no damage to facilities, operations continue", "record_id": "kap:1113320", "company": "GLYHO"}
+{"n": "n29", "label": "negative", "confidence": "medium", "reason": "66 of 228 quake-region stores unusable, though insured", "record_id": "kap:1113328", "company": "MGROS"}
+{"n": "n30", "label": "positive", "confidence": "medium", "reason": "buyback of 65M TL re-announced in new template", "record_id": "kap:1113478", "company": "KATMR"}
+{"n": "n31", "label": "neutral", "confidence": "high", "reason": "100k USD quake donation, negligible", "record_id": "kap:1113487", "company": "GOODY"}
+{"n": "n32", "label": "neutral", "confidence": "medium", "reason": "routine monthly investor bulletin", "record_id": "kap:1113494", "company": "TAVHL"}
+{"n": "n33", "label": "negative", "confidence": "medium", "reason": "32 outlets closed, ~4.3% of Turkey sales hit for 2 months", "record_id": "kap:1113495", "company": "MAVI"}
+{"n": "n34", "label": "neutral", "confidence": "high", "reason": "tiny board member share purchase, 27k shares", "record_id": "kap:1113504", "company": "TAVHL"}
+{"n": "n35", "label": "positive", "confidence": "high", "reason": "buyback limit doubled to 600M TL", "record_id": "kap:1113505", "company": "TURSG"}
+{"n": "n36", "label": "neutral", "confidence": "medium", "reason": "quake impact limited; 2023 plan unchanged", "record_id": "kap:1113513", "company": "ENJSA"}
+{"n": "n37", "label": "neutral", "confidence": "medium", "reason": "intra-group merger completed; TCI fully consolidated", "record_id": "kap:1113525", "company": "THYAO"}
+{"n": "n38", "label": "neutral", "confidence": "high", "reason": "1.5M TL quake donation, negligible", "record_id": "kap:1113547", "company": "CEMTS"}
+{"n": "n39", "label": "neutral", "confidence": "medium", "reason": "55M TL quake donation, small relative to size", "record_id": "kap:1113552", "company": "ISMEN"}

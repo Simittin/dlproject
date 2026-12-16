@@ -1,0 +1,40 @@
+{"n": "n01", "label": "positive", "confidence": "high", "reason": "Revenue +92%, net profit +16% for 2022", "record_id": "kap:1123136", "company": "DEVA"}
+{"n": "n02", "label": "positive", "confidence": "medium", "reason": "Cash dividend proposal, though small (~2% of profit)", "record_id": "kap:1123146", "company": "DEVA"}
+{"n": "n03", "label": "negative", "confidence": "medium", "reason": "ArcelorMittal sold ~6.76M nominal shares, stake down to 4.88%", "record_id": "kap:1123248", "company": "EREGL"}
+{"n": "n04", "label": "neutral", "confidence": "high", "reason": "Routine monthly investor bulletin", "record_id": "kap:1123394", "company": "TAVHL"}
+{"n": "n05", "label": "neutral", "confidence": "high", "reason": "Small 25,000 nominal share purchase by major shareholder", "record_id": "kap:1123414", "company": "AKSA"}
+{"n": "n06", "label": "positive", "confidence": "medium", "reason": "2023 guidance projects growth across most segments", "record_id": "kap:1123451", "company": "GLYHO"}
+{"n": "n07", "label": "neutral", "confidence": "medium", "reason": "Routine renewal of existing EUR 75M EBRD loan", "record_id": "kap:1123464", "company": "ULKER"}
+{"n": "n08", "label": "neutral", "confidence": "high", "reason": "Clarification of financial statement footnote wording", "record_id": "kap:1123498", "company": "DEVA"}
+{"n": "n09", "label": "neutral", "confidence": "medium", "reason": "Routine tender announcement for revenue-sharing project", "record_id": "kap:1123548", "company": "EKGYO"}
+{"n": "n10", "label": "positive", "confidence": "medium", "reason": "Ongoing share buyback program transactions", "record_id": "kap:1123621", "company": "ALBRK"}
+{"n": "n11", "label": "neutral", "confidence": "high", "reason": "Start of routine collective bargaining talks", "record_id": "kap:1123626", "company": "YKBNK"}
+{"n": "n12", "label": "neutral", "confidence": "medium", "reason": "Intra-group capital increase in subsidiary", "record_id": "kap:1123654", "company": "ALARK"}
+{"n": "n13", "label": "neutral", "confidence": "medium", "reason": "Signed contract with Fitch for credit rating; no rating yet", "record_id": "kap:1123657", "company": "ALBRK"}
+{"n": "n14", "label": "positive", "confidence": "medium", "reason": "Daily share buyback by the company", "record_id": "kap:1123702", "company": "SAHOL"}
+{"n": "n15", "label": "neutral", "confidence": "high", "reason": "Independent board member's death; routine replacement", "record_id": "kap:1123733", "company": "ALGYO"}
+{"n": "n16", "label": "positive", "confidence": "high", "reason": "Net profit up from 39M to 2.35B TL, revenue +429%", "record_id": "kap:1123771", "company": "ODAS"}
+{"n": "n17", "label": "negative", "confidence": "medium", "reason": "No dividend despite ~1B TL profit approved at AGM", "record_id": "kap:1123853", "company": "OTKAR"}
+{"n": "n18", "label": "positive", "confidence": "medium", "reason": "Additional 220M USD securitization, total reaches 2B USD", "record_id": "kap:1123871", "company": "VAKBN"}
+{"n": "n19", "label": "positive", "confidence": "high", "reason": "Net profit up 13x to 1.59B TL, revenue +331%", "record_id": "kap:1123988", "company": "AYEN"}
+{"n": "n20", "label": "positive", "confidence": "high", "reason": "Dividend of ~272M TL proposed after strong profit", "record_id": "kap:1123999", "company": "AYEN"}
+{"n": "n21", "label": "positive", "confidence": "high", "reason": "Net profit +178%, revenue +109% for 2022", "record_id": "kap:1124000", "company": "BIMAS"}
+{"n": "n22", "label": "positive", "confidence": "medium", "reason": "2023 guidance: 75% sales growth, EBITDA margin 7-7.5%", "record_id": "kap:1124003", "company": "BIMAS"}
+{"n": "n23", "label": "neutral", "confidence": "high", "reason": "Routine independent board candidate nomination", "record_id": "kap:1124011", "company": "AYEN"}
+{"n": "n24", "label": "positive", "confidence": "medium", "reason": "Revenue +210%, operating profit +227%, loss narrowed 26%", "record_id": "kap:1124051", "company": "BTCIM"}
+{"n": "n25", "label": "positive", "confidence": "high", "reason": "Net profit +191% to 642M TL, revenue +243%", "record_id": "kap:1124058", "company": "GESAN"}
+{"n": "n26", "label": "positive", "confidence": "medium", "reason": "Ongoing share buyback, small daily amount", "record_id": "kap:1124146", "company": "MPARK"}
+{"n": "n27", "label": "neutral", "confidence": "high", "reason": "Technical update of existing buyback disclosure format", "record_id": "kap:1124296", "company": "KCHOL"}
+{"n": "n28", "label": "neutral", "confidence": "medium", "reason": "Small 1M nominal share purchase by Efes Holding", "record_id": "kap:1124301", "company": "SISE"}
+{"n": "n29", "label": "neutral", "confidence": "medium", "reason": "Small 250,000 nominal share purchase by controlling shareholder", "record_id": "kap:1124302", "company": "GLYHO"}
+{"n": "n30", "label": "neutral", "confidence": "high", "reason": "Technical update of existing buyback disclosure format", "record_id": "kap:1124305", "company": "ARCLK"}
+{"n": "n31", "label": "neutral", "confidence": "high", "reason": "Technical update of existing buyback disclosure format", "record_id": "kap:1124306", "company": "YKBNK"}
+{"n": "n32", "label": "positive", "confidence": "high", "reason": "New 18.9M USD international defense sales contract", "record_id": "kap:1124346", "company": "ASELS"}
+{"n": "n33", "label": "neutral", "confidence": "medium", "reason": "Third-party proxy solicitation for general assembly", "record_id": "kap:1124406", "company": "TKFEN"}
+{"n": "n34", "label": "positive", "confidence": "medium", "reason": "Rights issue approved, 65% capital increase at par, backstopped", "record_id": "kap:1124463", "company": "KATMR"}
+{"n": "n35", "label": "positive", "confidence": "medium", "reason": "Feb passengers +27%, load factor 85.9% vs 81.7%", "record_id": "kap:1124620", "company": "PGSUS"}
+{"n": "n36", "label": "positive", "confidence": "medium", "reason": "1200% bonus share issue approved by board", "record_id": "kap:1124634", "company": "MIATK"}
+{"n": "n37", "label": "positive", "confidence": "medium", "reason": "Bonus share issue SPK application, bonus capital increase", "record_id": "kap:1124638", "company": "TUPRS"}
+{"n": "n38", "label": "positive", "confidence": "high", "reason": "3B TL cash dividend approved, 600% gross", "record_id": "kap:1124639", "company": "TOASO"}
+{"n": "n39", "label": "neutral", "confidence": "high", "reason": "Routine independent board member nominations", "record_id": "kap:1124656", "company": "ULKER"}
+{"n": "n40", "label": "neutral", "confidence": "low", "reason": "Text cut off; treasury share disposal details missing", "record_id": "kap:1124658", "company": "ENKAI"}

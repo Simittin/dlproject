@@ -1,0 +1,40 @@
+{"n": "n01", "label": "positive", "confidence": "medium", "reason": "daily buyback by Sabanci Holding, small volume", "record_id": "kap:1099735", "company": "SAHOL"}
+{"n": "n02", "label": "neutral", "confidence": "high", "reason": "routine annual lease contract disclosure", "record_id": "kap:1099764", "company": "ALGYO"}
+{"n": "n03", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1099766", "company": "MPARK"}
+{"n": "n04", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1099769", "company": "TURSG"}
+{"n": "n05", "label": "negative", "confidence": "medium", "reason": "65% rights issue dilutes; funds defense projects, debt", "record_id": "kap:1100113", "company": "KATMR"}
+{"n": "n06", "label": "neutral", "confidence": "medium", "reason": "Karel rights issue leftover shares; DOHOL only indirect", "record_id": "kap:1100340", "company": "DOHOL"}
+{"n": "n07", "label": "positive", "confidence": "low", "reason": "headcount up 32% on Renault Megane production start", "record_id": "kap:1100400", "company": "KARSN"}
+{"n": "n08", "label": "positive", "confidence": "medium", "reason": "daily buyback, 1.93M nominal shares", "record_id": "kap:1100525", "company": "SAHOL"}
+{"n": "n09", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1100528", "company": "ALARK"}
+{"n": "n10", "label": "positive", "confidence": "medium", "reason": "investor lawsuit against company dismissed by court", "record_id": "kap:1100530", "company": "KCHOL"}
+{"n": "n11", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1100582", "company": "TURSG"}
+{"n": "n12", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1100583", "company": "MPARK"}
+{"n": "n13", "label": "neutral", "confidence": "high", "reason": "setup of small EV charging subsidiary in Portugal", "record_id": "kap:1100662", "company": "ZOREN"}
+{"n": "n14", "label": "neutral", "confidence": "medium", "reason": "routine tender announcement for a land revenue-share project", "record_id": "kap:1100678", "company": "EKGYO"}
+{"n": "n15", "label": "neutral", "confidence": "high", "reason": "setup of small EV charging subsidiary in Czechia", "record_id": "kap:1100704", "company": "ZOREN"}
+{"n": "n16", "label": "neutral", "confidence": "medium", "reason": "routine monthly investor bulletin with sector data", "record_id": "kap:1101129", "company": "TAVHL"}
+{"n": "n17", "label": "positive", "confidence": "high", "reason": "new 872K USD transformer export order", "record_id": "kap:1101225", "company": "GESAN"}
+{"n": "n18", "label": "positive", "confidence": "high", "reason": "new 600K USD rooftop solar contract", "record_id": "kap:1101227", "company": "GESAN"}
+{"n": "n19", "label": "positive", "confidence": "medium", "reason": "daily buyback, 620K nominal shares", "record_id": "kap:1101491", "company": "SAHOL"}
+{"n": "n20", "label": "positive", "confidence": "medium", "reason": "Dec traffic up 31% y/y; 2022 passengers up 34%", "record_id": "kap:1101542", "company": "PGSUS"}
+{"n": "n21", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, 604K shares", "record_id": "kap:1101559", "company": "SISE"}
+{"n": "n22", "label": "negative", "confidence": "medium", "reason": "partial sale of treasury shares, 0.32% of capital", "record_id": "kap:1101581", "company": "EKGYO"}
+{"n": "n23", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1101583", "company": "MPARK"}
+{"n": "n24", "label": "neutral", "confidence": "medium", "reason": "bank denies rumors about mall sale; no loss claimed", "record_id": "kap:1101589", "company": "HALKB"}
+{"n": "n25", "label": "neutral", "confidence": "high", "reason": "routine independent board member appointment", "record_id": "kap:1101676", "company": "EGEEN"}
+{"n": "n26", "label": "positive", "confidence": "low", "reason": "GPH strategic review seeking partnerships for value creation", "record_id": "kap:1101757", "company": "GLYHO"}
+{"n": "n27", "label": "positive", "confidence": "high", "reason": "new 74.6M USD export defense contract", "record_id": "kap:1101797", "company": "ASELS"}
+{"n": "n28", "label": "positive", "confidence": "medium", "reason": "ranked 2nd exporter in region; exports up 21%", "record_id": "kap:1101862", "company": "JANTS"}
+{"n": "n29", "label": "positive", "confidence": "high", "reason": "2022 gross premiums up 114% to 25.2B TL", "record_id": "kap:1101984", "company": "TURSG"}
+{"n": "n30", "label": "neutral", "confidence": "high", "reason": "routine annual sales and lease totals disclosure", "record_id": "kap:1101985", "company": "ISGYO"}
+{"n": "n31", "label": "neutral", "confidence": "medium", "reason": "exploring hydro plant operating rights transfer; not material", "record_id": "kap:1101990", "company": "BTCIM"}
+{"n": "n32", "label": "positive", "confidence": "medium", "reason": "closing of deal, loan maturity extended, FX risk reduced", "record_id": "kap:1102253", "company": "ZOREN"}
+{"n": "n33", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1102287", "company": "MPARK"}
+{"n": "n34", "label": "positive", "confidence": "high", "reason": "new 1.7B TL investment incentive certificate with tax benefits", "record_id": "kap:1102291", "company": "TUKAS"}
+{"n": "n35", "label": "positive", "confidence": "medium", "reason": "pre-licence application for 827.5 MW storage-backed plants", "record_id": "kap:1102342", "company": "ALARK"}
+{"n": "n36", "label": "negative", "confidence": "medium", "reason": "EPDK may apply retroactive support charge; fine risk", "record_id": "kap:1102343", "company": "CANTE"}
+{"n": "n37", "label": "negative", "confidence": "medium", "reason": "EPDK may apply retroactive support charge; fine risk", "record_id": "kap:1102343", "company": "ODAS"}
+{"n": "n38", "label": "neutral", "confidence": "high", "reason": "routine independent board member appointment", "record_id": "kap:1102394", "company": "TUPRS"}
+{"n": "n39", "label": "negative", "confidence": "low", "reason": "controlling shareholder sold 12.34% stake, no control change", "record_id": "kap:1102397", "company": "ZOREN"}
+{"n": "n40", "label": "neutral", "confidence": "medium", "reason": "no repayment instruction or investigation received", "record_id": "kap:1102399", "company": "AKSEN"}

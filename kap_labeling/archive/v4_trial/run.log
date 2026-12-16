@@ -1,2 +1,0 @@
-{"time": "2026-12-15T01:39:56", "batch": "KAP/000002", "status": "done", "items": 40, "secs": 20.1, "attempt": 1, "model": "claude-sonnet-5-5", "rules": "dd8c467c", "input_tokens": 2, "cache_read": 0, "cache_write": 43920, "output_tokens": 2774, "cost_usd": 0.2073388}
-{"time": "2026-12-15T01:39:57", "batch": "KAP/000001", "status": "done", "items": 40, "secs": 21.2, "attempt": 1, "model": "claude-sonnet-5-5", "rules": "dd8c467c", "input_tokens": 2, "cache_read": 6056, "cache_write": 29451, "output_tokens": 2776, "cost_usd": 0.14907250000000002}

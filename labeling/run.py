@@ -1,14 +1,12 @@
-"""Label the batches with Claude Code in headless mode, one fresh session per batch.
+"""Label (item, company) batches with Claude Code in headless mode, one fresh session per batch.
 
-  python run.py input/KAP --max-batches 2     # short trial
-  python run.py input/KAP --parallel 2        # main run
+  python labeling/run.py input/KAP --max-batches 2     # short trial
+  python labeling/run.py input/KAP --parallel 2        # main run
 
-Port of FinTreX llm-etiket calistir.py with English identifiers. Each batch: `claude -p` with KURALLAR.md
-as the whole system prompt, no tools, no MCP, the batch on stdin. The task line and the retry message
-are the FinTreX Turkish strings verbatim, so the model gets exactly the same prompt as for the news. The answer is validated (every item once, schema,
-only the 95 codes); a failed answer is retried with the errors shown, a usage limit is waited out.
-Finished batches are skipped, so the script can be stopped (Ctrl+C or a file named STOP in this folder)
-and started again at any time.
+Each batch: `claude -p` with PROMPT.md as the whole system prompt, no tools, no MCP, the batch on stdin.
+The answer is validated (every item once, schema); an invalid answer is retried with the errors shown,
+a usage limit is waited out. Finished batches are skipped, so the script can be stopped (Ctrl+C or a
+file named STOP in labeling/) and started again at any time.
 """
 import argparse
 import json
@@ -23,11 +21,11 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent / "tools"))
-from common import OUTPUT, ROOT, RULES, rules_version, validate  # noqa: E402
+from common import OUTPUT, PROMPT, ROOT, prompt_version, validate  # noqa: E402
 
-TASK = ("Standart girdideki haberleri sistem istemindeki kurallara göre etiketle. "
-        "Her haber için tek satır JSON yaz, başka hiçbir şey yazma.")
-RETRY = "\n\nÖNCEKİ DENEMEN REDDEDİLDİ, şu hataları düzelt ve TÜM haberleri yeniden yaz:\n- "
+TASK = ("Label the items on standard input according to the instructions in the system prompt. "
+        "Write one JSON line per item and nothing else.")
+RETRY = "\n\nYOUR PREVIOUS ANSWER WAS REJECTED. Fix these errors and write ALL items again:\n- "
 LIMIT_HINTS = ("usage limit", "limit reached", "hit your limit", "rate limit", "rate_limit", "overloaded",
                "resets", "429", "529")
 LOG = ROOT / "run.log"
@@ -53,9 +51,9 @@ def should_stop():
 
 
 def call(args, exe, batch_text, extra=""):
-    cmd = [exe, "-p", TASK + extra, "--system-prompt-file", str(RULES), "--tools", "", "--strict-mcp-config",
+    cmd = [exe, "-p", TASK + extra, "--system-prompt-file", str(PROMPT), "--tools", "", "--strict-mcp-config",
            "--model", args.model, "--output-format", "json", "--no-session-persistence"]
-    with tempfile.TemporaryDirectory(prefix="kap-label-") as empty:  # empty cwd: no CLAUDE.md picked up
+    with tempfile.TemporaryDirectory(prefix="label-") as empty:  # empty cwd: no CLAUDE.md picked up
         p = subprocess.run(cmd, input=batch_text.encode("utf-8"), capture_output=True, cwd=empty,
                            timeout=args.timeout)
     out = p.stdout.decode("utf-8", "replace")
@@ -84,8 +82,7 @@ def process_batch(args, exe, md):
             code, js, out, err = -1, None, "", "timeout"
         secs = round(time.time() - t0, 1)
         answer = (js or {}).get("result") or ""
-        failed = code != 0 or js is None or js.get("is_error")
-        if failed:
+        if code != 0 or js is None or js.get("is_error"):
             raw = (answer + " " + out[-500:] + " " + err[-500:]).lower()
             if any(k in raw for k in LIMIT_HINTS):
                 write_log(batch=f"{batch_set}/{md.stem}", status="waiting_for_limit", secs=secs,
@@ -105,17 +102,18 @@ def process_batch(args, exe, md):
             time.sleep(30)
             continue
         records, errors = validate(answer, expected)
-        usage = js.get("usage") or {}
         if not errors:
             target.parent.mkdir(parents=True, exist_ok=True)
-            rid = {i["n"]: i["record_id"] for i in index}
-            lines = [json.dumps({**r, "record_id": rid[r["n"]]}, ensure_ascii=False)
+            by_n = {i["n"]: i for i in index}
+            lines = [json.dumps({**r, "record_id": by_n[r["n"]]["record_id"], "company": by_n[r["n"]]["company"]},
+                                ensure_ascii=False)
                      for r in sorted(records, key=lambda r: expected.index(r["n"]))]
             tmp = target.with_suffix(".tmp")
             tmp.write_text("\n".join(lines) + "\n", encoding="utf-8")
             tmp.replace(target)
+            usage = js.get("usage") or {}
             write_log(batch=f"{batch_set}/{md.stem}", status="done", items=len(expected), secs=secs,
-                      attempt=attempt + 1, model=args.model, rules=rules_version(),
+                      attempt=attempt + 1, model=args.model, prompt=prompt_version(),
                       input_tokens=usage.get("input_tokens"), cache_read=usage.get("cache_read_input_tokens"),
                       cache_write=usage.get("cache_creation_input_tokens"), output_tokens=usage.get("output_tokens"),
                       cost_usd=js.get("total_cost_usd"))
@@ -137,8 +135,8 @@ def process_batch(args, exe, md):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("folders", nargs="+", help="e.g. input/KAP")
-    ap.add_argument("--model", default="claude-sonnet-5-5", help="same model as the FinTreX news labels; keep it")
+    ap.add_argument("folders", nargs="+", help="batch folders under labeling/, e.g. input/KAP")
+    ap.add_argument("--model", default="claude-sonnet-5-5", help="keep one model for the whole dataset")
     ap.add_argument("--parallel", type=int, default=1, help="batches at the same time")
     ap.add_argument("--wait", type=int, default=900, help="seconds to wait when the usage limit is hit")
     ap.add_argument("--attempts", type=int, default=3, help="max attempts on invalid output")
@@ -154,7 +152,7 @@ def main():
                  and not (OUTPUT / folder.name / (md.stem + ".error.txt")).exists()]
     if args.max_batches:
         jobs = jobs[:args.max_batches]
-    print(f"{len(jobs)} batches pending, model={args.model}, parallel={args.parallel}, rules={rules_version()}",
+    print(f"{len(jobs)} batches pending, model={args.model}, parallel={args.parallel}, prompt={prompt_version()}",
           flush=True)
     counts = {}
     with ThreadPoolExecutor(args.parallel) as pool:

@@ -1,0 +1,40 @@
+{"n": "n01", "label": "neutral", "confidence": "high", "reason": "routine independent board candidate SPK opinion", "record_id": "kap:1110887", "company": "KCHOL"}
+{"n": "n02", "label": "positive", "confidence": "high", "reason": "buyback fund revised up to 600M TL, 60M shares", "record_id": "kap:1110889", "company": "TURSG"}
+{"n": "n03", "label": "positive", "confidence": "medium", "reason": "ongoing buyback purchases of 3M shares", "record_id": "kap:1110891", "company": "SISE"}
+{"n": "n04", "label": "positive", "confidence": "medium", "reason": "ongoing buyback, 200k shares bought", "record_id": "kap:1110903", "company": "BIMAS"}
+{"n": "n05", "label": "positive", "confidence": "high", "reason": "2022 net profit up 355% to 61.6B TL", "record_id": "kap:1110914", "company": "ISCTR"}
+{"n": "n06", "label": "positive", "confidence": "medium", "reason": "ongoing small buyback purchases", "record_id": "kap:1110963", "company": "MPARK"}
+{"n": "n07", "label": "neutral", "confidence": "high", "reason": "routine board representative changes", "record_id": "kap:1110964", "company": "HEKTS"}
+{"n": "n08", "label": "positive", "confidence": "high", "reason": "new 500M TL share buyback program", "record_id": "kap:1111057", "company": "TTKOM"}
+{"n": "n09", "label": "positive", "confidence": "high", "reason": "buyback fund raised to 1.25B TL", "record_id": "kap:1111068", "company": "TCELL"}
+{"n": "n10", "label": "neutral", "confidence": "high", "reason": "small 1M TL earthquake donation", "record_id": "kap:1111407", "company": "KATMR"}
+{"n": "n11", "label": "neutral", "confidence": "medium", "reason": "no earthquake damage found at facilities", "record_id": "kap:1111429", "company": "ZOREN"}
+{"n": "n12", "label": "neutral", "confidence": "high", "reason": "routine investor relations appointment", "record_id": "kap:1111490", "company": "GUBRF"}
+{"n": "n13", "label": "positive", "confidence": "high", "reason": "buyback limits raised to 2.25B TL", "record_id": "kap:1111518", "company": "HALKB"}
+{"n": "n14", "label": "positive", "confidence": "medium", "reason": "wind plant capacity raised 20 to 26 MW with licence", "record_id": "kap:1111533", "company": "AYEN"}
+{"n": "n15", "label": "neutral", "confidence": "medium", "reason": "small 588k USD order, minor for Aselsan", "record_id": "kap:1111540", "company": "ASELS"}
+{"n": "n16", "label": "neutral", "confidence": "medium", "reason": "CFO departure, routine management change", "record_id": "kap:1111546", "company": "TCELL"}
+{"n": "n17", "label": "positive", "confidence": "high", "reason": "2022 net profit up 1074% to 41B TL", "record_id": "kap:1111634", "company": "TUPRS"}
+{"n": "n18", "label": "positive", "confidence": "medium", "reason": "solid 2023 guidance: margin 11-12 $/bbl", "record_id": "kap:1111641", "company": "TUPRS"}
+{"n": "n19", "label": "neutral", "confidence": "high", "reason": "announcement of financial statements already reported", "record_id": "kap:1111647", "company": "TUPRS"}
+{"n": "n20", "label": "positive", "confidence": "medium", "reason": "net profit up 606%, though operating profit fell 18%", "record_id": "kap:1111657", "company": "AYGAZ"}
+{"n": "n21", "label": "neutral", "confidence": "medium", "reason": "pointer to earnings report, no figures", "record_id": "kap:1111661", "company": "AYGAZ"}
+{"n": "n22", "label": "positive", "confidence": "high", "reason": "2022 net profit up 111% to 18.6B TL", "record_id": "kap:1111679", "company": "FROTO"}
+{"n": "n23", "label": "positive", "confidence": "medium", "reason": "record production and sales, strong results", "record_id": "kap:1111681", "company": "FROTO"}
+{"n": "n24", "label": "neutral", "confidence": "high", "reason": "tender offer for CELHA, İş Yatırım only intermediary", "record_id": "kap:1111684", "company": "ISMEN"}
+{"n": "n25", "label": "positive", "confidence": "high", "reason": "net profit up 32%, operating profit up 237%", "record_id": "kap:1111805", "company": "TATGD"}
+{"n": "n26", "label": "neutral", "confidence": "high", "reason": "investor presentation notice", "record_id": "kap:1111807", "company": "TATGD"}
+{"n": "n27", "label": "neutral", "confidence": "high", "reason": "tender offer for CELHA, İş Yatırım only intermediary", "record_id": "kap:1112476", "company": "ISMEN"}
+{"n": "n28", "label": "positive", "confidence": "high", "reason": "Fitch upgraded rating B to B+", "record_id": "kap:1112549", "company": "THYAO"}
+{"n": "n29", "label": "neutral", "confidence": "medium", "reason": "plants operating normally, no damage", "record_id": "kap:1112559", "company": "AKENR"}
+{"n": "n30", "label": "positive", "confidence": "high", "reason": "2022 net profit up 359% to 69.8B TL", "record_id": "kap:1112769", "company": "KCHOL"}
+{"n": "n31", "label": "positive", "confidence": "high", "reason": "buyback limits raised to 1B TL", "record_id": "kap:1112779", "company": "VAKBN"}
+{"n": "n32", "label": "neutral", "confidence": "high", "reason": "announcement of financial statements already reported", "record_id": "kap:1112817", "company": "KCHOL"}
+{"n": "n33", "label": "neutral", "confidence": "high", "reason": "CELHA offer extension, İş Yatırım only intermediary", "record_id": "kap:1112818", "company": "ISMEN"}
+{"n": "n34", "label": "positive", "confidence": "high", "reason": "12.5B TL cash dividend proposed", "record_id": "kap:1112872", "company": "TUPRS"}
+{"n": "n35", "label": "positive", "confidence": "high", "reason": "Mersin wind plant capacity up 39 MW", "record_id": "kap:1112936", "company": "GWIND"}
+{"n": "n36", "label": "negative", "confidence": "high", "reason": "production halted after earthquake", "record_id": "kap:1113006", "company": "ISDMR"}
+{"n": "n37", "label": "neutral", "confidence": "high", "reason": "tender offer for CELHA, İş Yatırım only intermediary", "record_id": "kap:1113026", "company": "ISMEN"}
+{"n": "n38", "label": "negative", "confidence": "medium", "reason": "tender session postponed to March due to earthquake", "record_id": "kap:1113028", "company": "EKGYO"}
+{"n": "n39", "label": "negative", "confidence": "medium", "reason": "tender postponed due to earthquake", "record_id": "kap:1113029", "company": "EKGYO"}
+{"n": "n40", "label": "neutral", "confidence": "medium", "reason": "no projects in region, aid support only", "record_id": "kap:1113030", "company": "EKGYO"}

@@ -1,6 +1,6 @@
-"""Progress per batch set and throughput from run.log.
+"""Progress per batch set, label distribution so far, and throughput from run.log.
 
-  python tools/status.py
+  python labeling/tools/status.py
 """
 import json
 import sys
@@ -16,9 +16,15 @@ def main():
     for batch_set in sorted(p for p in INPUT.iterdir() if p.is_dir()) if INPUT.exists() else []:
         total = len(list(batch_set.glob("*.md")))
         out = OUTPUT / batch_set.name
-        done = len(list(out.glob("*.jsonl"))) if out.exists() else 0
+        done = sorted(out.glob("*.jsonl")) if out.exists() else []
         failed = len(list(out.glob("*.error.txt"))) if out.exists() else 0
-        print(f"{batch_set.name:>5}: {done}/{total} batches done ({100 * done / max(1, total):.1f}%), failed {failed}")
+        labels = Counter((r["label"], r["confidence"]) for f in done
+                         for r in map(json.loads, f.read_text(encoding="utf-8").splitlines()))
+        print(f"{batch_set.name:>5}: {len(done)}/{total} batches done ({100 * len(done) / max(1, total):.1f}%), "
+              f"failed {failed}")
+        for lab in ("positive", "negative", "neutral"):
+            row = {c: labels[(lab, c)] for c in ("high", "medium", "low")}
+            print(f"       {lab:<8} {sum(row.values()):>6}  {row}")
     log = ROOT / "run.log"
     if not log.exists():
         return
@@ -27,10 +33,6 @@ def main():
     print(f"\nlog: {Counter(e['status'] for e in entries)}")
     if not done:
         return
-    items = sum(e["items"] for e in done)
-    tokens = sum((e.get("input_tokens") or 0) + (e.get("cache_read") or 0) + (e.get("cache_write") or 0) for e in done)
-    usd = sum(e.get("cost_usd") or 0 for e in done)
-    print(f"total {items} items, {tokens / 1e6:.1f} M input tokens, ~${usd:.0f} if paid via API (not charged on a subscription)")
     now = datetime.now()
     for hours in (1, 5, 24):
         recent = [e for e in done if datetime.fromisoformat(e["time"]) > now - timedelta(hours=hours)]

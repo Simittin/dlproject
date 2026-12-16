@@ -1,0 +1,40 @@
+{"n": "n01", "label": "neutral", "confidence": "low", "reason": "premium production figure, no comparison given", "record_id": "kap:1124692", "company": "ANHYT"}
+{"n": "n02", "label": "positive", "confidence": "medium", "reason": "routine small buyback supporting price", "record_id": "kap:1124693", "company": "SAHOL"}
+{"n": "n03", "label": "positive", "confidence": "medium", "reason": "routine buyback of 744k shares", "record_id": "kap:1124696", "company": "SISE"}
+{"n": "n04", "label": "positive", "confidence": "high", "reason": "net profit up 259%, revenue up 129%", "record_id": "kap:1124758", "company": "MAVI"}
+{"n": "n05", "label": "positive", "confidence": "medium", "reason": "results presentation of strong annual results", "record_id": "kap:1124760", "company": "MAVI"}
+{"n": "n06", "label": "neutral", "confidence": "high", "reason": "routine remuneration policy update", "record_id": "kap:1124762", "company": "MAVI"}
+{"n": "n07", "label": "positive", "confidence": "high", "reason": "cash dividend of 429M TL proposed", "record_id": "kap:1124763", "company": "MAVI"}
+{"n": "n08", "label": "positive", "confidence": "high", "reason": "100% bonus share issue from retained earnings", "record_id": "kap:1124764", "company": "MAVI"}
+{"n": "n09", "label": "positive", "confidence": "medium", "reason": "ongoing small buyback", "record_id": "kap:1124776", "company": "MPARK"}
+{"n": "n10", "label": "negative", "confidence": "medium", "reason": "subsidiary loss-making, 236.5M TL capital injection needed", "record_id": "kap:1124817", "company": "AYGAZ"}
+{"n": "n11", "label": "neutral", "confidence": "medium", "reason": "presentation correction to net cash calculation", "record_id": "kap:1124836", "company": "MAVI"}
+{"n": "n12", "label": "positive", "confidence": "high", "reason": "highest bid 4.8B TL company share in land tender", "record_id": "kap:1124860", "company": "EKGYO"}
+{"n": "n13", "label": "neutral", "confidence": "medium", "reason": "routine provisional acceptance of completed project", "record_id": "kap:1124861", "company": "EKGYO"}
+{"n": "n14", "label": "neutral", "confidence": "medium", "reason": "denies rumor; AB InBev talks continue as before", "record_id": "kap:1124871", "company": "AEFES"}
+{"n": "n15", "label": "positive", "confidence": "high", "reason": "gross premiums up 111% year on year", "record_id": "kap:1125138", "company": "TURSG"}
+{"n": "n16", "label": "positive", "confidence": "high", "reason": "gross premiums up 122.4% year on year", "record_id": "kap:1125142", "company": "ANSGR"}
+{"n": "n17", "label": "neutral", "confidence": "high", "reason": "routine new branch opening", "record_id": "kap:1125178", "company": "ISMEN"}
+{"n": "n18", "label": "neutral", "confidence": "high", "reason": "planned maintenance, no effect on output or sales", "record_id": "kap:1125223", "company": "BTCIM"}
+{"n": "n19", "label": "positive", "confidence": "medium", "reason": "ongoing buyback program transactions", "record_id": "kap:1125259", "company": "ALBRK"}
+{"n": "n20", "label": "positive", "confidence": "medium", "reason": "buyback of 1.34M shares for price stability", "record_id": "kap:1125266", "company": "VAKBN"}
+{"n": "n21", "label": "positive", "confidence": "medium", "reason": "ongoing buyback of 500k nominal shares", "record_id": "kap:1125272", "company": "SAHOL"}
+{"n": "n22", "label": "positive", "confidence": "medium", "reason": "ongoing buyback of 140k nominal shares", "record_id": "kap:1125287", "company": "ALARK"}
+{"n": "n23", "label": "neutral", "confidence": "high", "reason": "investor relations manager appointment", "record_id": "kap:1125300", "company": "GOODY"}
+{"n": "n24", "label": "positive", "confidence": "medium", "reason": "routine buyback of 801k shares", "record_id": "kap:1125332", "company": "SISE"}
+{"n": "n25", "label": "positive", "confidence": "medium", "reason": "ongoing small buyback", "record_id": "kap:1125352", "company": "MPARK"}
+{"n": "n26", "label": "positive", "confidence": "medium", "reason": "buyback of 530k nominal shares", "record_id": "kap:1125356", "company": "TURSG"}
+{"n": "n27", "label": "positive", "confidence": "high", "reason": "net profit up 1418%, revenue up 112%", "record_id": "kap:1125376", "company": "SASA"}
+{"n": "n28", "label": "neutral", "confidence": "medium", "reason": "small share purchase by Efes Holding, negligible", "record_id": "kap:1125390", "company": "SISE"}
+{"n": "n29", "label": "positive", "confidence": "medium", "reason": "ongoing buyback to support share price", "record_id": "kap:1125396", "company": "HALKB"}
+{"n": "n30", "label": "neutral", "confidence": "medium", "reason": "small insider purchase of 250k shares", "record_id": "kap:1125400", "company": "GLYHO"}
+{"n": "n31", "label": "positive", "confidence": "medium", "reason": "subsidiary passenger traffic up 200% year on year", "record_id": "kap:1125404", "company": "GLYHO"}
+{"n": "n32", "label": "positive", "confidence": "high", "reason": "new 3.07M USD export order", "record_id": "kap:1125430", "company": "GESAN"}
+{"n": "n33", "label": "positive", "confidence": "high", "reason": "won 2.74M USD transformer tender", "record_id": "kap:1125442", "company": "GESAN"}
+{"n": "n34", "label": "positive", "confidence": "high", "reason": "bonus issue application, ~600% bonus shares", "record_id": "kap:1125476", "company": "TUPRS"}
+{"n": "n35", "label": "negative", "confidence": "medium", "reason": "production cut to 6 days/week due to demand", "record_id": "kap:1125508", "company": "GOODY"}
+{"n": "n36", "label": "positive", "confidence": "high", "reason": "130% bonus shares proposed after record profit", "record_id": "kap:1125541", "company": "SASA"}
+{"n": "n37", "label": "neutral", "confidence": "high", "reason": "independent board nominee announcement", "record_id": "kap:1125543", "company": "SASA"}
+{"n": "n38", "label": "neutral", "confidence": "high", "reason": "routine deputy GM appointment", "record_id": "kap:1125551", "company": "TRGYO"}
+{"n": "n39", "label": "neutral", "confidence": "high", "reason": "tiny 10k euro subsidiary setup", "record_id": "kap:1125571", "company": "RYSAS"}
+{"n": "n40", "label": "positive", "confidence": "medium", "reason": "growth investment in India subsidiary, ~4.8M EUR", "record_id": "kap:1125619", "company": "CLEBI"}

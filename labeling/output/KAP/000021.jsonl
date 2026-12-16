@@ -1,0 +1,40 @@
+{"n": "n01", "label": "neutral", "confidence": "medium", "reason": "dividend policy revised to cap payout at 40%; direction unclear", "record_id": "kap:1121289", "company": "EKGYO"}
+{"n": "n02", "label": "positive", "confidence": "high", "reason": "cash dividend of 908M TL proposed, 0.239 TL per share", "record_id": "kap:1121290", "company": "EKGYO"}
+{"n": "n03", "label": "positive", "confidence": "medium", "reason": "building permits obtained for 192-unit project", "record_id": "kap:1121292", "company": "EKGYO"}
+{"n": "n04", "label": "neutral", "confidence": "high", "reason": "routine provisional acceptance of mosque construction", "record_id": "kap:1121293", "company": "EKGYO"}
+{"n": "n05", "label": "negative", "confidence": "medium", "reason": "no dividend despite profit; earnings retained", "record_id": "kap:1121317", "company": "HEKTS"}
+{"n": "n06", "label": "neutral", "confidence": "high", "reason": "routine D&O insurance renewal", "record_id": "kap:1121320", "company": "TCELL"}
+{"n": "n07", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback supports price", "record_id": "kap:1121360", "company": "TURSG"}
+{"n": "n08", "label": "positive", "confidence": "high", "reason": "2022 net profit doubled, revenue up 137%", "record_id": "kap:1121362", "company": "CLEBI"}
+{"n": "n09", "label": "positive", "confidence": "high", "reason": "net profit up 314%, operating profit swung positive", "record_id": "kap:1121368", "company": "TKFEN"}
+{"n": "n10", "label": "neutral", "confidence": "low", "reason": "5.1B TL related-party GYO purchase; mixed synergy vs debt", "record_id": "kap:1121373", "company": "DOAS"}
+{"n": "n11", "label": "positive", "confidence": "high", "reason": "net profit up 521%, strong revenue growth", "record_id": "kap:1121378", "company": "OYAKC"}
+{"n": "n12", "label": "negative", "confidence": "medium", "reason": "no dividend despite large profit", "record_id": "kap:1121395", "company": "OYAKC"}
+{"n": "n13", "label": "neutral", "confidence": "high", "reason": "routine independent board nominations", "record_id": "kap:1121396", "company": "OYAKC"}
+{"n": "n14", "label": "positive", "confidence": "medium", "reason": "cash dividend proposed in two instalments; amount not shown", "record_id": "kap:1121400", "company": "TKFEN"}
+{"n": "n15", "label": "neutral", "confidence": "medium", "reason": "revenue up but operating profit flat; modest net profit growth", "record_id": "kap:1121408", "company": "KARSN"}
+{"n": "n16", "label": "neutral", "confidence": "low", "reason": "seller's disclosure of same GYO share sale", "record_id": "kap:1121423", "company": "DOAS"}
+{"n": "n17", "label": "positive", "confidence": "medium", "reason": "minimum company share revenue raised from 27M to 51M TL", "record_id": "kap:1121449", "company": "EKGYO"}
+{"n": "n18", "label": "positive", "confidence": "high", "reason": "new 1.32B EUR motorway contract, 50% JV share", "record_id": "kap:1121553", "company": "ENKAI"}
+{"n": "n19", "label": "neutral", "confidence": "high", "reason": "management appointment for digital group", "record_id": "kap:1121705", "company": "SAHOL"}
+{"n": "n20", "label": "neutral", "confidence": "high", "reason": "balance sheet transfer error correction, no profit change", "record_id": "kap:1121732", "company": "RYSAS"}
+{"n": "n21", "label": "neutral", "confidence": "medium", "reason": "shareholder share conversion, no sale planned", "record_id": "kap:1121734", "company": "AKBNK"}
+{"n": "n22", "label": "neutral", "confidence": "high", "reason": "collective bargaining talks begin, routine", "record_id": "kap:1121735", "company": "VAKBN"}
+{"n": "n23", "label": "neutral", "confidence": "high", "reason": "tiny share conversion, no sale planned", "record_id": "kap:1121753", "company": "CIMSA"}
+{"n": "n24", "label": "positive", "confidence": "high", "reason": "swing to net profit, revenue up 90%", "record_id": "kap:1121780", "company": "RYSAS"}
+{"n": "n25", "label": "positive", "confidence": "high", "reason": "12.5B TL cash dividend approved, 45.41 TL per share", "record_id": "kap:1121922", "company": "TUPRS"}
+{"n": "n26", "label": "neutral", "confidence": "medium", "reason": "refinancing syndication, smaller than maturing loan", "record_id": "kap:1121945", "company": "ULKER"}
+{"n": "n27", "label": "neutral", "confidence": "medium", "reason": "pro-rata capital increase in affiliate, stake unchanged", "record_id": "kap:1121959", "company": "DOAS"}
+{"n": "n28", "label": "neutral", "confidence": "medium", "reason": "block trade notice for earlier announced GYO acquisition", "record_id": "kap:1121974", "company": "DOAS"}
+{"n": "n29", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1121987", "company": "MPARK"}
+{"n": "n30", "label": "positive", "confidence": "medium", "reason": "ongoing buyback, small daily volume", "record_id": "kap:1122005", "company": "BIMAS"}
+{"n": "n31", "label": "positive", "confidence": "high", "reason": "net profit up 458%, revenue up 70%", "record_id": "kap:1122009", "company": "MPARK"}
+{"n": "n32", "label": "positive", "confidence": "medium", "reason": "82M USD capacity investment to secure raw materials", "record_id": "kap:1122027", "company": "SISE"}
+{"n": "n33", "label": "positive", "confidence": "high", "reason": "2022 net profit up 371%, EBITDA up 73%, leverage down", "record_id": "kap:1122037", "company": "MPARK"}
+{"n": "n34", "label": "negative", "confidence": "medium", "reason": "no dividend despite strong profit", "record_id": "kap:1122038", "company": "MPARK"}
+{"n": "n35", "label": "positive", "confidence": "medium", "reason": "swing to net profit, though small relative to revenue", "record_id": "kap:1122044", "company": "ZOREN"}
+{"n": "n36", "label": "positive", "confidence": "high", "reason": "net profit up 655%, revenue up 275%", "record_id": "kap:1122055", "company": "TUKAS"}
+{"n": "n37", "label": "positive", "confidence": "medium", "reason": "buyback program transactions continuing", "record_id": "kap:1122076", "company": "ALBRK"}
+{"n": "n38", "label": "positive", "confidence": "high", "reason": "7.9B TL cash dividend proposed", "record_id": "kap:1122079", "company": "YKBNK"}
+{"n": "n39", "label": "positive", "confidence": "medium", "reason": "15-year Alicante cruise port concession signed", "record_id": "kap:1122102", "company": "GLYHO"}
+{"n": "n40", "label": "positive", "confidence": "high", "reason": "12.5B TL cash dividend finalized at general assembly", "record_id": "kap:1122177", "company": "TUPRS"}

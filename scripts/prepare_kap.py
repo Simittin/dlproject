@@ -1,14 +1,13 @@
-"""Turn KAP disclosures into labeling batches for kap_labeling/run.py.
+"""Turn KAP disclosures into (disclosure, company) labeling batches for labeling/run.py.
 
-  python scripts/prepare_kap.py --kap C:/Users/Melih/Desktop/kapdata --out kap_labeling/input/KAP
+  python scripts/prepare_kap.py --kap C:/Users/Melih/Desktop/kapdata --out labeling/input/KAP
 
-Keeps only disclosure types that carry company news (see KEEP), from --start on, and writes per batch
-NNNNNN.md (the `=== nXX ===` blocks the labeler reads) and NNNNNN.json (n -> record id).
-Also writes kap_selected.jsonl next to the batch folder: one line per kept disclosure, with the exact
-text given to the labeler (the classifier is later trained on the same text).
-
-Everything the model sees is Turkish, in the same block format as the FinTreX news batches
-(`kaynak: ... | tarih: ... UTC`, `url: ...`, text), so KAP and news are labeled with the same prompt.
+Keeps only disclosure types that carry company news (see KEEP), published in [--start, --end) (the
+proposal's period, 1 Jan 2023 – 1 Jul 2026), and makes one item per tracked company named in the
+disclosure (its filer or a related stock among the 95). Writes per batch NNNNNN.md (the `=== nXX ===`
+blocks the labeler reads) and NNNNNN.json (n -> record id, company). Also writes kap_selected.jsonl next
+to the batch folder: one line per item, with the exact text given to the labeler (the classifier is later
+trained on the same text). The disclosure text stays Turkish.
 """
 import argparse
 import glob
@@ -17,6 +16,10 @@ import os
 import re
 import sys
 from datetime import datetime, timedelta
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "labeling" / "tools"))
+from common import STOCKS  # noqa: E402
 
 # Disclosure titles kept. Everything else (circuit breakers, debt-instrument issues, warrants,
 # forms, responsibility statements, governance reports ...) is routine and carries no direction.
@@ -202,34 +205,41 @@ def to_utc(local):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--kap", required=True, help="kapdata folder with the six-monthly *.jsonl files")
-    ap.add_argument("--out", required=True, help="batch folder, e.g. kap_labeling/input/KAP")
-    ap.add_argument("--start", default="2023-01-01")
-    ap.add_argument("--max-chars", type=int, default=60000, help="total text per batch (FinTreX default)")
-    ap.add_argument("--max-items", type=int, default=40, help="items per batch (FinTreX default)")
+    ap.add_argument("--out", required=True, help="batch folder, e.g. labeling/input/KAP")
+    ap.add_argument("--start", default="2023-01-01", help="first publish date, inclusive")
+    ap.add_argument("--end", default="2026-07-01", help="last publish date, exclusive")
+    ap.add_argument("--max-chars", type=int, default=60000, help="total text per batch")
+    ap.add_argument("--max-items", type=int, default=40, help="items per batch")
     args = ap.parse_args()
 
     os.makedirs(args.out, exist_ok=True)
     if glob.glob(os.path.join(args.out, "*.md")):
         sys.exit(f"{args.out} is not empty; batches are matched to outputs by number, refusing to overwrite")
 
-    selected, other_types, empty = [], 0, 0
+    selected, other_types, empty, no_company = [], 0, 0, 0
     for path in sorted(glob.glob(os.path.join(args.kap, "2*.jsonl"))):
         with open(path, encoding="utf-8") as f:
             for line in f:
                 r = json.loads(line)
-                if r["publish_date"][:10] < args.start:
+                if not args.start <= r["publish_date"][:10] < args.end:
                     continue
                 if r["title"].strip() not in KEEP:
                     other_types += 1
+                    continue
+                companies = [c for c in stock_codes(r) if c in STOCKS]
+                if not companies:
+                    no_company += 1
                     continue
                 text, has_body = build_text(r)
                 if not has_body:
                     empty += 1
                     continue
-                selected.append({"record_id": f"kap:{r['disclosure_index']}", "published_at": to_utc(r["publish_date"]),
-                                 "title": r["title"].strip(), "stock_codes": stock_codes(r), "url": r.get("url"),
-                                 "class": r.get("disclosure_class"), "text": text})
-    selected.sort(key=lambda h: (h["published_at"], h["record_id"]))
+                for company in companies:
+                    selected.append({"record_id": f"kap:{r['disclosure_index']}", "company": company,
+                                     "published_at": to_utc(r["publish_date"]), "title": r["title"].strip(),
+                                     "stock_codes": stock_codes(r), "url": r.get("url"),
+                                     "class": r.get("disclosure_class"), "text": text})
+    selected.sort(key=lambda h: (h["published_at"], h["record_id"], h["company"]))
 
     with open(os.path.join(os.path.dirname(os.path.abspath(args.out)), "kap_selected.jsonl"), "w", encoding="utf-8") as f:
         for h in selected:
@@ -253,13 +263,15 @@ def main():
             flush()
         n = f"n{len(index) + 1:02d}"
         date = h["published_at"][:16].replace("T", " ")
-        parts.append(f"=== {n} ===\nkaynak: KAP ({h['title']}) | tarih: {date} UTC\nurl: {h['url']}\n{h['text']}\n\n")
-        index.append({"n": n, "record_id": h["record_id"], "published_at": h["published_at"], "source": "KAP",
-                      "title": h["title"], "stock_codes": h["stock_codes"]})
+        parts.append(f"=== {n} ===\ncompany: {h['company']} ({STOCKS[h['company']]})\n"
+                     f"source: KAP ({h['title']}) | date: {date} UTC\nurl: {h['url']}\n{h['text']}\n\n")
+        index.append({"n": n, "record_id": h["record_id"], "company": h["company"], "published_at": h["published_at"],
+                      "source": "KAP", "title": h["title"]})
         size += len(h["text"])
     flush()
-    print(f"kept {len(selected)} disclosures in {no} batches -> {args.out} "
-          f"(other types dropped: {other_types}, empty text dropped: {empty})")
+    print(f"kept {len({h['record_id'] for h in selected})} disclosures as {len(selected)} (disclosure, company) items "
+          f"in {no} batches -> {args.out} (other types dropped: {other_types}, no tracked company: {no_company}, "
+          f"empty text: {empty})")
 
 
 if __name__ == "__main__":

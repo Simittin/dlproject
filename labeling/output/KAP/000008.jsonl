@@ -1,0 +1,40 @@
+{"n": "n01", "label": "neutral", "confidence": "high", "reason": "routine D&O insurance policy renewal", "record_id": "kap:1108331", "company": "AGHOL"}
+{"n": "n02", "label": "positive", "confidence": "medium", "reason": "ongoing small share buyback", "record_id": "kap:1108332", "company": "ALARK"}
+{"n": "n03", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback to reduce NAV discount", "record_id": "kap:1108333", "company": "SAHOL"}
+{"n": "n04", "label": "neutral", "confidence": "high", "reason": "tender offer result for CELHA; ISMEN only intermediary", "record_id": "kap:1108345", "company": "ISMEN"}
+{"n": "n05", "label": "positive", "confidence": "medium", "reason": "daily buyback, small size", "record_id": "kap:1108359", "company": "MPARK"}
+{"n": "n06", "label": "positive", "confidence": "low", "reason": "subsidiary take-private at $25/share; effect unclear", "record_id": "kap:1108547", "company": "SISE"}
+{"n": "n07", "label": "neutral", "confidence": "medium", "reason": "tiny share purchase by affiliated foundation", "record_id": "kap:1108902", "company": "DOHOL"}
+{"n": "n08", "label": "negative", "confidence": "medium", "reason": "100% rights issue dilution; parent commits to subscribe", "record_id": "kap:1109149", "company": "ZOREN"}
+{"n": "n09", "label": "negative", "confidence": "medium", "reason": "Silchester sold stake below 5%", "record_id": "kap:1109159", "company": "TCELL"}
+{"n": "n10", "label": "positive", "confidence": "high", "reason": "new buyback program up to 750M TL", "record_id": "kap:1109183", "company": "BIMAS"}
+{"n": "n11", "label": "positive", "confidence": "high", "reason": "net profit up 403% year on year", "record_id": "kap:1109201", "company": "YKBNK"}
+{"n": "n12", "label": "positive", "confidence": "high", "reason": "net profit up 403% (unconsolidated)", "record_id": "kap:1109203", "company": "YKBNK"}
+{"n": "n13", "label": "positive", "confidence": "medium", "reason": "2023 guidance with high-twenties RoTE", "record_id": "kap:1109211", "company": "YKBNK"}
+{"n": "n14", "label": "positive", "confidence": "medium", "reason": "subsidiary Ferbis IPO process started", "record_id": "kap:1109215", "company": "HEKTS"}
+{"n": "n15", "label": "positive", "confidence": "medium", "reason": "daily buyback, small size", "record_id": "kap:1109251", "company": "MPARK"}
+{"n": "n16", "label": "positive", "confidence": "medium", "reason": "buyback under existing program", "record_id": "kap:1109254", "company": "HALKB"}
+{"n": "n17", "label": "neutral", "confidence": "high", "reason": "announcement of financial statement publication", "record_id": "kap:1109262", "company": "YKBNK"}
+{"n": "n18", "label": "positive", "confidence": "medium", "reason": "BDDK approval for $150M subordinated sukuk", "record_id": "kap:1109265", "company": "ALBRK"}
+{"n": "n19", "label": "neutral", "confidence": "high", "reason": "CELHA tender offer update; ISMEN only intermediary", "record_id": "kap:1109266", "company": "ISMEN"}
+{"n": "n20", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1109274", "company": "SAHOL"}
+{"n": "n21", "label": "positive", "confidence": "medium", "reason": "ongoing small share buyback", "record_id": "kap:1109276", "company": "ALARK"}
+{"n": "n22", "label": "positive", "confidence": "high", "reason": "net profit up 98% year on year", "record_id": "kap:1109278", "company": "ANHYT"}
+{"n": "n23", "label": "positive", "confidence": "high", "reason": "net profit up 99% year on year", "record_id": "kap:1109279", "company": "ANHYT"}
+{"n": "n24", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1109287", "company": "SISE"}
+{"n": "n25", "label": "positive", "confidence": "high", "reason": "net profit up 161%, revenue up 121%", "record_id": "kap:1109291", "company": "TOASO"}
+{"n": "n26", "label": "neutral", "confidence": "high", "reason": "tiny 500K TL subsidiary establishment", "record_id": "kap:1109293", "company": "TCELL"}
+{"n": "n27", "label": "positive", "confidence": "medium", "reason": "strong 2022 results, higher volumes and margins", "record_id": "kap:1109294", "company": "TOASO"}
+{"n": "n28", "label": "positive", "confidence": "medium", "reason": "net profit up 63% though revenue fell 41%", "record_id": "kap:1109297", "company": "SNGYO"}
+{"n": "n29", "label": "negative", "confidence": "medium", "reason": "revenue down 41%, net profit down 19%", "record_id": "kap:1109298", "company": "SNGYO"}
+{"n": "n30", "label": "positive", "confidence": "low", "reason": "elevator factory opening; small effect", "record_id": "kap:1109331", "company": "EKGYO"}
+{"n": "n31", "label": "negative", "confidence": "medium", "reason": "100% rights issue dilution; parent commits to subscribe", "record_id": "kap:1109359", "company": "ZOREN"}
+{"n": "n32", "label": "neutral", "confidence": "medium", "reason": "routine land tender announcement", "record_id": "kap:1109394", "company": "EKGYO"}
+{"n": "n33", "label": "neutral", "confidence": "medium", "reason": "routine periodic litigation update, small claim", "record_id": "kap:1109400", "company": "YKBNK"}
+{"n": "n34", "label": "neutral", "confidence": "medium", "reason": "routine land tender announcement repeated", "record_id": "kap:1109440", "company": "EKGYO"}
+{"n": "n35", "label": "positive", "confidence": "high", "reason": "subsidiary won 112.6M TL TEIAS tender, finalized", "record_id": "kap:1109466", "company": "GESAN"}
+{"n": "n36", "label": "neutral", "confidence": "high", "reason": "retirement of deputy GM", "record_id": "kap:1109524", "company": "OTKAR"}
+{"n": "n37", "label": "neutral", "confidence": "high", "reason": "small buyback for staff variable pay", "record_id": "kap:1109530", "company": "VAKBN"}
+{"n": "n38", "label": "positive", "confidence": "medium", "reason": "ongoing buyback under new program", "record_id": "kap:1109568", "company": "BIMAS"}
+{"n": "n39", "label": "positive", "confidence": "medium", "reason": "27 new stores opened in January", "record_id": "kap:1109571", "company": "MGROS"}
+{"n": "n40", "label": "neutral", "confidence": "high", "reason": "routine start of collective bargaining talks", "record_id": "kap:1109572", "company": "MGROS"}

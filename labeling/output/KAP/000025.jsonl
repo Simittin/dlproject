@@ -1,0 +1,36 @@
+{"n": "n01", "label": "neutral", "confidence": "medium", "reason": "tiny subsidiary sale (0.18% of assets), small gain", "record_id": "kap:1125627", "company": "AKSA"}
+{"n": "n02", "label": "neutral", "confidence": "high", "reason": "routine D&O insurance renewal", "record_id": "kap:1125638", "company": "OTKAR"}
+{"n": "n03", "label": "positive", "confidence": "medium", "reason": "US acquisition negotiations; non-binding LOI, no terms", "record_id": "kap:1125661", "company": "BRSAN"}
+{"n": "n04", "label": "positive", "confidence": "medium", "reason": "ongoing buyback purchases under program", "record_id": "kap:1125669", "company": "ALBRK"}
+{"n": "n05", "label": "positive", "confidence": "medium", "reason": "ongoing buyback, small daily amount", "record_id": "kap:1125691", "company": "THYAO"}
+{"n": "n06", "label": "neutral", "confidence": "medium", "reason": "subsidiary capital increase backstop, procedural", "record_id": "kap:1125712", "company": "VAKBN"}
+{"n": "n07", "label": "positive", "confidence": "high", "reason": "general assembly approved 7.9B TL cash dividend", "record_id": "kap:1125717", "company": "YKBNK"}
+{"n": "n08", "label": "neutral", "confidence": "high", "reason": "board role allocation after AGM", "record_id": "kap:1125719", "company": "YKBNK"}
+{"n": "n09", "label": "positive", "confidence": "medium", "reason": "AGM approved dividend, single payment in September", "record_id": "kap:1125721", "company": "ARCLK"}
+{"n": "n10", "label": "positive", "confidence": "medium", "reason": "revised cash dividend proposal 750M TL", "record_id": "kap:1125725", "company": "CCOLA"}
+{"n": "n11", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1125733", "company": "MPARK"}
+{"n": "n12", "label": "positive", "confidence": "medium", "reason": "acquisition of geothermal greenhouse firm, small, positive effect", "record_id": "kap:1125734", "company": "ALARK"}
+{"n": "n13", "label": "negative", "confidence": "medium", "reason": "no dividend proposed despite profit", "record_id": "kap:1125739", "company": "RYSAS"}
+{"n": "n14", "label": "positive", "confidence": "high", "reason": "5.07M USD tender won", "record_id": "kap:1125793", "company": "GESAN"}
+{"n": "n15", "label": "positive", "confidence": "high", "reason": "4.3M USD tender won", "record_id": "kap:1125809", "company": "GESAN"}
+{"n": "n16", "label": "positive", "confidence": "medium", "reason": "ranked first in 2.3M USD tender, not yet final", "record_id": "kap:1125872", "company": "GESAN"}
+{"n": "n17", "label": "neutral", "confidence": "high", "reason": "general manager succession due to retirement", "record_id": "kap:1125972", "company": "AYGAZ"}
+{"n": "n18", "label": "neutral", "confidence": "high", "reason": "general manager succession due to retirement", "record_id": "kap:1125983", "company": "AYGAZ"}
+{"n": "n19", "label": "neutral", "confidence": "high", "reason": "Aygaz GM change, Koç Holding director moving", "record_id": "kap:1125983", "company": "KCHOL"}
+{"n": "n20", "label": "neutral", "confidence": "high", "reason": "routine director appointments", "record_id": "kap:1125996", "company": "KCHOL"}
+{"n": "n21", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1126000", "company": "MPARK"}
+{"n": "n22", "label": "neutral", "confidence": "high", "reason": "business line leader rotation", "record_id": "kap:1126001", "company": "FROTO"}
+{"n": "n23", "label": "positive", "confidence": "medium", "reason": "ongoing buyback purchases under program", "record_id": "kap:1126019", "company": "ALBRK"}
+{"n": "n24", "label": "positive", "confidence": "high", "reason": "8.78B TL cash dividend proposed", "record_id": "kap:1126026", "company": "GARAN"}
+{"n": "n25", "label": "positive", "confidence": "high", "reason": "large dividend, 42.4 TL per share proposed", "record_id": "kap:1126031", "company": "CLEBI"}
+{"n": "n26", "label": "neutral", "confidence": "high", "reason": "routine D&O insurance renewal", "record_id": "kap:1126035", "company": "MGROS"}
+{"n": "n27", "label": "neutral", "confidence": "medium", "reason": "small greenhouse purchase, 0.24% of assets", "record_id": "kap:1126047", "company": "ALARK"}
+{"n": "n28", "label": "positive", "confidence": "high", "reason": "2022 revenue +135%, net profit +45%", "record_id": "kap:1126066", "company": "GUBRF"}
+{"n": "n29", "label": "neutral", "confidence": "high", "reason": "English translation of already-published financials", "record_id": "kap:1126072", "company": "GUBRF"}
+{"n": "n30", "label": "positive", "confidence": "medium", "reason": "AGM approved dividend, but small vs 4.7B profit", "record_id": "kap:1126227", "company": "AYGAZ"}
+{"n": "n31", "label": "positive", "confidence": "high", "reason": "JCR upgraded rating AA to AA+ (tr)", "record_id": "kap:1126469", "company": "PGSUS"}
+{"n": "n32", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1126484", "company": "ALGYO"}
+{"n": "n33", "label": "positive", "confidence": "medium", "reason": "ongoing buyback purchases under program", "record_id": "kap:1126486", "company": "ALBRK"}
+{"n": "n34", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1126503", "company": "MPARK"}
+{"n": "n35", "label": "negative", "confidence": "medium", "reason": "no dividend; profit retained as reserves", "record_id": "kap:1126510", "company": "TATGD"}
+{"n": "n36", "label": "positive", "confidence": "medium", "reason": "dividend proposal 472M TL, funded from reserves", "record_id": "kap:1126512", "company": "MGROS"}

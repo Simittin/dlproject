@@ -1,9 +1,9 @@
-"""Shared pieces: the 95 tracked stocks, paths and the output validator.
+"""Shared pieces of the labeler: paths, the tracked companies and the answer validator.
 
-Port of FinTreX llm-etiket araclar/ortak.py with English identifiers. Everything the model sees is kept
-identical to FinTreX so KAP and news labels come from the same prompt: the rules file (KURALLAR.md,
-unchanged), the Turkish label schema (kapsam / yon / guven / not) and the Turkish validation messages
-(they are sent back to the model when an answer is rejected).
+Label schema (proposal, Section III): each (item, company) pair gets
+  label      positive | negative | neutral   (neutral pairs are dropped before training)
+  confidence high | medium | low             (low-confidence pairs are dropped before training)
+  reason     short English justification, for the manual label check
 """
 import hashlib
 import json
@@ -12,8 +12,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 INPUT = ROOT / "input"
 OUTPUT = ROOT / "output"
-RULES = ROOT / "KURALLAR.md"
+PROMPT = ROOT / "PROMPT.md"
 
+# The 95 Borsa Istanbul companies whose KAP disclosures were collected (kapscrapper companies.txt)
 STOCKS = {
     "AEFES": "Anadolu Efes", "AGHOL": "Anadolu Grubu Holding", "AKBNK": "Akbank", "AKCNS": "Akçansa",
     "AKENR": "Akenerji", "AKSA": "Aksa Akrilik", "AKSEN": "Aksa Enerji", "ALARK": "Alarko Holding",
@@ -41,77 +42,46 @@ STOCKS = {
 }
 assert len(STOCKS) == 95
 
-# Label schema, identical to FinTreX (kapsam = scope, yon = direction, guven = confidence, not = note)
-SCOPES = {"hisse", "sektor", "makro", "yok"}
-CONFIDENCES = {"yuksek", "orta", "dusuk"}
-FIELDS = {"n", "kapsam", "yon", "guven", "not"}
-ALL = "TUMU"
+LABELS = {"positive", "negative", "neutral"}
+CONFIDENCES = {"high", "medium", "low"}
+FIELDS = {"n", "label", "confidence", "reason"}
 
 
-def rules_version():
-    return hashlib.md5(RULES.read_bytes()).hexdigest()[:8]
-
-
-def answer_lines(text):
-    """JSON lines out of the model's answer: tolerate code fences and blank lines."""
-    out = []
-    for line in text.splitlines():
-        line = line.strip()
-        if not line or line.startswith("```"):
-            continue
-        out.append(line)
-    return out
+def prompt_version():
+    return hashlib.md5(PROMPT.read_bytes()).hexdigest()[:8]
 
 
 def validate(text, expected):
-    """Parse and check the answer against the batch's item ids. Returns (records, errors).
-
-    Error messages are Turkish on purpose: they are shown to the model on retry, as in FinTreX.
-    """
+    """Parse and check the model's answer against the batch's item ids. Returns (records, errors)."""
     records, errors, seen = [], [], set()
-    for i, line in enumerate(answer_lines(text), 1):
+    lines = [l.strip() for l in text.splitlines() if l.strip() and not l.strip().startswith("```")]
+    for i, line in enumerate(lines, 1):
         try:
             r = json.loads(line)
         except json.JSONDecodeError:
-            errors.append(f"satır {i}: geçerli JSON değil: {line[:80]}")
+            errors.append(f"line {i}: not valid JSON: {line[:80]}")
             continue
         if not isinstance(r, dict):
-            errors.append(f"satır {i}: nesne değil")
+            errors.append(f"line {i}: not an object")
             continue
         n = r.get("n")
-        extra = set(r) - FIELDS
-        if extra:
-            errors.append(f"{n}: bilinmeyen alan {sorted(extra)}")
+        if set(r) - FIELDS:
+            errors.append(f"{n}: unknown fields {sorted(set(r) - FIELDS)}")
         if n not in expected:
-            errors.append(f"satır {i}: bilinmeyen n={n!r}")
+            errors.append(f"line {i}: unknown n={n!r}")
             continue
         if n in seen:
-            errors.append(f"{n}: iki kez yazılmış")
+            errors.append(f"{n}: written twice")
             continue
         seen.add(n)
-        scope, direction, confidence = r.get("kapsam"), r.get("yon"), r.get("guven")
-        if scope not in SCOPES:
-            errors.append(f"{n}: kapsam geçersiz {scope!r}")
-        if confidence not in CONFIDENCES:
-            errors.append(f"{n}: guven geçersiz {confidence!r}")
-        if not isinstance(r.get("not", ""), str):
-            errors.append(f"{n}: not metin değil")
-        if not isinstance(direction, dict):
-            errors.append(f"{n}: yon nesne değil")
-            continue
-        for k, v in direction.items():
-            if k != ALL and k not in STOCKS:
-                errors.append(f"{n}: {k} izlenen 95 hisseden biri değil")
-            if not isinstance(v, int) or isinstance(v, bool) or not -2 <= v <= 2:
-                errors.append(f"{n}: {k} yönü -2..2 tam sayı olmalı, {v!r} yazılmış")
-        if scope == "yok" and direction:
-            errors.append(f"{n}: kapsam yok ise yon boş olmalı")
-        if scope == "makro" and set(direction) != {ALL}:
-            errors.append(f"{n}: makro için yon yalnız TUMU içermeli")
-        if scope in ("hisse", "sektor") and (not direction or ALL in direction):
-            errors.append(f"{n}: {scope} için en az bir hisse kodu gerekli, TUMU olmamalı")
+        if r.get("label") not in LABELS:
+            errors.append(f"{n}: label must be one of {sorted(LABELS)}, got {r.get('label')!r}")
+        if r.get("confidence") not in CONFIDENCES:
+            errors.append(f"{n}: confidence must be one of {sorted(CONFIDENCES)}, got {r.get('confidence')!r}")
+        if not isinstance(r.get("reason", ""), str):
+            errors.append(f"{n}: reason must be a string")
         records.append(r)
     missing = [n for n in expected if n not in seen]
     if missing:
-        errors.append(f"eksik haberler: {', '.join(missing[:20])}{' ...' if len(missing) > 20 else ''}")
+        errors.append(f"missing items: {', '.join(missing[:20])}{' ...' if len(missing) > 20 else ''}")
     return records, errors

@@ -1,0 +1,40 @@
+{"n": "n01", "label": "neutral", "confidence": "high", "reason": "routine IR manager departure", "record_id": "kap:1109573", "company": "GUBRF"}
+{"n": "n02", "label": "positive", "confidence": "high", "reason": "2022 net profit up 117% year on year", "record_id": "kap:1109576", "company": "ANSGR"}
+{"n": "n03", "label": "positive", "confidence": "high", "reason": "2022 net profit up 124% year on year", "record_id": "kap:1109578", "company": "ANSGR"}
+{"n": "n04", "label": "positive", "confidence": "high", "reason": "2022 revenue +197%, net profit +114%", "record_id": "kap:1109581", "company": "SISE"}
+{"n": "n05", "label": "positive", "confidence": "medium", "reason": "press release on strong 2022 sales growth", "record_id": "kap:1109584", "company": "SISE"}
+{"n": "n06", "label": "neutral", "confidence": "high", "reason": "ISMEN only intermediary for CELHA tender offer", "record_id": "kap:1109586", "company": "ISMEN"}
+{"n": "n07", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1109597", "company": "TURSG"}
+{"n": "n08", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1109600", "company": "MPARK"}
+{"n": "n09", "label": "neutral", "confidence": "medium", "reason": "no significant earthquake damage, production continues", "record_id": "kap:1109769", "company": "SASA"}
+{"n": "n10", "label": "neutral", "confidence": "medium", "reason": "no major damage found, assessments ongoing", "record_id": "kap:1109931", "company": "AKENR"}
+{"n": "n11", "label": "neutral", "confidence": "high", "reason": "internal merger with 100% subsidiary", "record_id": "kap:1109969", "company": "ZOREN"}
+{"n": "n12", "label": "neutral", "confidence": "medium", "reason": "plants unaffected by quake; webcast postponed", "record_id": "kap:1110046", "company": "SISE"}
+{"n": "n13", "label": "neutral", "confidence": "medium", "reason": "small ~6M USD capital injection into JV", "record_id": "kap:1110116", "company": "AYGAZ"}
+{"n": "n14", "label": "negative", "confidence": "medium", "reason": "adverse ruling; provision set for 22.4M USD, small for bank", "record_id": "kap:1110118", "company": "ISCTR"}
+{"n": "n15", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1110139", "company": "TURSG"}
+{"n": "n16", "label": "neutral", "confidence": "medium", "reason": "appeal filed in ongoing lawsuit, no operational effect", "record_id": "kap:1110146", "company": "GUBRF"}
+{"n": "n17", "label": "neutral", "confidence": "high", "reason": "routine finance director change", "record_id": "kap:1110147", "company": "GUBRF"}
+{"n": "n18", "label": "neutral", "confidence": "high", "reason": "ISMEN only intermediary for CELHA tender offer", "record_id": "kap:1110152", "company": "ISMEN"}
+{"n": "n19", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1110158", "company": "MPARK"}
+{"n": "n20", "label": "positive", "confidence": "medium", "reason": "new buyback program under way", "record_id": "kap:1110162", "company": "BIMAS"}
+{"n": "n21", "label": "positive", "confidence": "high", "reason": "48.9M USD tax refund collected, 7.5M USD interest income", "record_id": "kap:1110163", "company": "BRSAN"}
+{"n": "n22", "label": "positive", "confidence": "high", "reason": "2022 net profit up 357%, net interest income +143%", "record_id": "kap:1110170", "company": "ISCTR"}
+{"n": "n23", "label": "positive", "confidence": "medium", "reason": "strong 2022 results beat guidance; 2023 outlook shared", "record_id": "kap:1110171", "company": "ISCTR"}
+{"n": "n24", "label": "positive", "confidence": "high", "reason": "2022 net profit up 125%, revenue +88%", "record_id": "kap:1110174", "company": "TTRAK"}
+{"n": "n25", "label": "positive", "confidence": "medium", "reason": "investor presentation on strong 2022 results", "record_id": "kap:1110176", "company": "TTRAK"}
+{"n": "n26", "label": "positive", "confidence": "high", "reason": "board proposes 2022 cash dividend", "record_id": "kap:1110177", "company": "TTRAK"}
+{"n": "n27", "label": "positive", "confidence": "high", "reason": "new 2.09M USD solar plant contract", "record_id": "kap:1110192", "company": "GESAN"}
+{"n": "n28", "label": "positive", "confidence": "high", "reason": "additional order of 1.41B TL + 50.3M USD", "record_id": "kap:1110201", "company": "ASELS"}
+{"n": "n29", "label": "neutral", "confidence": "high", "reason": "repeat of merger notice with 100% subsidiary", "record_id": "kap:1110676", "company": "ZOREN"}
+{"n": "n30", "label": "neutral", "confidence": "high", "reason": "small earthquake donation within 1M TL limit", "record_id": "kap:1110678", "company": "EGEEN"}
+{"n": "n31", "label": "neutral", "confidence": "medium", "reason": "routine 700M TL loan drawdown", "record_id": "kap:1110787", "company": "EKGYO"}
+{"n": "n32", "label": "neutral", "confidence": "high", "reason": "subsidiary name change, procedural", "record_id": "kap:1110835", "company": "GLYHO"}
+{"n": "n33", "label": "neutral", "confidence": "high", "reason": "small in-kind earthquake aid", "record_id": "kap:1110839", "company": "BERA"}
+{"n": "n34", "label": "positive", "confidence": "medium", "reason": "ongoing buyback to narrow NAV discount", "record_id": "kap:1110852", "company": "SAHOL"}
+{"n": "n35", "label": "neutral", "confidence": "high", "reason": "ISMEN only intermediary for CELHA tender offer", "record_id": "kap:1110853", "company": "ISMEN"}
+{"n": "n36", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1110855", "company": "HALKB"}
+{"n": "n37", "label": "neutral", "confidence": "high", "reason": "board representative change", "record_id": "kap:1110879", "company": "OYAKC"}
+{"n": "n38", "label": "positive", "confidence": "medium", "reason": "share buyback for price stability", "record_id": "kap:1110885", "company": "VAKBN"}
+{"n": "n39", "label": "neutral", "confidence": "low", "reason": "MoU ended; alternative battery partners under review", "record_id": "kap:1110886", "company": "FROTO"}
+{"n": "n40", "label": "neutral", "confidence": "low", "reason": "MoU ended; alternatives under evaluation, minor for Koç", "record_id": "kap:1110886", "company": "KCHOL"}

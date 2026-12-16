@@ -1,0 +1,40 @@
+{"n": "n01", "label": "neutral", "confidence": "high", "reason": "tiny 100k nominal purchase by parent bank, 0.02% stake", "record_id": "kap:1114521", "company": "ANSGR"}
+{"n": "n02", "label": "neutral", "confidence": "high", "reason": "tiny share purchase of subsidiary, negligible for the bank", "record_id": "kap:1114521", "company": "ISCTR"}
+{"n": "n03", "label": "positive", "confidence": "medium", "reason": "buyback program started, small initial purchase", "record_id": "kap:1114524", "company": "ARDYZ"}
+{"n": "n04", "label": "positive", "confidence": "medium", "reason": "ongoing buyback, 1.81% of capital repurchased", "record_id": "kap:1114544", "company": "TURSG"}
+{"n": "n05", "label": "positive", "confidence": "high", "reason": "January passengers +38%, load factor up 10.1 points", "record_id": "kap:1114545", "company": "PGSUS"}
+{"n": "n06", "label": "positive", "confidence": "medium", "reason": "208 MW wind plus storage pre-licence application", "record_id": "kap:1114546", "company": "ALARK"}
+{"n": "n07", "label": "neutral", "confidence": "medium", "reason": "10M TL donation fund, small for the holding", "record_id": "kap:1114547", "company": "ALARK"}
+{"n": "n08", "label": "positive", "confidence": "high", "reason": "buyback budget raised from 180M to 380M TL", "record_id": "kap:1114548", "company": "ALARK"}
+{"n": "n09", "label": "neutral", "confidence": "medium", "reason": "new cyber security company, no financial details", "record_id": "kap:1114555", "company": "TCELL"}
+{"n": "n10", "label": "negative", "confidence": "medium", "reason": "up to 3.5B TL earthquake donation, sizeable cash outflow", "record_id": "kap:1114556", "company": "TCELL"}
+{"n": "n11", "label": "positive", "confidence": "low", "reason": "new Uzbekistan subsidiary for exports, small scale", "record_id": "kap:1114557", "company": "ARDYZ"}
+{"n": "n12", "label": "negative", "confidence": "medium", "reason": "2022 net profit down 11% year on year", "record_id": "kap:1114578", "company": "TURSG"}
+{"n": "n13", "label": "negative", "confidence": "medium", "reason": "consolidated 2022 net profit down 11%", "record_id": "kap:1114580", "company": "TURSG"}
+{"n": "n14", "label": "positive", "confidence": "medium", "reason": "buyback continuing, 50,000 shares bought", "record_id": "kap:1114582", "company": "BIMAS"}
+{"n": "n15", "label": "neutral", "confidence": "high", "reason": "8M TL donation, negligible for Pegasus", "record_id": "kap:1114597", "company": "PGSUS"}
+{"n": "n16", "label": "positive", "confidence": "high", "reason": "radar order 976M TL plus 97M USD", "record_id": "kap:1114715", "company": "ASELS"}
+{"n": "n17", "label": "positive", "confidence": "high", "reason": "air defence contract amendment, 29M EUR plus 187M TL", "record_id": "kap:1114785", "company": "ASELS"}
+{"n": "n18", "label": "positive", "confidence": "high", "reason": "January gross premiums up 117.4% year on year", "record_id": "kap:1114790", "company": "ANSGR"}
+{"n": "n19", "label": "neutral", "confidence": "medium", "reason": "40M TL earthquake donation, minor for the company", "record_id": "kap:1114793", "company": "ECZYT"}
+{"n": "n20", "label": "neutral", "confidence": "high", "reason": "small earthquake aid, about 3M TL in kind", "record_id": "kap:1114860", "company": "RYSAS"}
+{"n": "n21", "label": "positive", "confidence": "high", "reason": "new 59.6M EUR solar plant contract", "record_id": "kap:1114868", "company": "GESAN"}
+{"n": "n22", "label": "positive", "confidence": "high", "reason": "2022 net profit up about 9x to 14.75B TL", "record_id": "kap:1114885", "company": "HALKB"}
+{"n": "n23", "label": "positive", "confidence": "high", "reason": "2022 consolidated net profit up 742%", "record_id": "kap:1114886", "company": "HALKB"}
+{"n": "n24", "label": "neutral", "confidence": "high", "reason": "routine board member resignation", "record_id": "kap:1114895", "company": "TKFEN"}
+{"n": "n25", "label": "neutral", "confidence": "high", "reason": "routine consumer relations officer appointment", "record_id": "kap:1114897", "company": "ALBRK"}
+{"n": "n26", "label": "positive", "confidence": "medium", "reason": "ongoing buyback, 25,000 shares bought", "record_id": "kap:1114915", "company": "ARDYZ"}
+{"n": "n27", "label": "positive", "confidence": "medium", "reason": "cash dividend of 219.8M TL proposed, small vs profit", "record_id": "kap:1114925", "company": "AYGAZ"}
+{"n": "n28", "label": "neutral", "confidence": "medium", "reason": "Ultia platform transfer, small effect and unclear value", "record_id": "kap:1114928", "company": "TCELL"}
+{"n": "n29", "label": "positive", "confidence": "medium", "reason": "buyback up to 2.25B TL being executed", "record_id": "kap:1114937", "company": "HALKB"}
+{"n": "n30", "label": "positive", "confidence": "medium", "reason": "ongoing buyback, 4.26% of capital held", "record_id": "kap:1114940", "company": "MPARK"}
+{"n": "n31", "label": "positive", "confidence": "high", "reason": "2022 revenue +210%, net profit +401%", "record_id": "kap:1114951", "company": "AKCNS"}
+{"n": "n32", "label": "positive", "confidence": "high", "reason": "Q4 EBITDA up 419%, strong results; part of profit one-off", "record_id": "kap:1114955", "company": "AKCNS"}
+{"n": "n33", "label": "positive", "confidence": "medium", "reason": "buyback executed, 9.7M shares bought", "record_id": "kap:1114969", "company": "VAKBN"}
+{"n": "n34", "label": "negative", "confidence": "medium", "reason": "production halted after quake; damage insured, not material", "record_id": "kap:1114974", "company": "ISDMR"}
+{"n": "n35", "label": "positive", "confidence": "medium", "reason": "9B TL buyback program in progress", "record_id": "kap:1114976", "company": "THYAO"}
+{"n": "n36", "label": "neutral", "confidence": "high", "reason": "routine board representative change", "record_id": "kap:1114981", "company": "EREGL"}
+{"n": "n37", "label": "neutral", "confidence": "high", "reason": "routine board representative change", "record_id": "kap:1114984", "company": "ISDMR"}
+{"n": "n38", "label": "negative", "confidence": "medium", "reason": "operating profit down 24%, net profit down 6% despite revenue", "record_id": "kap:1114997", "company": "VESBE"}
+{"n": "n39", "label": "positive", "confidence": "medium", "reason": "buyback renewed, 600M TL fund and 60M shares", "record_id": "kap:1115000", "company": "TURSG"}
+{"n": "n40", "label": "positive", "confidence": "medium", "reason": "ongoing buyback, 9.14M shares bought", "record_id": "kap:1115001", "company": "EKGYO"}

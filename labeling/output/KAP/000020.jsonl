@@ -1,0 +1,40 @@
+{"n": "n01", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily purchase", "record_id": "kap:1120093", "company": "EKGYO"}
+{"n": "n02", "label": "positive", "confidence": "medium", "reason": "buyback program purchase, small daily size", "record_id": "kap:1120096", "company": "THYAO"}
+{"n": "n03", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily purchase", "record_id": "kap:1120136", "company": "MPARK"}
+{"n": "n04", "label": "negative", "confidence": "high", "reason": "2022 net profit fell 44%, operating profit down 41%", "record_id": "kap:1120202", "company": "KRDMD"}
+{"n": "n05", "label": "positive", "confidence": "medium", "reason": "cash dividend proposed for 2022 profit", "record_id": "kap:1120211", "company": "KRDMD"}
+{"n": "n06", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily purchase", "record_id": "kap:1120212", "company": "TURSG"}
+{"n": "n07", "label": "neutral", "confidence": "low", "reason": "operating profit up strongly but net profit fell 62%", "record_id": "kap:1120253", "company": "ENKAI"}
+{"n": "n08", "label": "neutral", "confidence": "high", "reason": "routine independent board candidate nominations", "record_id": "kap:1120525", "company": "GWIND"}
+{"n": "n09", "label": "neutral", "confidence": "high", "reason": "routine deputy general manager change", "record_id": "kap:1120535", "company": "TURSG"}
+{"n": "n10", "label": "neutral", "confidence": "high", "reason": "internal organizational restructuring", "record_id": "kap:1120562", "company": "KRDMD"}
+{"n": "n11", "label": "neutral", "confidence": "high", "reason": "routine executive change due to retirement", "record_id": "kap:1120610", "company": "ASELS"}
+{"n": "n12", "label": "positive", "confidence": "high", "reason": "2.18B TL cash dividend proposed", "record_id": "kap:1120619", "company": "ENKAI"}
+{"n": "n13", "label": "positive", "confidence": "high", "reason": "cash dividend of 0.25 TL per share proposed", "record_id": "kap:1120622", "company": "SELEC"}
+{"n": "n14", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback program transactions", "record_id": "kap:1120630", "company": "ALBRK"}
+{"n": "n15", "label": "positive", "confidence": "high", "reason": "swing to net profit, revenue up 90%", "record_id": "kap:1120636", "company": "RYSAS"}
+{"n": "n16", "label": "neutral", "confidence": "high", "reason": "tiny support services subsidiary established", "record_id": "kap:1120650", "company": "THYAO"}
+{"n": "n17", "label": "positive", "confidence": "medium", "reason": "cash dividend proposal for 2022", "record_id": "kap:1120653", "company": "SISE"}
+{"n": "n18", "label": "neutral", "confidence": "high", "reason": "routine independent board member application to SPK", "record_id": "kap:1120655", "company": "BRSAN"}
+{"n": "n19", "label": "neutral", "confidence": "medium", "reason": "24 new stores offset by earthquake-damaged stores", "record_id": "kap:1120660", "company": "MGROS"}
+{"n": "n20", "label": "positive", "confidence": "high", "reason": "swing to 7.1B TL net profit, revenue up 301%", "record_id": "kap:1120680", "company": "PGSUS"}
+{"n": "n21", "label": "positive", "confidence": "high", "reason": "record 2022 results, EBITDA up 228%, growth plans", "record_id": "kap:1120682", "company": "PGSUS"}
+{"n": "n22", "label": "positive", "confidence": "medium", "reason": "buyback program purchase, small size", "record_id": "kap:1120690", "company": "BIMAS"}
+{"n": "n23", "label": "negative", "confidence": "medium", "reason": "net loss of 1.57B TL despite narrowing", "record_id": "kap:1120694", "company": "AKENR"}
+{"n": "n24", "label": "negative", "confidence": "medium", "reason": "no dividend due to net loss", "record_id": "kap:1120696", "company": "AKENR"}
+{"n": "n25", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily purchase", "record_id": "kap:1120699", "company": "MPARK"}
+{"n": "n26", "label": "neutral", "confidence": "medium", "reason": "no dividend due to accumulated losses; expected", "record_id": "kap:1120707", "company": "PGSUS"}
+{"n": "n27", "label": "neutral", "confidence": "high", "reason": "routine management appointment", "record_id": "kap:1120889", "company": "TKFEN"}
+{"n": "n28", "label": "positive", "confidence": "low", "reason": "major shareholder small share purchase", "record_id": "kap:1120973", "company": "AKSA"}
+{"n": "n29", "label": "positive", "confidence": "medium", "reason": "new 1.6M USD order, small relative effect", "record_id": "kap:1121126", "company": "GESAN"}
+{"n": "n30", "label": "neutral", "confidence": "medium", "reason": "sale of minor non-core 30% stake", "record_id": "kap:1121150", "company": "THYAO"}
+{"n": "n31", "label": "neutral", "confidence": "high", "reason": "routine donation cap set for general assembly", "record_id": "kap:1121186", "company": "AKSA"}
+{"n": "n32", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback program transactions", "record_id": "kap:1121195", "company": "ALBRK"}
+{"n": "n33", "label": "positive", "confidence": "medium", "reason": "600% bonus share issue procedural step", "record_id": "kap:1121211", "company": "TUPRS"}
+{"n": "n34", "label": "positive", "confidence": "high", "reason": "large cash dividend, 241% gross proposed", "record_id": "kap:1121232", "company": "AKSA"}
+{"n": "n35", "label": "positive", "confidence": "low", "reason": "fund manager increased stake to 20%", "record_id": "kap:1121248", "company": "TUKAS"}
+{"n": "n36", "label": "positive", "confidence": "medium", "reason": "190M TL cash dividend proposed", "record_id": "kap:1121250", "company": "DOHOL"}
+{"n": "n37", "label": "neutral", "confidence": "high", "reason": "subsidiary general manager appointment", "record_id": "kap:1121269", "company": "TKFEN"}
+{"n": "n38", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily purchase", "record_id": "kap:1121270", "company": "MPARK"}
+{"n": "n39", "label": "positive", "confidence": "high", "reason": "net profit up 112%, gross profit up 106%", "record_id": "kap:1121278", "company": "EKGYO"}
+{"n": "n40", "label": "positive", "confidence": "high", "reason": "consolidated net profit up 125%", "record_id": "kap:1121279", "company": "EKGYO"}

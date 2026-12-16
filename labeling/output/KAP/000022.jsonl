@@ -1,0 +1,40 @@
+{"n": "n01", "label": "positive", "confidence": "high", "reason": "won 568,760 USD tender, contract invitation received", "record_id": "kap:1122231", "company": "GESAN"}
+{"n": "n02", "label": "positive", "confidence": "high", "reason": "cash dividend approved, 14.25 TL gross per share", "record_id": "kap:1122330", "company": "FROTO"}
+{"n": "n03", "label": "neutral", "confidence": "medium", "reason": "intra-group GYO share purchase from parent; completion of earlier deal", "record_id": "kap:1122402", "company": "DOAS"}
+{"n": "n04", "label": "negative", "confidence": "medium", "reason": "no cash dividend despite large profit; investment period", "record_id": "kap:1122404", "company": "ISDMR"}
+{"n": "n05", "label": "negative", "confidence": "medium", "reason": "no cash dividend despite 18bn TL profit", "record_id": "kap:1122423", "company": "EREGL"}
+{"n": "n06", "label": "positive", "confidence": "medium", "reason": "new share buyback program proposed to general assembly", "record_id": "kap:1122424", "company": "EREGL"}
+{"n": "n07", "label": "positive", "confidence": "high", "reason": "200% bonus share issue proposed from profit", "record_id": "kap:1122439", "company": "TUKAS"}
+{"n": "n08", "label": "neutral", "confidence": "medium", "reason": "sale of idle land 65M TL to related party, small effect", "record_id": "kap:1122440", "company": "TUKAS"}
+{"n": "n09", "label": "positive", "confidence": "medium", "reason": "ongoing daily share buyback", "record_id": "kap:1122445", "company": "SAHOL"}
+{"n": "n10", "label": "positive", "confidence": "high", "reason": "2022 net profit up 120%, revenue up 49%", "record_id": "kap:1122450", "company": "TCELL"}
+{"n": "n11", "label": "positive", "confidence": "medium", "reason": "FY2022 results press release showing strong growth", "record_id": "kap:1122453", "company": "TCELL"}
+{"n": "n12", "label": "neutral", "confidence": "medium", "reason": "routine subsidiary sukuk issuance approval", "record_id": "kap:1122460", "company": "TCELL"}
+{"n": "n13", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1122536", "company": "MPARK"}
+{"n": "n14", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1122538", "company": "TURSG"}
+{"n": "n15", "label": "positive", "confidence": "high", "reason": "Feb passengers up 22%, capacity up 28%, load factor 81%", "record_id": "kap:1122606", "company": "THYAO"}
+{"n": "n16", "label": "neutral", "confidence": "medium", "reason": "shareholder proxy solicitation by fund manager; unclear direction", "record_id": "kap:1122693", "company": "TKFEN"}
+{"n": "n17", "label": "neutral", "confidence": "high", "reason": "routine D&O insurance renewal", "record_id": "kap:1122798", "company": "CCOLA"}
+{"n": "n18", "label": "positive", "confidence": "high", "reason": "net profit up 235%, revenue up 77%", "record_id": "kap:1122846", "company": "TRGYO"}
+{"n": "n19", "label": "positive", "confidence": "high", "reason": "consolidated net profit up 247%, revenue up 79%", "record_id": "kap:1122848", "company": "TRGYO"}
+{"n": "n20", "label": "negative", "confidence": "medium", "reason": "65% rights issue approved; dilutive but funds growth", "record_id": "kap:1122868", "company": "KATMR"}
+{"n": "n21", "label": "positive", "confidence": "high", "reason": "swing to profit, revenue up 109%", "record_id": "kap:1122872", "company": "KATMR"}
+{"n": "n22", "label": "positive", "confidence": "high", "reason": "cash dividend proposal 41% of capital", "record_id": "kap:1122873", "company": "ECILC"}
+{"n": "n23", "label": "positive", "confidence": "high", "reason": "cash dividend proposal 190% of capital", "record_id": "kap:1122876", "company": "ECZYT"}
+{"n": "n24", "label": "negative", "confidence": "medium", "reason": "150M EUR loan with share pledge to fund related-party purchase", "record_id": "kap:1122906", "company": "DOAS"}
+{"n": "n25", "label": "positive", "confidence": "high", "reason": "net profit up 150%, revenue up 104%", "record_id": "kap:1122909", "company": "BERA"}
+{"n": "n26", "label": "neutral", "confidence": "high", "reason": "no tender offer obligation, intra-group transfer; procedural", "record_id": "kap:1122914", "company": "DOAS"}
+{"n": "n27", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback", "record_id": "kap:1122920", "company": "MPARK"}
+{"n": "n28", "label": "neutral", "confidence": "low", "reason": "shareholder sold stake in Kızılbük off-market; affects SNGYO unclear", "record_id": "kap:1122924", "company": "SNGYO"}
+{"n": "n29", "label": "positive", "confidence": "medium", "reason": "ongoing buyback program transactions", "record_id": "kap:1122926", "company": "ALBRK"}
+{"n": "n30", "label": "neutral", "confidence": "high", "reason": "routine board role allocation", "record_id": "kap:1122937", "company": "FROTO"}
+{"n": "n31", "label": "negative", "confidence": "high", "reason": "net profit down 55%, operating profit down 64%", "record_id": "kap:1122956", "company": "VESTL"}
+{"n": "n32", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, 510k nominal bought", "record_id": "kap:1122965", "company": "SAHOL"}
+{"n": "n33", "label": "positive", "confidence": "high", "reason": "swing to profit, revenue up 239%", "record_id": "kap:1122993", "company": "GLYHO"}
+{"n": "n34", "label": "neutral", "confidence": "medium", "reason": "operating profit up strongly but still net loss, smaller", "record_id": "kap:1123006", "company": "ULKER"}
+{"n": "n35", "label": "positive", "confidence": "high", "reason": "net profit up 634%, revenue up 109%", "record_id": "kap:1123048", "company": "SOKM"}
+{"n": "n36", "label": "positive", "confidence": "high", "reason": "net profit up 103%, revenue doubled", "record_id": "kap:1123053", "company": "ARDYZ"}
+{"n": "n37", "label": "positive", "confidence": "medium", "reason": "2023 guidance: 80% sales growth, 750 new stores", "record_id": "kap:1123060", "company": "SOKM"}
+{"n": "n38", "label": "neutral", "confidence": "high", "reason": "routine CFO appointment", "record_id": "kap:1123126", "company": "PETKM"}
+{"n": "n39", "label": "positive", "confidence": "high", "reason": "net profit up 798%, revenue up 253%", "record_id": "kap:1123127", "company": "ALARK"}
+{"n": "n40", "label": "neutral", "confidence": "medium", "reason": "new 320M TL investment subsidiary established", "record_id": "kap:1123135", "company": "ALARK"}

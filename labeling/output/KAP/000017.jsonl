@@ -1,0 +1,40 @@
+{"n": "n01", "label": "negative", "confidence": "high", "reason": "no dividend due to capital adequacy below 135%", "record_id": "kap:1116889", "company": "ANSGR"}
+{"n": "n02", "label": "neutral", "confidence": "high", "reason": "routine board member replacement", "record_id": "kap:1116897", "company": "KORDS"}
+{"n": "n03", "label": "positive", "confidence": "high", "reason": "cash and bonus share dividend proposed", "record_id": "kap:1116899", "company": "ALGYO"}
+{"n": "n04", "label": "neutral", "confidence": "high", "reason": "Fitch ratings affirmed, outlook unchanged", "record_id": "kap:1116975", "company": "GARAN"}
+{"n": "n05", "label": "positive", "confidence": "high", "reason": "large cash dividend, 173% of paid-in capital", "record_id": "kap:1116997", "company": "AKBNK"}
+{"n": "n06", "label": "neutral", "confidence": "high", "reason": "Fitch ratings affirmed, no change", "record_id": "kap:1117058", "company": "ISCTR"}
+{"n": "n07", "label": "neutral", "confidence": "high", "reason": "Fitch ratings affirmed, no change", "record_id": "kap:1117066", "company": "YKBNK"}
+{"n": "n08", "label": "neutral", "confidence": "high", "reason": "ESG policy and committee, routine", "record_id": "kap:1117070", "company": "EGEEN"}
+{"n": "n09", "label": "neutral", "confidence": "medium", "reason": "small share purchase by 21% shareholder", "record_id": "kap:1117077", "company": "AKSA"}
+{"n": "n10", "label": "neutral", "confidence": "high", "reason": "Fitch ratings affirmed, no change", "record_id": "kap:1117100", "company": "AKBNK"}
+{"n": "n11", "label": "negative", "confidence": "medium", "reason": "no dividend proposed; profit retained", "record_id": "kap:1117234", "company": "ALBRK"}
+{"n": "n12", "label": "positive", "confidence": "high", "reason": "2022 net profit up 91%, revenue up 144%", "record_id": "kap:1117242", "company": "CCOLA"}
+{"n": "n13", "label": "positive", "confidence": "medium", "reason": "strong 2022 results summary, EBITDA +116%", "record_id": "kap:1117246", "company": "CCOLA"}
+{"n": "n14", "label": "positive", "confidence": "high", "reason": "cash dividend proposal of 720M TL", "record_id": "kap:1117247", "company": "CCOLA"}
+{"n": "n15", "label": "positive", "confidence": "high", "reason": "2022 revenue doubled, net profit up 57%", "record_id": "kap:1117262", "company": "LOGO"}
+{"n": "n16", "label": "positive", "confidence": "high", "reason": "87.5% bonus share issue from internal sources", "record_id": "kap:1117266", "company": "TTRAK"}
+{"n": "n17", "label": "positive", "confidence": "medium", "reason": "share buyback transactions under program", "record_id": "kap:1117267", "company": "ALBRK"}
+{"n": "n18", "label": "neutral", "confidence": "medium", "reason": "denies rumored carbon fiber deal; no agreement", "record_id": "kap:1117272", "company": "AKSA"}
+{"n": "n19", "label": "neutral", "confidence": "medium", "reason": "annual presentation published, no figures given", "record_id": "kap:1117304", "company": "BRSAN"}
+{"n": "n20", "label": "neutral", "confidence": "medium", "reason": "investor presentation for earnings call", "record_id": "kap:1117320", "company": "LOGO"}
+{"n": "n21", "label": "positive", "confidence": "medium", "reason": "small daily buyback under ongoing program", "record_id": "kap:1117348", "company": "MPARK"}
+{"n": "n22", "label": "positive", "confidence": "high", "reason": "250M TL cash dividend proposed", "record_id": "kap:1117383", "company": "AKCNS"}
+{"n": "n23", "label": "neutral", "confidence": "high", "reason": "routine auditor proposal", "record_id": "kap:1117384", "company": "AKCNS"}
+{"n": "n24", "label": "positive", "confidence": "medium", "reason": "buyback program with daily purchases", "record_id": "kap:1117394", "company": "BIMAS"}
+{"n": "n25", "label": "positive", "confidence": "medium", "reason": "share buyback transactions continuing", "record_id": "kap:1117426", "company": "TURSG"}
+{"n": "n26", "label": "positive", "confidence": "high", "reason": "net profit up 238%, revenue up 129%", "record_id": "kap:1117443", "company": "CIMSA"}
+{"n": "n27", "label": "positive", "confidence": "medium", "reason": "strong results, though profit aided by one-offs", "record_id": "kap:1117445", "company": "CIMSA"}
+{"n": "n28", "label": "neutral", "confidence": "medium", "reason": "tiny share purchase by affiliated parent", "record_id": "kap:1117459", "company": "HEKTS"}
+{"n": "n29", "label": "neutral", "confidence": "high", "reason": "small subsidiary set up in Hungary", "record_id": "kap:1117487", "company": "ZOREN"}
+{"n": "n30", "label": "positive", "confidence": "high", "reason": "cash dividend proposal of 720M TL", "record_id": "kap:1117500", "company": "CCOLA"}
+{"n": "n31", "label": "neutral", "confidence": "medium", "reason": "small solar plant application, unlicensed", "record_id": "kap:1117520", "company": "MAVI"}
+{"n": "n32", "label": "positive", "confidence": "high", "reason": "150M TL cash dividend proposed", "record_id": "kap:1117538", "company": "LOGO"}
+{"n": "n33", "label": "neutral", "confidence": "medium", "reason": "400M TL loan, small for company", "record_id": "kap:1117539", "company": "EKGYO"}
+{"n": "n34", "label": "positive", "confidence": "high", "reason": "new 80M TL share buyback program", "record_id": "kap:1117543", "company": "BERA"}
+{"n": "n35", "label": "positive", "confidence": "high", "reason": "new 30M TL share buyback program", "record_id": "kap:1117544", "company": "BERA"}
+{"n": "n36", "label": "positive", "confidence": "medium", "reason": "JCR rating report cites strong financials", "record_id": "kap:1117548", "company": "AKSA"}
+{"n": "n37", "label": "neutral", "confidence": "high", "reason": "routine deputy GM appointment", "record_id": "kap:1117550", "company": "AKCNS"}
+{"n": "n38", "label": "neutral", "confidence": "medium", "reason": "AAA(Trk) top national rating, intl BB negative outlook", "record_id": "kap:1117552", "company": "AKSA"}
+{"n": "n39", "label": "neutral", "confidence": "medium", "reason": "tender session bidder list only", "record_id": "kap:1117608", "company": "EKGYO"}
+{"n": "n40", "label": "neutral", "confidence": "medium", "reason": "earthquake donation authorization, small", "record_id": "kap:1117633", "company": "ULKER"}

@@ -1,0 +1,40 @@
+{"n": "n01", "label": "neutral", "confidence": "medium", "reason": "earthquake donation, amount unspecified, within annual limit", "record_id": "kap:1113556", "company": "MAVI"}
+{"n": "n02", "label": "neutral", "confidence": "medium", "reason": "200M TL donation, small relative to company size", "record_id": "kap:1113581", "company": "SISE"}
+{"n": "n03", "label": "neutral", "confidence": "medium", "reason": "10M TL earthquake donation, negligible", "record_id": "kap:1113585", "company": "ANHYT"}
+{"n": "n04", "label": "neutral", "confidence": "medium", "reason": "55M TL donation, small relative to bank", "record_id": "kap:1113590", "company": "TSKB"}
+{"n": "n05", "label": "neutral", "confidence": "medium", "reason": "10M TL donation, negligible", "record_id": "kap:1113591", "company": "ANSGR"}
+{"n": "n06", "label": "positive", "confidence": "high", "reason": "2022 net profit up 193%, revenue up 109%", "record_id": "kap:1113628", "company": "AKSA"}
+{"n": "n07", "label": "positive", "confidence": "high", "reason": "buyback up to 750M TL launched", "record_id": "kap:1113629", "company": "YKBNK"}
+{"n": "n08", "label": "neutral", "confidence": "medium", "reason": "London branch closure, risk reduction, limited impact", "record_id": "kap:1113630", "company": "AYGAZ"}
+{"n": "n09", "label": "positive", "confidence": "high", "reason": "large cash dividend, 241% gross of nominal", "record_id": "kap:1113635", "company": "AKSA"}
+{"n": "n10", "label": "neutral", "confidence": "medium", "reason": "routine monthly premium production, no comparison", "record_id": "kap:1113650", "company": "ANHYT"}
+{"n": "n11", "label": "positive", "confidence": "high", "reason": "buyback limit raised to 2.25B TL", "record_id": "kap:1113660", "company": "HALKB"}
+{"n": "n12", "label": "neutral", "confidence": "high", "reason": "hearing adjourned, no effect on operations", "record_id": "kap:1113662", "company": "AGHOL"}
+{"n": "n13", "label": "negative", "confidence": "medium", "reason": "about 250 stores permanently closed by earthquake; insured", "record_id": "kap:1113672", "company": "SOKM"}
+{"n": "n14", "label": "positive", "confidence": "high", "reason": "buyback program of up to 75M TL started", "record_id": "kap:1113674", "company": "ARDYZ"}
+{"n": "n15", "label": "neutral", "confidence": "high", "reason": "tender offer result for CELHA; ISMEN only intermediary", "record_id": "kap:1113676", "company": "ISMEN"}
+{"n": "n16", "label": "positive", "confidence": "medium", "reason": "talks for revenue-sharing real estate project on land", "record_id": "kap:1113678", "company": "ECILC"}
+{"n": "n17", "label": "positive", "confidence": "medium", "reason": "port passengers up 279%, occupancy recovery", "record_id": "kap:1113687", "company": "GLYHO"}
+{"n": "n18", "label": "positive", "confidence": "medium", "reason": "ongoing buyback, 1.51% of capital held", "record_id": "kap:1113695", "company": "TURSG"}
+{"n": "n19", "label": "positive", "confidence": "medium", "reason": "subsidiary IPO application to SPK", "record_id": "kap:1113711", "company": "HEKTS"}
+{"n": "n20", "label": "positive", "confidence": "high", "reason": "2022 net profit up 151%, revenue up 159%", "record_id": "kap:1113717", "company": "HEKTS"}
+{"n": "n21", "label": "neutral", "confidence": "high", "reason": "foundation's minor share purchase, routine", "record_id": "kap:1113728", "company": "ISCTR"}
+{"n": "n22", "label": "negative", "confidence": "medium", "reason": "up to 2B TL donation, sizeable cost", "record_id": "kap:1113745", "company": "TTKOM"}
+{"n": "n23", "label": "positive", "confidence": "medium", "reason": "ongoing buyback, 1.51% of capital held", "record_id": "kap:1113846", "company": "TURSG"}
+{"n": "n24", "label": "positive", "confidence": "medium", "reason": "new 935k EUR export order, small", "record_id": "kap:1114133", "company": "GESAN"}
+{"n": "n25", "label": "positive", "confidence": "medium", "reason": "new order about 9M TL, small", "record_id": "kap:1114135", "company": "GESAN"}
+{"n": "n26", "label": "neutral", "confidence": "medium", "reason": "8M TL donation, negligible", "record_id": "kap:1114177", "company": "ISGYO"}
+{"n": "n27", "label": "neutral", "confidence": "high", "reason": "routine new branch opening", "record_id": "kap:1114323", "company": "ISMEN"}
+{"n": "n28", "label": "positive", "confidence": "medium", "reason": "7.4M EUR transformer order from utility ESO", "record_id": "kap:1114328", "company": "GESAN"}
+{"n": "n29", "label": "neutral", "confidence": "high", "reason": "routine executive change", "record_id": "kap:1114336", "company": "SAHOL"}
+{"n": "n30", "label": "neutral", "confidence": "medium", "reason": "1B TL donation, modest versus company size", "record_id": "kap:1114351", "company": "EKGYO"}
+{"n": "n31", "label": "neutral", "confidence": "high", "reason": "warrant adjustment notice about KOZAL, not ISMEN", "record_id": "kap:1114456", "company": "ISMEN"}
+{"n": "n32", "label": "neutral", "confidence": "high", "reason": "ISCTR buys small stake in İş Finansal Kiralama", "record_id": "kap:1114477", "company": "ISCTR"}
+{"n": "n33", "label": "positive", "confidence": "low", "reason": "R&D project approved, minor effect", "record_id": "kap:1114494", "company": "MIATK"}
+{"n": "n34", "label": "positive", "confidence": "medium", "reason": "ongoing buyback program purchases", "record_id": "kap:1114499", "company": "MPARK"}
+{"n": "n35", "label": "neutral", "confidence": "medium", "reason": "100M TL donation, small for Aselsan", "record_id": "kap:1114500", "company": "ASELS"}
+{"n": "n36", "label": "positive", "confidence": "medium", "reason": "ongoing buyback purchases", "record_id": "kap:1114502", "company": "HALKB"}
+{"n": "n37", "label": "positive", "confidence": "medium", "reason": "buyback purchases under 1B TL program", "record_id": "kap:1114506", "company": "VAKBN"}
+{"n": "n38", "label": "positive", "confidence": "high", "reason": "buyback up to 1B TL launched", "record_id": "kap:1114519", "company": "AKBNK"}
+{"n": "n39", "label": "neutral", "confidence": "medium", "reason": "ANHYT parent buys tiny additional stake", "record_id": "kap:1114520", "company": "ANHYT"}
+{"n": "n40", "label": "neutral", "confidence": "high", "reason": "small stake purchase of ANHYT shares by ISCTR", "record_id": "kap:1114520", "company": "ISCTR"}

@@ -1,0 +1,40 @@
+{"n": "n01", "label": "neutral", "confidence": "high", "reason": "tiny 25k EUR R&D subsidiary setup, negligible size", "record_id": "kap:1102403", "company": "KORDS"}
+{"n": "n02", "label": "neutral", "confidence": "medium", "reason": "routine aggregate property sale/lease disclosure, no direction", "record_id": "kap:1102418", "company": "SNGYO"}
+{"n": "n03", "label": "positive", "confidence": "high", "reason": "new 8.4M USD export order, delivery in 2023", "record_id": "kap:1102511", "company": "KATMR"}
+{"n": "n04", "label": "negative", "confidence": "medium", "reason": "Council of State final rejection of geothermal license extension appeal", "record_id": "kap:1102513", "company": "ZOREN"}
+{"n": "n05", "label": "neutral", "confidence": "high", "reason": "small 20k TL claim, bank says decisions lawful", "record_id": "kap:1102646", "company": "ISCTR"}
+{"n": "n06", "label": "positive", "confidence": "low", "reason": "2022 gross premium 3.5B TL, no comparison given", "record_id": "kap:1102662", "company": "ANHYT"}
+{"n": "n07", "label": "neutral", "confidence": "high", "reason": "EPDK approves minor 1.5 MWp solar addition to license", "record_id": "kap:1102679", "company": "ALARK"}
+{"n": "n08", "label": "positive", "confidence": "medium", "reason": "Dec passenger numbers 20% above 2019, occupancy recovery", "record_id": "kap:1102686", "company": "GLYHO"}
+{"n": "n09", "label": "positive", "confidence": "high", "reason": "2022 gross premiums up 121.3% year on year", "record_id": "kap:1102710", "company": "ANSGR"}
+{"n": "n10", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1102727", "company": "MPARK"}
+{"n": "n11", "label": "positive", "confidence": "medium", "reason": "buyback after share price decline, 3.73% held", "record_id": "kap:1102743", "company": "EKGYO"}
+{"n": "n12", "label": "neutral", "confidence": "high", "reason": "routine D&O insurance policy", "record_id": "kap:1102755", "company": "EGEEN"}
+{"n": "n13", "label": "negative", "confidence": "medium", "reason": "partial loss in land title case, appeal planned, no provision", "record_id": "kap:1102774", "company": "GUBRF"}
+{"n": "n14", "label": "positive", "confidence": "medium", "reason": "Fitch upgrades Ülker rating to B, outlook negative", "record_id": "kap:1102793", "company": "ULKER"}
+{"n": "n15", "label": "positive", "confidence": "medium", "reason": "pre-agreement to acquire hydro plant operating rights, 11.4M USD", "record_id": "kap:1102853", "company": "BTCIM"}
+{"n": "n16", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1102872", "company": "MPARK"}
+{"n": "n17", "label": "neutral", "confidence": "medium", "reason": "Smart Güneş is the seller here; GESAN is the buyer, mentioned as counterparty", "record_id": "kap:1103008", "company": "GESAN"}
+{"n": "n18", "label": "neutral", "confidence": "medium", "reason": "9.5M USD panel purchase for solar projects, supplier contract, no direct revenue", "record_id": "kap:1103009", "company": "GESAN"}
+{"n": "n19", "label": "positive", "confidence": "high", "reason": "licence agreements signed for 1.5B USD propylene investment", "record_id": "kap:1103014", "company": "SASA"}
+{"n": "n20", "label": "negative", "confidence": "medium", "reason": "140% rights issue application dilutes, capital need", "record_id": "kap:1103072", "company": "RYSAS"}
+{"n": "n21", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1103095", "company": "MPARK"}
+{"n": "n22", "label": "neutral", "confidence": "high", "reason": "Karel rights issue completion, Dohol only mentioned", "record_id": "kap:1103096", "company": "DOHOL"}
+{"n": "n23", "label": "neutral", "confidence": "medium", "reason": "Koç buys 0.87% of Arçelik from foundation, negligible", "record_id": "kap:1103107", "company": "ARCLK"}
+{"n": "n24", "label": "neutral", "confidence": "medium", "reason": "small 0.87% stake purchase from related foundation, minor", "record_id": "kap:1103107", "company": "KCHOL"}
+{"n": "n25", "label": "neutral", "confidence": "high", "reason": "routine committee member appointment", "record_id": "kap:1103134", "company": "EGGUB"}
+{"n": "n26", "label": "neutral", "confidence": "high", "reason": "collective bargaining talks start, routine", "record_id": "kap:1103205", "company": "GUBRF"}
+{"n": "n27", "label": "positive", "confidence": "medium", "reason": "subsidiary ranked first in 112.6M TL TEİAŞ tender", "record_id": "kap:1103232", "company": "GESAN"}
+{"n": "n28", "label": "positive", "confidence": "high", "reason": "new 420k USD solar order, positive for revenue", "record_id": "kap:1103233", "company": "GESAN"}
+{"n": "n29", "label": "negative", "confidence": "medium", "reason": "Competition Board opens investigation, possible fine risk", "record_id": "kap:1103246", "company": "TTRAK"}
+{"n": "n30", "label": "neutral", "confidence": "medium", "reason": "rights issue 140% backed by parent, reduces FX debt risk", "record_id": "kap:1103248", "company": "ZOREN"}
+{"n": "n31", "label": "neutral", "confidence": "high", "reason": "general manager retirement, planned", "record_id": "kap:1103295", "company": "ANSGR"}
+{"n": "n32", "label": "neutral", "confidence": "high", "reason": "planned general manager appointment", "record_id": "kap:1103296", "company": "ANSGR"}
+{"n": "n33", "label": "positive", "confidence": "medium", "reason": "ongoing share buyback, small daily amount", "record_id": "kap:1103298", "company": "MPARK"}
+{"n": "n34", "label": "positive", "confidence": "high", "reason": "SPK approves 100% bonus share issue", "record_id": "kap:1103326", "company": "BERA"}
+{"n": "n35", "label": "positive", "confidence": "high", "reason": "SPK approves 100% bonus share issue", "record_id": "kap:1103334", "company": "BERA"}
+{"n": "n36", "label": "neutral", "confidence": "medium", "reason": "rights issue application, 140% backed by parent, correction notice", "record_id": "kap:1103358", "company": "ZOREN"}
+{"n": "n37", "label": "neutral", "confidence": "high", "reason": "minor branch opening approval", "record_id": "kap:1103368", "company": "ISMEN"}
+{"n": "n38", "label": "positive", "confidence": "medium", "reason": "minimum company revenue share raised to 278M TL from 256M TL", "record_id": "kap:1103434", "company": "EKGYO"}
+{"n": "n39", "label": "positive", "confidence": "medium", "reason": "subsidiary ranked first in 70.3M TL TEİAŞ tender", "record_id": "kap:1103476", "company": "GESAN"}
+{"n": "n40", "label": "neutral", "confidence": "high", "reason": "tiny 0.17 MWp rooftop solar unit begins sales", "record_id": "kap:1103477", "company": "ZOREN"}
