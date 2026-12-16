@@ -1,0 +1,40 @@
+{"n": "n01", "kapsam": "yok", "yon": {}, "guven": "yuksek", "not": "", "record_id": "kap:1091696"}
+{"n": "n02", "kapsam": "yok", "yon": {}, "guven": "yuksek", "not": "", "record_id": "kap:1091697"}
+{"n": "n03", "kapsam": "hisse", "yon": {"ISCTR": 0}, "guven": "orta", "not": "Küçük ortak %0,05'lik pay sattı, ihmal edilebilir", "record_id": "kap:1091710"}
+{"n": "n04", "kapsam": "hisse", "yon": {"KARSN": 0}, "guven": "orta", "not": "Ana ortak %5 pay sattı, gelir şirket faaliyetlerine; net yön belirsiz", "record_id": "kap:1091722"}
+{"n": "n05", "kapsam": "hisse", "yon": {"RYSAS": 1}, "guven": "dusuk", "not": "Yönetim kurulu üyesi pay alımı", "record_id": "kap:1091731"}
+{"n": "n06", "kapsam": "hisse", "yon": {"OTKAR": 0}, "guven": "orta", "not": "Personel artışı üretim artışını yansıtıyor, ihmal edilebilir", "record_id": "kap:1091798"}
+{"n": "n07", "kapsam": "hisse", "yon": {"EKGYO": 0}, "guven": "orta", "not": "Rutin kısmi geçici kabul", "record_id": "kap:1091951"}
+{"n": "n08", "kapsam": "hisse", "yon": {"EKGYO": 0}, "guven": "orta", "not": "Rutin kesin kabul", "record_id": "kap:1091952"}
+{"n": "n09", "kapsam": "hisse", "yon": {"EKGYO": 0}, "guven": "orta", "not": "Rutin geçici kabul", "record_id": "kap:1091953"}
+{"n": "n10", "kapsam": "hisse", "yon": {"TRGYO": 0}, "guven": "orta", "not": "Yıllık kira/satış işlemleri bilgilendirmesi", "record_id": "kap:1091998"}
+{"n": "n11", "kapsam": "hisse", "yon": {"ASELS": 1}, "guven": "yuksek", "not": "58 milyon $ aviyonik sözleşme", "record_id": "kap:1092199"}
+{"n": "n12", "kapsam": "hisse", "yon": {"PETKM": 0}, "guven": "orta", "not": "Başkan yardımcısı ataması", "record_id": "kap:1092322"}
+{"n": "n13", "kapsam": "hisse", "yon": {"GLYHO": 1}, "guven": "dusuk", "not": "İştirak fonu Maçkolik halka arzından 323 milyon TL hasılat", "record_id": "kap:1092341"}
+{"n": "n14", "kapsam": "hisse", "yon": {"SISE": 0}, "guven": "orta", "not": "Rutin iç denetim başkanı ataması", "record_id": "kap:1092349"}
+{"n": "n15", "kapsam": "hisse", "yon": {"ECILC": 0}, "guven": "orta", "not": "İş ortaklığının tasfiyesi tamamlandı", "record_id": "kap:1092364"}
+{"n": "n16", "kapsam": "hisse", "yon": {"MGROS": 0}, "guven": "orta", "not": "Genel müdür yardımcısı emekliliği, görev dağılımı", "record_id": "kap:1092403"}
+{"n": "n17", "kapsam": "hisse", "yon": {"MPARK": 1}, "guven": "orta", "not": "Pay geri alımı", "record_id": "kap:1092409"}
+{"n": "n18", "kapsam": "hisse", "yon": {"TTKOM": 1}, "guven": "orta", "not": "İmtiyaz sözleşmesi uzatma başvurusu", "record_id": "kap:1092516"}
+{"n": "n19", "kapsam": "hisse", "yon": {"SISE": 1, "TSKB": 1, "ANHYT": 1, "ANSGR": 1, "ISGYO": 1, "ISMEN": 1}, "guven": "orta", "not": "İş Bankası 3 milyar TL'ye kadar iştirak payı alım yetkisi, taahhüt yok", "record_id": "kap:1092755"}
+{"n": "n20", "kapsam": "hisse", "yon": {"KATMR": 1}, "guven": "orta", "not": "4,15 milyon $ araç üst yapı sözleşmesi", "record_id": "kap:1092758"}
+{"n": "n21", "kapsam": "hisse", "yon": {"CEMTS": -1}, "guven": "orta", "not": "5 işgünü üretim ara; etki önemsiz denmiş, zayıf piyasa koşulları", "record_id": "kap:1092767"}
+{"n": "n22", "kapsam": "hisse", "yon": {"GESAN": 1}, "guven": "orta", "not": "2,1 milyon $ AYEDAŞ ihalesinde birinci", "record_id": "kap:1092775"}
+{"n": "n23", "kapsam": "hisse", "yon": {"JANTS": 0}, "guven": "orta", "not": "Üst yönetim atamaları", "record_id": "kap:1092872"}
+{"n": "n24", "kapsam": "hisse", "yon": {"ANSGR": 0}, "guven": "orta", "not": "Genel müdür yardımcısı imza yetkisi kaldırıldı", "record_id": "kap:1092873"}
+{"n": "n25", "kapsam": "hisse", "yon": {"ALARK": 1}, "guven": "orta", "not": "Pay geri alımı", "record_id": "kap:1092904"}
+{"n": "n26", "kapsam": "hisse", "yon": {"GLYHO": 1}, "guven": "dusuk", "not": "Maçkolik halka arzı açıklamasının tekrarı, iştirak fonu 323 milyon TL hasılat", "record_id": "kap:1092906"}
+{"n": "n27", "kapsam": "hisse", "yon": {"MPARK": 1}, "guven": "orta", "not": "Pay geri alımı", "record_id": "kap:1092907"}
+{"n": "n28", "kapsam": "hisse", "yon": {"EKGYO": 1}, "guven": "orta", "not": "Yeni Levent asgari şirket payı geliri 1,57 milyardan 3,79 milyar TL'ye çıktı", "record_id": "kap:1093096"}
+{"n": "n29", "kapsam": "hisse", "yon": {"EKGYO": 0}, "guven": "orta", "not": "Kartal Esentepe yapı ruhsatı, rutin", "record_id": "kap:1093097"}
+{"n": "n30", "kapsam": "hisse", "yon": {"SAHOL": 1}, "guven": "orta", "not": "Pay geri alımı", "record_id": "kap:1093313"}
+{"n": "n31", "kapsam": "hisse", "yon": {"MPARK": 1}, "guven": "orta", "not": "Pay geri alımı", "record_id": "kap:1093367"}
+{"n": "n32", "kapsam": "hisse", "yon": {"KORDS": 0}, "guven": "orta", "not": "İştirakler arası iç birleşme", "record_id": "kap:1093386"}
+{"n": "n33", "kapsam": "hisse", "yon": {"KORDS": 0}, "guven": "orta", "not": "İştirakler arası iç birleşme", "record_id": "kap:1093387"}
+{"n": "n34", "kapsam": "hisse", "yon": {"MGROS": 1}, "guven": "orta", "not": "Aralıkta 72 yeni mağaza açılışı", "record_id": "kap:1093428"}
+{"n": "n35", "kapsam": "hisse", "yon": {"TKFEN": 0}, "guven": "orta", "not": "Grup şirketler başkanı ayrıldı, yerine atama yok", "record_id": "kap:1093941"}
+{"n": "n36", "kapsam": "hisse", "yon": {"AKBNK": 0}, "guven": "orta", "not": "Organizasyonel değişiklik", "record_id": "kap:1094342"}
+{"n": "n37", "kapsam": "hisse", "yon": {"MIATK": 1}, "guven": "orta", "not": "İştirake EPDK şarj ağı işletme lisansı", "record_id": "kap:1094360"}
+{"n": "n38", "kapsam": "hisse", "yon": {"ALARK": 1}, "guven": "orta", "not": "Pay geri alımı", "record_id": "kap:1094402"}
+{"n": "n39", "kapsam": "hisse", "yon": {"SAHOL": 1}, "guven": "orta", "not": "Pay geri alımı", "record_id": "kap:1094472"}
+{"n": "n40", "kapsam": "hisse", "yon": {"MPARK": 1}, "guven": "orta", "not": "Pay geri alımı", "record_id": "kap:1094473"}
