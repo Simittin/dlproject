@@ -1,0 +1,356 @@
+{
+ "llm_labels_all_splits": {
+  "all": {
+   "n_with_prices": 20089,
+   "positive": {
+    "n": 13259,
+    "ar_m1": 0.155,
+    "car01": 0.263,
+    "car05": 0.394
+   },
+   "negative": {
+    "n": 6830,
+    "ar_m1": -0.168,
+    "car01": -0.383,
+    "car05": -0.374
+   },
+   "diff_car01_pp": 0.646,
+   "welch_t": 11.96,
+   "p_value": 5.8e-33,
+   "sign_agreement": 0.523
+  },
+  "kap": {
+   "n_with_prices": 5990,
+   "positive": {
+    "n": 4722,
+    "ar_m1": 0.104,
+    "car01": 0.332,
+    "car05": 0.446
+   },
+   "negative": {
+    "n": 1268,
+    "ar_m1": -0.035,
+    "car01": -1.382,
+    "car05": -1.173
+   },
+   "diff_car01_pp": 1.714,
+   "welch_t": 11.44,
+   "p_value": 2.8e-30,
+   "sign_agreement": 0.537
+  },
+  "news": {
+   "n_with_prices": 14099,
+   "positive": {
+    "n": 8537,
+    "ar_m1": 0.182,
+    "car01": 0.225,
+    "car05": 0.364
+   },
+   "negative": {
+    "n": 5562,
+    "ar_m1": -0.198,
+    "car01": -0.155,
+    "car05": -0.191
+   },
+   "diff_car01_pp": 0.38,
+   "welch_t": 6.91,
+   "p_value": 4.9e-12,
+   "sign_agreement": 0.517
+  }
+ },
+ "llm_labels_test": {
+  "all": {
+   "n_with_prices": 4428,
+   "positive": {
+    "n": 2754,
+    "ar_m1": 0.014,
+    "car01": -0.006,
+    "car05": -0.281
+   },
+   "negative": {
+    "n": 1674,
+    "ar_m1": -0.261,
+    "car01": -0.253,
+    "car05": -0.465
+   },
+   "diff_car01_pp": 0.247,
+   "welch_t": 2.27,
+   "p_value": 0.023,
+   "sign_agreement": 0.5
+  },
+  "kap": {
+   "n_with_prices": 877,
+   "positive": {
+    "n": 650,
+    "ar_m1": 0.043,
+    "car01": 0.418,
+    "car05": 0.548
+   },
+   "negative": {
+    "n": 227,
+    "ar_m1": -0.356,
+    "car01": -1.111,
+    "car05": -1.005
+   },
+   "diff_car01_pp": 1.529,
+   "welch_t": 4.33,
+   "p_value": 1.5e-05,
+   "sign_agreement": 0.537
+  },
+  "news": {
+   "n_with_prices": 3551,
+   "positive": {
+    "n": 2104,
+    "ar_m1": 0.006,
+    "car01": -0.137,
+    "car05": -0.537
+   },
+   "negative": {
+    "n": 1447,
+    "ar_m1": -0.246,
+    "car01": -0.119,
+    "car05": -0.38
+   },
+   "diff_car01_pp": -0.018,
+   "welch_t": -0.16,
+   "p_value": 0.87,
+   "sign_agreement": 0.49
+  }
+ },
+ "model:transformer_bert-base-turkish-cased_kap+news_seed42": {
+  "all": {
+   "n_with_prices": 4428,
+   "positive": {
+    "n": 2793,
+    "ar_m1": -0.01,
+    "car01": -0.026,
+    "car05": -0.316
+   },
+   "negative": {
+    "n": 1635,
+    "ar_m1": -0.226,
+    "car01": -0.224,
+    "car05": -0.409
+   },
+   "diff_car01_pp": 0.198,
+   "welch_t": 1.83,
+   "p_value": 0.068,
+   "sign_agreement": 0.497
+  },
+  "kap": {
+   "n_with_prices": 877,
+   "positive": {
+    "n": 653,
+    "ar_m1": 0.082,
+    "car01": 0.363,
+    "car05": 0.458
+   },
+   "negative": {
+    "n": 224,
+    "ar_m1": -0.475,
+    "car01": -0.972,
+    "car05": -0.762
+   },
+   "diff_car01_pp": 1.335,
+   "welch_t": 3.7,
+   "p_value": 0.00021,
+   "sign_agreement": 0.522
+  },
+  "news": {
+   "n_with_prices": 3551,
+   "positive": {
+    "n": 2140,
+    "ar_m1": -0.038,
+    "car01": -0.145,
+    "car05": -0.552
+   },
+   "negative": {
+    "n": 1411,
+    "ar_m1": -0.187,
+    "car01": -0.105,
+    "car05": -0.353
+   },
+   "diff_car01_pp": -0.04,
+   "welch_t": -0.37,
+   "p_value": 0.71,
+   "sign_agreement": 0.49
+  }
+ },
+ "model:baseline_kap+news": {
+  "all": {
+   "n_with_prices": 4428,
+   "positive": {
+    "n": 2732,
+    "ar_m1": -0.074,
+    "car01": 0.003,
+    "car05": -0.224
+   },
+   "negative": {
+    "n": 1696,
+    "ar_m1": -0.114,
+    "car01": -0.263,
+    "car05": -0.554
+   },
+   "diff_car01_pp": 0.266,
+   "welch_t": 2.49,
+   "p_value": 0.013,
+   "sign_agreement": 0.512
+  },
+  "kap": {
+   "n_with_prices": 877,
+   "positive": {
+    "n": 694,
+    "ar_m1": 0.057,
+    "car01": 0.327,
+    "car05": 0.425
+   },
+   "negative": {
+    "n": 183,
+    "ar_m1": -0.507,
+    "car01": -1.133,
+    "car05": -0.912
+   },
+   "diff_car01_pp": 1.46,
+   "welch_t": 3.86,
+   "p_value": 0.00012,
+   "sign_agreement": 0.523
+  },
+  "news": {
+   "n_with_prices": 3551,
+   "positive": {
+    "n": 2038,
+    "ar_m1": -0.119,
+    "car01": -0.108,
+    "car05": -0.445
+   },
+   "negative": {
+    "n": 1513,
+    "ar_m1": -0.067,
+    "car01": -0.158,
+    "car05": -0.511
+   },
+   "diff_car01_pp": 0.05,
+   "welch_t": 0.46,
+   "p_value": 0.64,
+   "sign_agreement": 0.509
+  }
+ },
+ "model:transformer_xlm-roberta-base_kap+news_seed42": {
+  "all": {
+   "n_with_prices": 4428,
+   "positive": {
+    "n": 2726,
+    "ar_m1": -0.047,
+    "car01": -0.005,
+    "car05": -0.302
+   },
+   "negative": {
+    "n": 1702,
+    "ar_m1": -0.158,
+    "car01": -0.249,
+    "car05": -0.427
+   },
+   "diff_car01_pp": 0.244,
+   "welch_t": 2.27,
+   "p_value": 0.023,
+   "sign_agreement": 0.503
+  },
+  "kap": {
+   "n_with_prices": 877,
+   "positive": {
+    "n": 658,
+    "ar_m1": 0.092,
+    "car01": 0.365,
+    "car05": 0.439
+   },
+   "negative": {
+    "n": 219,
+    "ar_m1": -0.519,
+    "car01": -1.007,
+    "car05": -0.732
+   },
+   "diff_car01_pp": 1.372,
+   "welch_t": 3.72,
+   "p_value": 0.0002,
+   "sign_agreement": 0.519
+  },
+  "news": {
+   "n_with_prices": 3551,
+   "positive": {
+    "n": 2068,
+    "ar_m1": -0.092,
+    "car01": -0.123,
+    "car05": -0.538
+   },
+   "negative": {
+    "n": 1483,
+    "ar_m1": -0.104,
+    "car01": -0.138,
+    "car05": -0.382
+   },
+   "diff_car01_pp": 0.015,
+   "welch_t": 0.13,
+   "p_value": 0.9,
+   "sign_agreement": 0.499
+  }
+ },
+ "model:transformer_xlm-roberta-base_kap_seed42": {
+  "all": {
+   "n_with_prices": 4428,
+   "positive": {
+    "n": 2858,
+    "ar_m1": -0.016,
+    "car01": -0.028,
+    "car05": -0.243
+   },
+   "negative": {
+    "n": 1570,
+    "ar_m1": -0.225,
+    "car01": -0.229,
+    "car05": -0.546
+   },
+   "diff_car01_pp": 0.201,
+   "welch_t": 1.82,
+   "p_value": 0.069,
+   "sign_agreement": 0.5
+  },
+  "kap": {
+   "n_with_prices": 877,
+   "positive": {
+    "n": 655,
+    "ar_m1": 0.056,
+    "car01": 0.307,
+    "car05": 0.396
+   },
+   "negative": {
+    "n": 222,
+    "ar_m1": -0.402,
+    "car01": -0.819,
+    "car05": -0.591
+   },
+   "diff_car01_pp": 1.126,
+   "welch_t": 2.96,
+   "p_value": 0.0031,
+   "sign_agreement": 0.522
+  },
+  "news": {
+   "n_with_prices": 3551,
+   "positive": {
+    "n": 2203,
+    "ar_m1": -0.037,
+    "car01": -0.128,
+    "car05": -0.433
+   },
+   "negative": {
+    "n": 1348,
+    "ar_m1": -0.195,
+    "car01": -0.132,
+    "car05": -0.539
+   },
+   "diff_car01_pp": 0.004,
+   "welch_t": 0.03,
+   "p_value": 0.97,
+   "sign_agreement": 0.495
+  }
+ }
+}

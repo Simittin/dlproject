@@ -38,15 +38,25 @@ def collate(tok):
     return f
 
 
+def amp_dtype(device):
+    """bfloat16 where the GPU supports it (A10G, L4), else float16 with loss scaling (T4)."""
+    return torch.bfloat16 if device.type != "cuda" or torch.cuda.is_bf16_supported() else torch.float16
+
+
 @torch.no_grad()
-def predict(model, loader, device):
+def predict_proba(model, loader, device):
+    """Probability of the positive class for every example, in loader order."""
     model.eval()
-    preds = []
+    probs = []
     for batch in loader:
         batch = {k: v.to(device) for k, v in batch.items() if k != "labels"}
-        with torch.autocast(device_type=device.type, dtype=torch.bfloat16, enabled=device.type == "cuda"):
-            preds.append(model(**batch).logits.argmax(-1).cpu())
-    return torch.cat(preds).numpy()
+        with torch.autocast(device_type=device.type, dtype=amp_dtype(device), enabled=device.type == "cuda"):
+            probs.append(model(**batch).logits.float().softmax(-1)[:, 1].cpu())
+    return torch.cat(probs).numpy()
+
+
+def predict(model, loader, device):
+    return (predict_proba(model, loader, device) >= 0.5).astype(int)
 
 
 def scores(y, p):
@@ -90,6 +100,7 @@ def main():
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.01)
     steps = len(loaders["train"]) * args.epochs
     sched = get_linear_schedule_with_warmup(opt, int(0.1 * steps), steps)
+    scaler = torch.amp.GradScaler(device.type, enabled=amp_dtype(device) == torch.float16)
 
     best_f1, best_state, history = -1.0, None, []
     for epoch in range(1, args.epochs + 1):
@@ -98,12 +109,13 @@ def main():
         for batch in loaders["train"]:
             batch = {k: v.to(device) for k, v in batch.items()}
             labels = batch.pop("labels")
-            with torch.autocast(device_type=device.type, dtype=torch.bfloat16, enabled=device.type == "cuda"):
+            with torch.autocast(device_type=device.type, dtype=amp_dtype(device), enabled=device.type == "cuda"):
                 logits = model(**batch).logits
             loss = loss_fn(logits.float(), labels)
-            loss.backward()
+            scaler.scale(loss).backward()
+            scaler.unscale_(opt)
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
-            opt.step(); sched.step(); opt.zero_grad()
+            scaler.step(opt); scaler.update(); sched.step(); opt.zero_grad()
             total += loss.item()
         val_f1 = f1_score(d["val"]["label"], predict(model, loaders["val"], device), average="macro") if len(d["val"]) else 0.0
         history.append({"epoch": epoch, "train_loss": round(total / len(loaders["train"]), 4),
@@ -117,17 +129,21 @@ def main():
     result = {"model": args.model, "train_families": args.train_families, "max_len": args.max_len,
               "lr": args.lr, "epochs": args.epochs, "seed": args.seed, "history": history,
               "val_macro_f1": round(best_f1, 4), "test": {}}
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    tag = args.model.split("/")[-1]
+    name = f"{tag}_{'+'.join(args.train_families)}_seed{args.seed}"
     if len(d["test"]):
-        pred = predict(model, loaders["test"], device)
+        p_pos = predict_proba(model, loaders["test"], device)
+        pred = (p_pos >= 0.5).astype(int)
+        d["test"].assign(pred=pred, p_pos=p_pos)[["id", "family", "company", "published_at", "label", "pred", "p_pos"]] \
+            .to_parquet(out / f"preds_transformer_{name}.parquet", index=False)
         result["test"]["all"] = scores(d["test"]["label"], pred)
         for fam, g in d["test"].assign(pred=pred).groupby("family"):
             result["test"][fam] = scores(g["label"], g["pred"])
         for k, v in result["test"].items():
             print(f"test {k:>4}: n={v['n']} accuracy={v['accuracy']} macro_f1={v['macro_f1']}", flush=True)
-    out = Path(args.out)
-    out.mkdir(parents=True, exist_ok=True)
-    tag = args.model.split("/")[-1]
-    path = out / f"transformer_{tag}_{'+'.join(args.train_families)}_seed{args.seed}.json"
+    path = out / f"transformer_{name}.json"
     path.write_text(json.dumps(result, indent=1), encoding="utf-8")
     print(f"-> {path}")
 

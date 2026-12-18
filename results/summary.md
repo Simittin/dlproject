@@ -8,3 +8,5 @@ Macro-F1 and accuracy on the chronological test split (2026-01 – 2026-06); mea
 | TF-IDF + LogReg | KAP + news | 1 (seeds -) | 0.863 | 0.902 | 0.874 | 0.877 | 0.875 | 0.882 |
 | BERTurk (dbmdz/bert-base-turkish-cased) | KAP | 3 (seeds 42, 43, 44) | 0.918 ± 0.006 | 0.937 ± 0.005 | 0.837 ± 0.009 | 0.847 ± 0.006 | 0.852 ± 0.007 | 0.865 ± 0.004 |
 | BERTurk (dbmdz/bert-base-turkish-cased) | KAP + news | 3 (seeds 42, 43, 44) | 0.927 ± 0.006 | 0.945 ± 0.005 | 0.922 ± 0.000 | 0.925 ± 0.000 | 0.924 ± 0.001 | 0.929 ± 0.001 |
+| XLM-R (FacebookAI/xlm-roberta-base) | KAP | 1 (seeds 42) | 0.903 | 0.926 | 0.830 | 0.838 | 0.844 | 0.855 |
+| XLM-R (FacebookAI/xlm-roberta-base) | KAP + news | 1 (seeds 42) | 0.907 | 0.929 | 0.904 | 0.906 | 0.906 | 0.911 |

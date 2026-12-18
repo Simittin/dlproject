@@ -62,15 +62,19 @@ def main():
     result = {"model": "tfidf+logreg", "train_families": args.train_families, "C": c, "val_macro_f1": round(f1, 4),
               "test": {}}
     test = d["test"]
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
     if len(test):
-        pred = model.predict(features.transform(inputs(test)))
+        X_test = features.transform(inputs(test))
+        pred = model.predict(X_test)
+        test.assign(pred=pred, p_pos=model.predict_proba(X_test)[:, 1])[
+            ["id", "family", "company", "published_at", "label", "pred", "p_pos"]
+        ].to_parquet(out / f"preds_baseline_{'+'.join(args.train_families)}.parquet", index=False)
         result["test"]["all"] = scores(test["label"], pred)
         for fam, g in test.assign(pred=pred).groupby("family"):
             result["test"][fam] = scores(g["label"], g["pred"])
         for k, v in result["test"].items():
             print(f"test {k:>4}: n={v['n']} accuracy={v['accuracy']} macro_f1={v['macro_f1']}")
-    out = Path(args.out)
-    out.mkdir(parents=True, exist_ok=True)
     path = out / f"baseline_{'+'.join(args.train_families)}.json"
     path.write_text(json.dumps(result, indent=1), encoding="utf-8")
     print(f"-> {path}")

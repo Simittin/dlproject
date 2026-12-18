@@ -21,10 +21,30 @@ Test split 2026-01 – 2026-06, macro-F1 (accuracy); BERTurk mean ± std over 3 
 | BERTurk | KAP | 0.918 ± 0.006 (0.937) | 0.837 ± 0.009 (0.847) | 0.852 ± 0.007 (0.865) |
 | **BERTurk** | **KAP + news** | **0.927 ± 0.006 (0.945)** | **0.922 ± 0.000 (0.925)** | **0.924 ± 0.001 (0.929)** |
 
+| XLM-R base (1 seed) | KAP | 0.903 (0.926) | 0.830 (0.838) | 0.844 (0.855) |
+| XLM-R base (1 seed) | KAP + news | 0.907 (0.929) | 0.904 (0.906) | 0.906 (0.911) |
+
 - The fine-tuned transformer beats the baseline in every setting.
 - Adding news to the training data mainly helps on news (0.837 → 0.922 for BERTurk); on KAP the gain is
   within about one standard deviation.
 - Trained on KAP only, BERTurk transfers to news far better than the TF-IDF baseline (0.837 vs 0.492).
+- The Turkish-specific encoder (BERTurk) beats the multilingual XLM-R base by about 1.8 points macro-F1 overall.
+
+### Error analysis ([`results/error_analysis.md`](results/error_analysis.md))
+
+BERTurk (KAP + news) errs on 7.1 % of test pairs (baseline 11.8 %). Among KAP disclosure types, financial
+reports (numeric summaries) have the highest error rate. Many of the most confident "errors" are label or
+matching noise rather than model mistakes: basketball results matched to sponsor companies (Türk Telekom,
+Anadolu Efes), "Türkiye Sigorta Birliği" matched to Türkiye Sigorta, buyback notices labeled negative.
+The model is well calibrated: above 0.95 confidence its error rate is 2.7 %.
+
+### Price validation ([`results/price_validation.md`](results/price_validation.md))
+
+Event study against the BIST 100 (day 0 = first close after publication). For KAP, positive labels are
+followed by a higher two-day abnormal return than negative ones (all splits: +0.33 vs −1.38 points,
+t = 11.4; no difference on the day before), and BERTurk's test predictions show the same split (+0.36 vs
+−0.97, t = 3.7). For news the link is weak: there is already a difference on the day before publication
+(stories that report a price move, coarse timestamps), and none on the 2026 test period.
 
 ## Data
 
@@ -77,6 +97,10 @@ python scripts/build_dataset.py \
 python scripts/baseline.py          --data data/dataset --train-families kap news --out results
 python scripts/train_transformer.py --data data/dataset --train-families kap news --seed 42 --out results
 python scripts/summarize_results.py --results results
+
+# 5. Analysis (predictions are saved as results/preds_*.parquet, not versioned)
+python scripts/error_analysis.py --data data/dataset --main <BERTurk preds> --other results/preds_baseline_kap+news.parquet
+python scripts/price_validation.py --prices <daily prices folder> --data data/dataset --preds "results/preds_*.parquet"
 ```
 
 ## Layout
@@ -89,6 +113,8 @@ scripts/build_dataset.py          labels + texts -> binary train/val/test (chron
 scripts/baseline.py               TF-IDF + logistic regression
 scripts/train_transformer.py      BERTurk fine-tuning
 scripts/summarize_results.py      results/*.json -> results/summary.md
+scripts/error_analysis.py         misclassified test pairs by type, source, company, confidence
+scripts/price_validation.py       event study: labels/predictions vs abnormal stock returns
 labeling/PROMPT.md                labeling instructions given to the LLM
 labeling/vllm_label.py            labeling with an open model (vLLM)
 labeling/run.py                   labeling with Claude Code (headless)

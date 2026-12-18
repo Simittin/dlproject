@@ -1,6 +1,6 @@
 # Roadmap
 
-Follows the proposal (`Dl_Proposal (1).pdf`) section by section. Status as of 18 December 2026;
+Follows the proposal (`Dl_Proposal (1).pdf`) section by section. Status as of 18 December 2026 (evening);
 deadline **Thursday 24 December 2026**.
 
 ## Proposal in one paragraph
@@ -35,7 +35,7 @@ Legend: ✅ done · ⏳ to do
 - ✅ Labeling: KAP 13,519 + news 51,807 pairs with Qwen2.5-14B
 - ✅ LLM agreement check: Qwen vs Claude on 5,080 KAP pairs (direction agreement 96.4 %)
 - ✅ Dataset: train 11,981 / val 3,967 / test 4,428
-- ⏳ **Manual check** of a random sample of labels (e.g. 100 pairs, both of us), report agreement
+- ⏳ **Manual check** of a random sample of labels — skipped for now (decision 18 Dec); the two-LLM agreement and the error analysis cover label quality in part
 
 ## 2. Method
 - ✅ Baseline: TF-IDF (word + char n-grams) + logistic regression, class-weighted, C chosen on validation
@@ -46,7 +46,9 @@ Legend: ✅ done · ⏳ to do
 - ✅ Accuracy and macro F1 on the test split, per family (`results/summary.md`)
 - ✅ Baseline vs proposed
 - ✅ Ablation: KAP only vs KAP + news
-- ⏳ Error analysis: misclassified examples by type and company
+- ✅ Error analysis (`results/error_analysis.md`): financial reports hardest for KAP; many confident errors are label/matching noise (sports teams, name clashes)
+- ✅ Second encoder: XLM-R base (1 seed) — 0.906 vs BERTurk 0.924 macro-F1 overall
+- ✅ Price validation (`results/price_validation.md`): KAP labels and predictions line up with 2-day abnormal returns; news do not
 
 ## 4. Timeline (proposal Section VI)
 
@@ -56,7 +58,7 @@ Legend: ✅ done · ⏳ to do
 | Nov 27 – Dec 10 | Labeling with an LLM | Egemen | ✅ (late) |
 | Dec 11 – Dec 24 | Baseline and deep learning model | Ahmet Melih | ✅ |
 | Last lecture | Work-in-progress presentation | Both | ⏳ |
-| Dec 25 – Jan 10 | Evaluation and ablation | Ahmet Melih | ✅ (main results); error analysis ⏳ |
+| Dec 25 – Jan 10 | Evaluation and ablation | Ahmet Melih | ✅ (incl. error analysis, price validation, XLM-R) |
 | Until 24 Dec | Final paper and code | Both | ⏳ |
 
 ## 5. Risks (proposal Section VII) — outcome
@@ -64,9 +66,9 @@ Legend: ✅ done · ⏳ to do
 | Risk | What happened |
 |---|---|
 | Insufficient labeled data | 20,453 binary pairs after filtering; enough for stable results (seed std ≤ 0.009) |
-| Low label quality | Two-LLM agreement measured; neutral/low-confidence dropped; manual check still to do |
+| Low label quality | Two-LLM agreement measured; neutral/low-confidence dropped; error analysis shows remaining noise (sports-team names, name clashes) |
 | Class imbalance | KAP 80 % positive; class weights in both models; macro F1 reported |
-| Labeling cost / quota | Claude quota ran out after 5,080 pairs; switched to an open model on AWS (~15 $ in credits so far) |
+| Labeling cost / quota | Claude quota ran out after 5,080 pairs; switched to an open model on AWS (~17 $ in credits so far) |
 
 ## 6. Infrastructure (to clean up by 24 Dec)
 - AWS eu-central-1: instance `dlproject-gpu` (g6.xlarge, **stopped**), its 150 GB disk, key pair, security group.
