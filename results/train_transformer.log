@@ -1,0 +1,171 @@
+Shutdown scheduled for Thu 2026-12-17 23:42:46 UTC, use 'shutdown -c' to cancel.
+=== TRAIN [kap news] seed 42 Thu Dec 17 22:12:46 UTC 2026
+{'train': 11981, 'val': 3967, 'test': 4428} device cuda
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4728.10it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-turkish-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1863.00it/s]
+{'epoch': 1, 'train_loss': 0.3526, 'val_macro_f1': 0.9055, 'secs': 88}
+{'epoch': 2, 'train_loss': 0.1521, 'val_macro_f1': 0.9011, 'secs': 89}
+{'epoch': 3, 'train_loss': 0.0957, 'val_macro_f1': 0.9166, 'secs': 89}
+{'epoch': 4, 'train_loss': 0.0641, 'val_macro_f1': 0.9158, 'secs': 89}
+test  all: n=4428 accuracy=0.9289 macro_f1=0.924
+test  kap: n=877 accuracy=0.9453 macro_f1=0.9281
+test news: n=3551 accuracy=0.9248 macro_f1=0.9219
+-> results/transformer_bert-base-turkish-cased_kap+news_seed42.json
+=== TRAIN [kap] seed 42 Thu Dec 17 22:19:05 UTC 2026
+{'train': 4327, 'val': 857, 'test': 4428} device cuda
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4584.64it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-turkish-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1769.66it/s]
+{'epoch': 1, 'train_loss': 0.5576, 'val_macro_f1': 0.9048, 'secs': 32}
+{'epoch': 2, 'train_loss': 0.2255, 'val_macro_f1': 0.9179, 'secs': 31}
+{'epoch': 3, 'train_loss': 0.1455, 'val_macro_f1': 0.9229, 'secs': 31}
+{'epoch': 4, 'train_loss': 0.0932, 'val_macro_f1': 0.9226, 'secs': 31}
+test  all: n=4428 accuracy=0.8618 macro_f1=0.848
+test  kap: n=877 accuracy=0.9384 macro_f1=0.9191
+test news: n=3551 accuracy=0.8429 macro_f1=0.8319
+-> results/transformer_bert-base-turkish-cased_kap_seed42.json
+=== TRAIN [kap news] seed 43 Thu Dec 17 22:21:28 UTC 2026
+{'train': 11981, 'val': 3967, 'test': 4428} device cuda
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4741.00it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-turkish-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1758.80it/s]
+{'epoch': 1, 'train_loss': 0.3293, 'val_macro_f1': 0.9107, 'secs': 90}
+{'epoch': 2, 'train_loss': 0.1461, 'val_macro_f1': 0.9148, 'secs': 89}
+{'epoch': 3, 'train_loss': 0.0924, 'val_macro_f1': 0.92, 'secs': 89}
+{'epoch': 4, 'train_loss': 0.0579, 'val_macro_f1': 0.922, 'secs': 89}
+test  all: n=4428 accuracy=0.9282 macro_f1=0.9233
+test  kap: n=877 accuracy=0.9407 macro_f1=0.9211
+test news: n=3551 accuracy=0.9251 macro_f1=0.9223
+-> results/transformer_bert-base-turkish-cased_kap+news_seed43.json
+=== TRAIN [kap] seed 43 Thu Dec 17 22:27:48 UTC 2026
+{'train': 4327, 'val': 857, 'test': 4428} device cuda
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4735.56it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-turkish-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1718.80it/s]
+{'epoch': 1, 'train_loss': 0.5299, 'val_macro_f1': 0.8991, 'secs': 32}
+{'epoch': 2, 'train_loss': 0.2264, 'val_macro_f1': 0.9397, 'secs': 31}
+{'epoch': 3, 'train_loss': 0.1299, 'val_macro_f1': 0.9307, 'secs': 31}
+{'epoch': 4, 'train_loss': 0.0837, 'val_macro_f1': 0.9319, 'secs': 31}
+test  all: n=4428 accuracy=0.8692 macro_f1=0.8596
+test  kap: n=877 accuracy=0.9316 macro_f1=0.9108
+test news: n=3551 accuracy=0.8538 macro_f1=0.8472
+-> results/transformer_bert-base-turkish-cased_kap_seed43.json
+=== TRAIN [kap news] seed 44 Thu Dec 17 22:30:12 UTC 2026
+{'train': 11981, 'val': 3967, 'test': 4428} device cuda
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4921.44it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-turkish-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1811.79it/s]
+{'epoch': 1, 'train_loss': 0.3478, 'val_macro_f1': 0.9016, 'secs': 90}
+{'epoch': 2, 'train_loss': 0.153, 'val_macro_f1': 0.9163, 'secs': 89}
+{'epoch': 3, 'train_loss': 0.0946, 'val_macro_f1': 0.9102, 'secs': 89}
+{'epoch': 4, 'train_loss': 0.062, 'val_macro_f1': 0.9178, 'secs': 89}
+test  all: n=4428 accuracy=0.9295 macro_f1=0.9246
+test  kap: n=877 accuracy=0.9498 macro_f1=0.9326
+test news: n=3551 accuracy=0.9245 macro_f1=0.9216
+-> results/transformer_bert-base-turkish-cased_kap+news_seed44.json
+=== TRAIN [kap] seed 44 Thu Dec 17 22:36:31 UTC 2026
+{'train': 4327, 'val': 857, 'test': 4428} device cuda
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4864.51it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-turkish-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1857.02it/s]
+{'epoch': 1, 'train_loss': 0.5632, 'val_macro_f1': 0.8745, 'secs': 31}
+{'epoch': 2, 'train_loss': 0.2281, 'val_macro_f1': 0.923, 'secs': 31}
+{'epoch': 3, 'train_loss': 0.141, 'val_macro_f1': 0.9304, 'secs': 31}
+{'epoch': 4, 'train_loss': 0.0961, 'val_macro_f1': 0.9327, 'secs': 31}
+test  all: n=4428 accuracy=0.8638 macro_f1=0.8478
+test  kap: n=877 accuracy=0.9418 macro_f1=0.9234
+test news: n=3551 accuracy=0.8446 macro_f1=0.831
+-> results/transformer_bert-base-turkish-cased_kap_seed44.json
+=== DONE Thu Dec 17 22:38:55 UTC 2026
+Shutdown scheduled for Thu 2026-12-17 22:48:55 UTC, use 'shutdown -c' to cancel.

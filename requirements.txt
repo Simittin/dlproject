@@ -1,0 +1,11 @@
+# Data preparation, dataset building, baseline (Python 3.14 for the built-in zstd module in prepare_news.py)
+pandas
+pyarrow
+scikit-learn
+
+# Transformer fine-tuning (GPU machine; used: torch 2.14 + CUDA 13, transformers 5.25)
+torch
+transformers
+
+# Open-model labeling on the GPU machine (used: vllm 0.35.0); not needed elsewhere
+# vllm

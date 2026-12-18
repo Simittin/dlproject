@@ -1,0 +1,166 @@
+{
+ "model": "dbmdz/bert-base-turkish-cased",
+ "train_families": [
+  "kap",
+  "news"
+ ],
+ "max_len": 256,
+ "lr": 2e-05,
+ "epochs": 4,
+ "seed": 44,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.3478,
+   "val_macro_f1": 0.9016,
+   "secs": 90
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.153,
+   "val_macro_f1": 0.9163,
+   "secs": 89
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.0946,
+   "val_macro_f1": 0.9102,
+   "secs": 89
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.062,
+   "val_macro_f1": 0.9178,
+   "secs": 89
+  }
+ ],
+ "val_macro_f1": 0.9178,
+ "test": {
+  "all": {
+   "n": 4428,
+   "accuracy": 0.9295,
+   "macro_f1": 0.9246,
+   "per_class": {
+    "negative": {
+     "precision": 0.9193349753694581,
+     "recall": 0.8918757467144564,
+     "f1-score": 0.905397210430564,
+     "support": 1674.0
+    },
+    "positive": {
+     "precision": 0.9354493580599144,
+     "recall": 0.9524328249818446,
+     "f1-score": 0.9438646995322059,
+     "support": 2754.0
+    },
+    "accuracy": 0.9295392953929539,
+    "macro avg": {
+     "precision": 0.9273921667146863,
+     "recall": 0.9221542858481504,
+     "f1-score": 0.9246309549813849,
+     "support": 4428.0
+    },
+    "weighted avg": {
+     "precision": 0.9293573353354735,
+     "recall": 0.9295392953929539,
+     "f1-score": 0.9293221121889023,
+     "support": 4428.0
+    }
+   },
+   "confusion_matrix [[tn, fp], [fn, tp]]": [
+    [
+     1493,
+     181
+    ],
+    [
+     131,
+     2623
+    ]
+   ]
+  },
+  "kap": {
+   "n": 877,
+   "accuracy": 0.9498,
+   "macro_f1": 0.9326,
+   "per_class": {
+    "negative": {
+     "precision": 0.9420289855072463,
+     "recall": 0.8590308370044053,
+     "f1-score": 0.8986175115207373,
+     "support": 227.0
+    },
+    "positive": {
+     "precision": 0.9522388059701492,
+     "recall": 0.9815384615384616,
+     "f1-score": 0.9666666666666667,
+     "support": 650.0
+    },
+    "accuracy": 0.9498289623717218,
+    "macro avg": {
+     "precision": 0.9471338957386978,
+     "recall": 0.9202846492714334,
+     "f1-score": 0.9326420890937019,
+     "support": 877.0
+    },
+    "weighted avg": {
+     "precision": 0.9495961272414389,
+     "recall": 0.9498289623717218,
+     "f1-score": 0.949053031298222,
+     "support": 877.0
+    }
+   },
+   "confusion_matrix [[tn, fp], [fn, tp]]": [
+    [
+     195,
+     32
+    ],
+    [
+     12,
+     638
+    ]
+   ]
+  },
+  "news": {
+   "n": 3551,
+   "accuracy": 0.9245,
+   "macro_f1": 0.9216,
+   "per_class": {
+    "negative": {
+     "precision": 0.9160197600564574,
+     "recall": 0.8970283344851416,
+     "f1-score": 0.9064245810055865,
+     "support": 1447.0
+    },
+    "positive": {
+     "precision": 0.930178069353327,
+     "recall": 0.9434410646387833,
+     "f1-score": 0.9367626238791883,
+     "support": 2104.0
+    },
+    "accuracy": 0.9245283018867925,
+    "macro avg": {
+     "precision": 0.9230989147048922,
+     "recall": 0.9202346995619625,
+     "f1-score": 0.9215936024423874,
+     "support": 3551.0
+    },
+    "weighted avg": {
+     "precision": 0.9244086878966752,
+     "recall": 0.9245283018867925,
+     "f1-score": 0.9244001490726264,
+     "support": 3551.0
+    }
+   },
+   "confusion_matrix [[tn, fp], [fn, tp]]": [
+    [
+     1298,
+     149
+    ],
+    [
+     119,
+     1985
+    ]
+   ]
+  }
+ }
+}

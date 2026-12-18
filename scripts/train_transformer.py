@@ -30,8 +30,9 @@ def encode(tok, df, max_len):
 
 def collate(tok):
     def f(batch):
-        labels = torch.tensor([b.pop("labels") for b in batch])
-        out = tok.pad(batch, return_tensors="pt")
+        # copy, never mutate: the same example dicts are reused every epoch
+        labels = torch.tensor([b["labels"] for b in batch])
+        out = tok.pad([{k: v for k, v in b.items() if k != "labels"} for b in batch], return_tensors="pt")
         out["labels"] = labels
         return out
     return f
