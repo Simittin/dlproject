@@ -1,0 +1,14 @@
+{
+  "id": "simittin/dlproject-finberturk",
+  "title": "dlproject-finberturk",
+  "code_file": "dapt.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["simittin/dlproject-data", "simittin/dlproject-mlm-corpus"],
+  "competition_sources": [],
+  "kernel_sources": []
+}
