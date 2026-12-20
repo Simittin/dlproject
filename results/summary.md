@@ -10,3 +10,4 @@ Macro-F1 and accuracy on the chronological test split (2026-01 – 2026-06); mea
 | BERTurk (dbmdz/bert-base-turkish-cased) | KAP + news | 3 (seeds 42, 43, 44) | 0.927 ± 0.006 | 0.945 ± 0.005 | 0.922 ± 0.000 | 0.925 ± 0.000 | 0.924 ± 0.001 | 0.929 ± 0.001 |
 | XLM-R (FacebookAI/xlm-roberta-base) | KAP | 1 (seeds 42) | 0.903 | 0.926 | 0.830 | 0.838 | 0.844 | 0.855 |
 | XLM-R (FacebookAI/xlm-roberta-base) | KAP + news | 1 (seeds 42) | 0.907 | 0.929 | 0.904 | 0.906 | 0.906 | 0.911 |
+| FinBERTurk (ours: BERTurk + domain-adaptive pretraining) | KAP + news | 3 (seeds 42, 43, 44) | 0.931 ± 0.005 | 0.948 ± 0.003 | 0.920 ± 0.002 | 0.923 ± 0.002 | 0.923 ± 0.002 | 0.928 ± 0.002 |

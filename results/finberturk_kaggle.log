@@ -1,0 +1,130 @@
+[{"stream_name":"stdout","time":30.051609377,"data":"gpu Tesla T4 bf16 True torch 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":30.838368736,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":33.815801346,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (592 \u003e 512). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":87.452253319,"data":"corpus: 47.1 M tokens, 373700 blocks, tokenized in 1.0 min\n"}
+,{"stream_name":"stderr","time":93.527110375,"data":"\rLoading weights:   0%|          | 0/202 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 202/202 [00:00\u003c00:00, 2669.36it/s]\n"}
+,{"stream_name":"stderr","time":93.548866431,"data":"[transformers] \u001b[1mBertForMaskedLM LOAD REPORT\u001b[0m from: dbmdz/bert-base-turkish-cased\n"}
+,{"stream_name":"stderr","time":93.548892073,"data":"Key                         | Status     |  | \n"}
+,{"stream_name":"stderr","time":93.548897711,"data":"----------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":93.548902056,"data":"cls.seq_relationship.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":93.548908001,"data":"cls.seq_relationship.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":93.548915311,"data":"bert.pooler.dense.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":93.548918351,"data":"bert.pooler.dense.bias      | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":93.548921266,"data":"\n"}
+,{"stream_name":"stderr","time":93.548924035,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":93.548926839,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":165.160441716,"data":"2.382 s/step -\u003e 9066 steps in 6.0 h (1.55 epochs)\n"}
+,{"stream_name":"stdout","time":1367.402763821,"data":"{'step': 500, 'loss': 1.4408, 'hours': 0.37}\n"}
+,{"stream_name":"stdout","time":2568.524555729,"data":"{'step': 1000, 'loss': 1.3643, 'hours': 0.71}\n"}
+,{"stream_name":"stdout","time":3771.513380969,"data":"{'step': 1500, 'loss': 1.3377, 'hours': 1.04}\n"}
+,{"stream_name":"stdout","time":4975.90998087,"data":"{'step': 2000, 'loss': 1.3172, 'hours': 1.37}\n"}
+,{"stream_name":"stdout","time":6179.695925009,"data":"{'step': 2500, 'loss': 1.3087, 'hours': 1.71}\n"}
+,{"stream_name":"stdout","time":7384.869366349,"data":"{'step': 3000, 'loss': 1.2999, 'hours': 2.04}\n"}
+,{"stream_name":"stdout","time":8588.347259189,"data":"{'step': 3500, 'loss': 1.2877, 'hours': 2.38}\n"}
+,{"stream_name":"stdout","time":9791.263832805,"data":"{'step': 4000, 'loss': 1.2791, 'hours': 2.71}\n"}
+,{"stream_name":"stdout","time":10992.852212636,"data":"{'step': 4500, 'loss': 1.2784, 'hours': 3.05}\n"}
+,{"stream_name":"stdout","time":12194.607817333,"data":"{'step': 5000, 'loss': 1.2736, 'hours': 3.38}\n"}
+,{"stream_name":"stdout","time":13395.864561228,"data":"{'step': 5500, 'loss': 1.2695, 'hours': 3.71}\n"}
+,{"stream_name":"stdout","time":14599.081356841,"data":"{'step': 6000, 'loss': 1.2654, 'hours': 4.05}\n"}
+,{"stream_name":"stdout","time":15801.217880457,"data":"{'step': 6500, 'loss': 1.2662, 'hours': 4.38}\n"}
+,{"stream_name":"stdout","time":17003.362778039,"data":"{'step': 7000, 'loss': 1.2581, 'hours': 4.72}\n"}
+,{"stream_name":"stdout","time":18203.933003866,"data":"{'step': 7500, 'loss': 1.2488, 'hours': 5.05}\n"}
+,{"stream_name":"stdout","time":19405.948525183,"data":"{'step': 8000, 'loss': 1.2554, 'hours': 5.38}\n"}
+,{"stream_name":"stdout","time":20606.424313339,"data":"{'step': 8500, 'loss': 1.2541, 'hours': 5.72}\n"}
+,{"stream_name":"stdout","time":21807.675668781,"data":"{'step': 9000, 'loss': 1.2512, 'hours': 6.05}\n"}
+,{"stream_name":"stdout","time":21966.071800149,"data":"{'step': 9066, 'loss': 1.2477, 'hours': 6.09}\n"}
+,{"stream_name":"stderr","time":21966.64504539,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.78it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.78it/s]\n"}
+,{"stream_name":"stdout","time":21966.654805246,"data":"saved /kaggle/working/finberturk after 6.09 h\n"}
+,{"stream_name":"stdout","time":21966.887151938,"data":"\n"}
+,{"stream_name":"stdout","time":21966.887172265,"data":"=== fine-tune FinBERTurk seed 42 03:25:48\n"}
+,{"stream_name":"stdout","time":21975.829023123,"data":"{'train': 11981, 'val': 3967, 'test': 4428} device cuda\n"}
+,{"stream_name":"stderr","time":21976.092137232,"data":"\rLoading weights:   0%|          | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 2836.42it/s]\n"}
+,{"stream_name":"stderr","time":21976.101825489,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/working/finberturk\n"}
+,{"stream_name":"stderr","time":21976.101843458,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":21976.101860035,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":21976.101864939,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":21976.101869779,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":21976.101874441,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":21976.101879067,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":21976.101883374,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":21976.101887797,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":21976.101891939,"data":"bert.pooler.dense.bias                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":21976.101896013,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":21976.101900149,"data":"bert.pooler.dense.weight                   | MISSING    | \n"}
+,{"stream_name":"stderr","time":21976.101908186,"data":"\n"}
+,{"stream_name":"stderr","time":21976.101911515,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":21976.101914319,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":21976.101917736,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":22792.673698741,"data":"{'epoch': 1, 'train_loss': 0.3207, 'val_macro_f1': 0.9183, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":23599.437534462,"data":"{'epoch': 2, 'train_loss': 0.1417, 'val_macro_f1': 0.9162, 'secs': 806}\n"}
+,{"stream_name":"stdout","time":24405.500542201,"data":"{'epoch': 3, 'train_loss': 0.0865, 'val_macro_f1': 0.9197, 'secs': 806}\n"}
+,{"stream_name":"stdout","time":25212.89917263,"data":"{'epoch': 4, 'train_loss': 0.0555, 'val_macro_f1': 0.9222, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":25303.946783201,"data":"test  all: n=4428 accuracy=0.9259 macro_f1=0.9207\n"}
+,{"stream_name":"stdout","time":25303.946830619,"data":"test  kap: n=877 accuracy=0.9464 macro_f1=0.9284\n"}
+,{"stream_name":"stdout","time":25303.946835045,"data":"test news: n=3551 accuracy=0.9209 macro_f1=0.9177\n"}
+,{"stream_name":"stdout","time":25303.947149512,"data":"-\u003e /kaggle/working/results/transformer_finberturk_kap+news_seed42.json\n"}
+,{"stream_name":"stdout","time":25307.293917632,"data":"\n"}
+,{"stream_name":"stdout","time":25307.293955272,"data":"=== fine-tune FinBERTurk seed 43 04:21:28\n"}
+,{"stream_name":"stdout","time":25315.437284898,"data":"{'train': 11981, 'val': 3967, 'test': 4428} device cuda\n"}
+,{"stream_name":"stderr","time":25315.696272042,"data":"\rLoading weights:   0%|          | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 2645.49it/s]\n"}
+,{"stream_name":"stderr","time":25315.705784993,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/working/finberturk\n"}
+,{"stream_name":"stderr","time":25315.705808062,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":25315.705811618,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":25315.705813943,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":25315.705816406,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":25315.705818729,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":25315.705820981,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":25315.705823254,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":25315.705825498,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":25315.705827694,"data":"bert.pooler.dense.weight                   | MISSING    | \n"}
+,{"stream_name":"stderr","time":25315.705829999,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":25315.70583257,"data":"bert.pooler.dense.bias                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":25315.70583495,"data":"\n"}
+,{"stream_name":"stderr","time":25315.705837208,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":25315.705839395,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":25315.705841855,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":26132.831906092,"data":"{'epoch': 1, 'train_loss': 0.3357, 'val_macro_f1': 0.9083, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":26939.447456007,"data":"{'epoch': 2, 'train_loss': 0.1403, 'val_macro_f1': 0.9144, 'secs': 806}\n"}
+,{"stream_name":"stdout","time":27746.069605664,"data":"{'epoch': 3, 'train_loss': 0.0868, 'val_macro_f1': 0.9132, 'secs': 806}\n"}
+,{"stream_name":"stdout","time":28553.122582618,"data":"{'epoch': 4, 'train_loss': 0.0573, 'val_macro_f1': 0.9184, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":28643.971217402,"data":"test  all: n=4428 accuracy=0.9291 macro_f1=0.9241\n"}
+,{"stream_name":"stdout","time":28643.971255715,"data":"test  kap: n=877 accuracy=0.9464 macro_f1=0.9277\n"}
+,{"stream_name":"stdout","time":28643.97126054,"data":"test news: n=3551 accuracy=0.9248 macro_f1=0.9219\n"}
+,{"stream_name":"stdout","time":28643.97146053,"data":"-\u003e /kaggle/working/results/transformer_finberturk_kap+news_seed43.json\n"}
+,{"stream_name":"stdout","time":28645.363912937,"data":"\n"}
+,{"stream_name":"stdout","time":28645.363946676,"data":"=== fine-tune FinBERTurk seed 44 05:17:06\n"}
+,{"stream_name":"stdout","time":28653.536736883,"data":"{'train': 11981, 'val': 3967, 'test': 4428} device cuda\n"}
+,{"stream_name":"stderr","time":28653.808684467,"data":"\rLoading weights:   0%|          | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 2352.55it/s]\n"}
+,{"stream_name":"stderr","time":28653.819086081,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: /kaggle/working/finberturk\n"}
+,{"stream_name":"stderr","time":28653.819115872,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":28653.819121351,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":28653.819125459,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":28653.819129302,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":28653.819136564,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":28653.819139161,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":28653.819141785,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":28653.819144356,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":28653.819146896,"data":"bert.pooler.dense.bias                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":28653.819149595,"data":"bert.pooler.dense.weight                   | MISSING    | \n"}
+,{"stream_name":"stderr","time":28653.819152183,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":28653.819154758,"data":"\n"}
+,{"stream_name":"stderr","time":28653.819157743,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":28653.819160264,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":28653.819163008,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":29470.594865998,"data":"{'epoch': 1, 'train_loss': 0.3402, 'val_macro_f1': 0.9021, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":30276.478910421,"data":"{'epoch': 2, 'train_loss': 0.1476, 'val_macro_f1': 0.9155, 'secs': 805}\n"}
+,{"stream_name":"stdout","time":31083.805609044,"data":"{'epoch': 3, 'train_loss': 0.0903, 'val_macro_f1': 0.9202, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":31889.096185351,"data":"{'epoch': 4, 'train_loss': 0.0607, 'val_macro_f1': 0.9218, 'secs': 805}\n"}
+,{"stream_name":"stdout","time":31979.875978232,"data":"test  all: n=4428 accuracy=0.9295 macro_f1=0.9246\n"}
+,{"stream_name":"stdout","time":31979.876018687,"data":"test  kap: n=877 accuracy=0.9521 macro_f1=0.9359\n"}
+,{"stream_name":"stdout","time":31979.876023723,"data":"test news: n=3551 accuracy=0.924 macro_f1=0.9209\n"}
+,{"stream_name":"stdout","time":31979.876336375,"data":"-\u003e /kaggle/working/results/transformer_finberturk_kap+news_seed44.json\n"}
+,{"stream_name":"stdout","time":31981.33077867,"data":"\n"}
+,{"stream_name":"stdout","time":31981.330835964,"data":"=== ALL DONE after 8.88 h\n"}
+,{"stream_name":"stderr","time":31984.771616983,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":31984.771673983,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":31984.975326887,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":31984.975352185,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":31985.707667842,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":31986.626313263,"data":"[NbConvertApp] Writing 304460 bytes to __results__.html\n"}
+]

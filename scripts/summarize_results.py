@@ -22,7 +22,8 @@ def main():
     args = ap.parse_args()
     runs = defaultdict(list)
     names = {"tfidf+logreg": "TF-IDF + LogReg", "dbmdz/bert-base-turkish-cased": "BERTurk (dbmdz/bert-base-turkish-cased)",
-             "FacebookAI/xlm-roberta-base": "XLM-R (FacebookAI/xlm-roberta-base)"}
+             "FacebookAI/xlm-roberta-base": "XLM-R (FacebookAI/xlm-roberta-base)",
+             "/kaggle/working/finberturk": "FinBERTurk (ours: BERTurk + domain-adaptive pretraining)"}
     files = sorted(Path(args.results).glob("baseline_*.json")) + sorted(Path(args.results).glob("transformer_*.json"))
     for f in files:
         r = json.loads(f.read_text(encoding="utf-8"))

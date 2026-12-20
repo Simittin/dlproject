@@ -23,12 +23,26 @@ Test split 2026-01 – 2026-06, macro-F1 (accuracy); BERTurk mean ± std over 3 
 
 | XLM-R base (1 seed) | KAP | 0.903 (0.926) | 0.830 (0.838) | 0.844 (0.855) |
 | XLM-R base (1 seed) | KAP + news | 0.907 (0.929) | 0.904 (0.906) | 0.906 (0.911) |
+| FinBERTurk (ours, 3 seeds) | KAP + news | 0.931 ± 0.005 (0.948) | 0.920 ± 0.002 (0.923) | 0.923 ± 0.002 (0.928) |
 
 - The fine-tuned transformer beats the baseline in every setting.
 - Adding news to the training data mainly helps on news (0.837 → 0.922 for BERTurk); on KAP the gain is
   within about one standard deviation.
 - Trained on KAP only, BERTurk transfers to news far better than the TF-IDF baseline (0.837 vs 0.492).
 - The Turkish-specific encoder (BERTurk) beats the multilingual XLM-R base by about 1.8 points macro-F1 overall.
+- Domain-adaptive pretraining (FinBERTurk) does not give a significant gain: +0.004 on KAP, −0.002 on news,
+  all within one standard deviation over seeds.
+
+### Domain-adaptive pretraining: FinBERTurk
+
+No Turkish encoder pretrained on financial text was found on Hugging Face (only BERTurk models fine-tuned on
+small sentiment sets, and large generative models). Following FinBERT, BERTurk was further pretrained with
+masked language modeling on our own unlabeled financial corpus — KAP disclosures, finance-section news and
+company news published **before the validation period** (108,876 documents, 47.1 M tokens) — for 6 h on a
+Kaggle T4 (9,066 steps, 1.55 epochs, 128-token blocks, batch 64, lr 5e-5), then fine-tuned like BERTurk.
+The MLM loss fell from 1.44 to 1.25 ([`results/finberturk_dapt_loss.png`](results/finberturk_dapt_loss.png)),
+but classification accuracy stayed at the BERTurk level: BERTurk's general pretraining data already contains
+news-like text and the task has ~12 k labeled examples, which leaves little for domain adaptation to add.
 
 ### Error analysis ([`results/error_analysis.md`](results/error_analysis.md))
 
@@ -41,9 +55,10 @@ The model is well calibrated: above 0.95 confidence its error rate is 2.7 %.
 ### Price validation ([`results/price_validation.md`](results/price_validation.md))
 
 Event study against the BIST 100 (day 0 = first close after publication). For KAP, positive labels are
-followed by a higher two-day abnormal return than negative ones (all splits: +0.33 vs −1.38 points,
-t = 11.4; no difference on the day before), and BERTurk's test predictions show the same split (+0.36 vs
-−0.97, t = 3.7). For news the link is weak: there is already a difference on the day before publication
+followed by a higher two-day abnormal return than negative ones (all splits: +0.34 vs −1.38 points,
+t = 11.5; no difference on the day before), and the models' test predictions show the same split (BERTurk
++0.36 vs −0.97, FinBERTurk +0.35 vs −1.02, both t = 3.7). Prices: Yahoo Finance daily adjusted closes
+(`scripts/fetch_prices.py`). For news the link is weak: there is already a difference on the day before publication
 (stories that report a price move, coarse timestamps), and none on the 2026 test period.
 
 ## Data
@@ -100,7 +115,14 @@ python scripts/summarize_results.py --results results
 
 # 5. Analysis (predictions are saved as results/preds_*.parquet, not versioned)
 python scripts/error_analysis.py --data data/dataset --main <BERTurk preds> --other results/preds_baseline_kap+news.parquet
-python scripts/price_validation.py --prices <daily prices folder> --data data/dataset --preds "results/preds_*.parquet"
+python scripts/fetch_prices.py --out data/prices
+python scripts/price_validation.py --prices data/prices --data data/dataset --preds "results/preds_*.parquet"
+
+# 6. Domain-adaptive pretraining (corpus built locally, training on Kaggle: kaggle/finberturk/)
+python scripts/build_mlm_corpus.py --raw data/raw_news --kap labeling/input/kap_selected.jsonl \
+  --items data/news/news_items.parquet --out data/mlm_corpus/corpus.txt
+kaggle kernels push -p kaggle/finberturk        # private datasets: dlproject-data, dlproject-mlm-corpus
+python scripts/plot_dapt_loss.py --info results/finberturk_dapt_info.json --out results/finberturk_dapt_loss.png
 ```
 
 ## Layout
@@ -115,6 +137,11 @@ scripts/train_transformer.py      BERTurk fine-tuning
 scripts/summarize_results.py      results/*.json -> results/summary.md
 scripts/error_analysis.py         misclassified test pairs by type, source, company, confidence
 scripts/price_validation.py       event study: labels/predictions vs abnormal stock returns
+scripts/fetch_prices.py           daily prices (Yahoo Finance) for the 95 stocks and BIST 100
+scripts/build_mlm_corpus.py       unlabeled pre-validation financial corpus for domain-adaptive pretraining
+scripts/plot_dapt_loss.py         MLM loss curve figure
+kaggle/finberturk/                Kaggle kernel: domain-adaptive pretraining + fine-tuning (FinBERTurk)
+kaggle/turkish-encoders/          Kaggle kernel for other Turkish encoders (prepared, not run)
 labeling/PROMPT.md                labeling instructions given to the LLM
 labeling/vllm_label.py            labeling with an open model (vLLM)
 labeling/run.py                   labeling with Claude Code (headless)

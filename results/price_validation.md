@@ -5,8 +5,8 @@ AR[-1] is the day before the item (should show no difference if there is no leak
 
 | Labels | Subset | n (pos / neg) | AR[-1] pos / neg | CAR[0,1] pos / neg | diff | Welch t (p) | sign agreement | CAR[0,5] pos / neg |
 |---|---|---|---|---|---|---|---|---|
-| llm_labels_all_splits | all | 13259 / 6830 | 0.155 / -0.168 | 0.263 / -0.383 | 0.646 | 11.96 (5.8e-33) | 0.523 | 0.394 / -0.374 |
-| llm_labels_all_splits | kap | 4722 / 1268 | 0.104 / -0.035 | 0.332 / -1.382 | 1.714 | 11.44 (2.8e-30) | 0.537 | 0.446 / -1.173 |
+| llm_labels_all_splits | all | 13263 / 6830 | 0.156 / -0.168 | 0.265 / -0.383 | 0.648 | 11.99 (3.8e-33) | 0.523 | 0.395 / -0.374 |
+| llm_labels_all_splits | kap | 4726 / 1268 | 0.108 / -0.035 | 0.337 / -1.382 | 1.719 | 11.47 (1.8e-30) | 0.537 | 0.45 / -1.173 |
 | llm_labels_all_splits | news | 8537 / 5562 | 0.182 / -0.198 | 0.225 / -0.155 | 0.38 | 6.91 (4.9e-12) | 0.517 | 0.364 / -0.191 |
 | llm_labels_test | all | 2754 / 1674 | 0.014 / -0.261 | -0.006 / -0.253 | 0.247 | 2.27 (0.023) | 0.5 | -0.281 / -0.465 |
 | llm_labels_test | kap | 650 / 227 | 0.043 / -0.356 | 0.418 / -1.111 | 1.529 | 4.33 (1.5e-05) | 0.537 | 0.548 / -1.005 |
@@ -23,3 +23,6 @@ AR[-1] is the day before the item (should show no difference if there is no leak
 | model:transformer_xlm-roberta-base_kap_seed42 | all | 2858 / 1570 | -0.016 / -0.225 | -0.028 / -0.229 | 0.201 | 1.82 (0.069) | 0.5 | -0.243 / -0.546 |
 | model:transformer_xlm-roberta-base_kap_seed42 | kap | 655 / 222 | 0.056 / -0.402 | 0.307 / -0.819 | 1.126 | 2.96 (0.0031) | 0.522 | 0.396 / -0.591 |
 | model:transformer_xlm-roberta-base_kap_seed42 | news | 2203 / 1348 | -0.037 / -0.195 | -0.128 / -0.132 | 0.004 | 0.03 (0.97) | 0.495 | -0.433 / -0.539 |
+| model:transformer_finberturk_kap+news_seed42 | all | 2808 / 1620 | -0.015 / -0.218 | -0.014 / -0.248 | 0.234 | 2.17 (0.03) | 0.498 | -0.311 / -0.418 |
+| model:transformer_finberturk_kap+news_seed42 | kap | 667 / 210 | 0.069 / -0.471 | 0.35 / -1.02 | 1.37 | 3.7 (0.00022) | 0.522 | 0.45 / -0.82 |
+| model:transformer_finberturk_kap+news_seed42 | news | 2141 / 1410 | -0.042 / -0.181 | -0.127 / -0.133 | 0.006 | 0.05 (0.96) | 0.492 | -0.548 / -0.359 |

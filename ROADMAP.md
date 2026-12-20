@@ -1,6 +1,6 @@
 # Roadmap
 
-Follows the proposal (`Dl_Proposal (1).pdf`) section by section. Status as of 18 December 2026 (evening);
+Follows the proposal (`Dl_Proposal (1).pdf`) section by section. Status as of 20 December 2026;
 deadline **Thursday 24 December 2026**.
 
 ## Proposal in one paragraph
@@ -49,6 +49,7 @@ Legend: ✅ done · ⏳ to do
 - ✅ Error analysis (`results/error_analysis.md`): financial reports hardest for KAP; many confident errors are label/matching noise (sports teams, name clashes)
 - ✅ Second encoder: XLM-R base (1 seed) — 0.906 vs BERTurk 0.924 macro-F1 overall
 - ✅ Price validation (`results/price_validation.md`): KAP labels and predictions line up with 2-day abnormal returns; news do not
+- ✅ Domain-adaptive pretraining (FinBERTurk, Kaggle): BERTurk + 6 h MLM on our pre-validation financial corpus (47 M tokens); 0.923 ± 0.002 overall vs BERTurk 0.924 ± 0.001 — no significant gain
 
 ## 4. Timeline (proposal Section VI)
 
@@ -68,7 +69,7 @@ Legend: ✅ done · ⏳ to do
 | Insufficient labeled data | 20,453 binary pairs after filtering; enough for stable results (seed std ≤ 0.009) |
 | Low label quality | Two-LLM agreement measured; neutral/low-confidence dropped; error analysis shows remaining noise (sports-team names, name clashes) |
 | Class imbalance | KAP 80 % positive; class weights in both models; macro F1 reported |
-| Labeling cost / quota | Claude quota ran out after 5,080 pairs; switched to an open model on AWS (~17 $ in credits so far) |
+| Labeling cost / quota | Claude quota ran out after 5,080 pairs; switched to an open model on AWS (~17 $ in credits); FinBERTurk trained on Kaggle's free GPU |
 
 ## 6. Infrastructure (to clean up by 24 Dec)
 - AWS eu-central-1: instance `dlproject-gpu` (g6.xlarge, **stopped**), its 150 GB disk, key pair, security group.
