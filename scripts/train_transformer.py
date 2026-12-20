@@ -79,6 +79,7 @@ def main():
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--limit", type=int, default=0, help="use only N examples per split (smoke test)")
     ap.add_argument("--out", default="results")
+    ap.add_argument("--save-model", default=None, help="folder to save the fine-tuned model and tokenizer")
     args = ap.parse_args()
 
     random.seed(args.seed); np.random.seed(args.seed); torch.manual_seed(args.seed)
@@ -125,6 +126,9 @@ def main():
             best_f1 = val_f1
             best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
     model.load_state_dict(best_state)
+    if args.save_model:
+        model.save_pretrained(args.save_model)
+        tok.save_pretrained(args.save_model)
 
     result = {"model": args.model, "train_families": args.train_families, "max_len": args.max_len,
               "lr": args.lr, "epochs": args.epochs, "seed": args.seed, "history": history,

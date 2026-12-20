@@ -33,6 +33,20 @@ Test split 2026-01 – 2026-06, macro-F1 (accuracy); BERTurk mean ± std over 3 
 - Domain-adaptive pretraining (FinBERTurk) does not give a significant gain: +0.004 on KAP, −0.002 on news,
   all within one standard deviation over seeds.
 
+### Significance ([`results/significance.md`](results/significance.md))
+
+Paired bootstrap (10,000 resamples) and McNemar tests on the same test pairs (seed 42 models):
+
+| Comparison (all test pairs) | Δ macro-F1 [95 % CI] | p (bootstrap) |
+|---|---|---|
+| BERTurk vs TF-IDF (KAP + news) | +0.050 [+0.040, +0.059] | < 0.001 |
+| BERTurk vs XLM-R (KAP + news) | +0.019 [+0.011, +0.026] | < 0.001 |
+| FinBERTurk vs BERTurk (KAP + news) | −0.004 [−0.009, +0.002] | 0.18 |
+| TF-IDF: KAP + news vs KAP only | +0.307 [+0.289, +0.325] | < 0.001 |
+| XLM-R: KAP + news vs KAP only | +0.062 [+0.051, +0.073] | < 0.001 |
+
+On the KAP test subset alone, adding news to training makes no significant difference for either model.
+
 ### Domain-adaptive pretraining: FinBERTurk
 
 No Turkish encoder pretrained on financial text was found on Hugging Face (only BERTurk models fine-tuned on
@@ -137,6 +151,7 @@ scripts/train_transformer.py      BERTurk fine-tuning
 scripts/summarize_results.py      results/*.json -> results/summary.md
 scripts/error_analysis.py         misclassified test pairs by type, source, company, confidence
 scripts/price_validation.py       event study: labels/predictions vs abnormal stock returns
+scripts/significance.py           paired bootstrap + McNemar tests between models
 scripts/fetch_prices.py           daily prices (Yahoo Finance) for the 95 stocks and BIST 100
 scripts/build_mlm_corpus.py       unlabeled pre-validation financial corpus for domain-adaptive pretraining
 scripts/plot_dapt_loss.py         MLM loss curve figure

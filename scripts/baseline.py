@@ -23,6 +23,14 @@ def inputs(df):
     return (df["company_name"] + " | " + df["text"]).tolist()
 
 
+def make_features():
+    """Word (1-2) + character (3-5) n-gram TF-IDF, shared with explain_baseline.py."""
+    return FeatureUnion([
+        ("word", TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_features=200_000, sublinear_tf=True)),
+        ("char", TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), min_df=2, max_features=200_000, sublinear_tf=True)),
+    ])
+
+
 def scores(y, p):
     return {"n": int(len(y)), "accuracy": round(accuracy_score(y, p), 4),
             "macro_f1": round(f1_score(y, p, average="macro"), 4),
@@ -44,10 +52,7 @@ def main():
     val = d["val"][d["val"]["family"].isin(args.train_families)]
     print(f"train {len(train)} ({train['label'].mean():.2%} positive), val {len(val)}, test {len(d['test'])}")
 
-    features = FeatureUnion([
-        ("word", TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_features=200_000, sublinear_tf=True)),
-        ("char", TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), min_df=2, max_features=200_000, sublinear_tf=True)),
-    ])
+    features = make_features()
     X_train = features.fit_transform(inputs(train))
     best = None
     for c in args.C:
