@@ -1,0 +1,46 @@
+[{"stream_name":"stdout","time":42.381831462,"data":"{'train': 11981, 'val': 3967, 'test': 4428} device cuda\n"}
+,{"stream_name":"stderr","time":42.791337287,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":48.373683001,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 2685.12it/s]\n"}
+,{"stream_name":"stderr","time":48.394016931,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: dbmdz/bert-base-turkish-cased\n"}
+,{"stream_name":"stderr","time":48.394039707,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":48.394044576,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":48.394048577,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":48.394052374,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":48.394056198,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":48.394059979,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":48.394063711,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":48.394067488,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":48.394071362,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":48.394075261,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":48.394079048,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":48.394082882,"data":"\n"}
+,{"stream_name":"stderr","time":48.394086504,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":48.394090164,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":48.394094474,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":893.949591404,"data":"{'epoch': 1, 'train_loss': 0.3549, 'val_macro_f1': 0.9098, 'secs': 835}\n"}
+,{"stream_name":"stdout","time":1729.447063027,"data":"{'epoch': 2, 'train_loss': 0.1492, 'val_macro_f1': 0.9045, 'secs': 835}\n"}
+,{"stream_name":"stdout","time":2564.801402885,"data":"{'epoch': 3, 'train_loss': 0.0923, 'val_macro_f1': 0.9192, 'secs': 835}\n"}
+,{"stream_name":"stdout","time":3400.105141723,"data":"{'epoch': 4, 'train_loss': 0.0632, 'val_macro_f1': 0.9182, 'secs': 835}\n"}
+,{"stream_name":"stderr","time":3400.497694898,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  3.78it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  3.77it/s]\n"}
+,{"stream_name":"stdout","time":3494.571168972,"data":"test  all: n=4428 accuracy=0.9264 macro_f1=0.9217\n"}
+,{"stream_name":"stdout","time":3494.571198748,"data":"test  kap: n=877 accuracy=0.9407 macro_f1=0.9234\n"}
+,{"stream_name":"stdout","time":3494.571204411,"data":"test news: n=3551 accuracy=0.9228 macro_f1=0.92\n"}
+,{"stream_name":"stdout","time":3494.571338802,"data":"-\u003e /kaggle/working/results/transformer_bert-base-turkish-cased_kap+news_seed42.json\n"}
+,{"stream_name":"stderr","time":3498.900366908,"data":"\rLoading weights:   0%|          | 0/201 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 201/201 [00:00\u003c00:00, 2758.23it/s]\n"}
+,{"stream_name":"stdout","time":3501.176911594,"data":"kap:1561055|ASELS label 1 p_pos 0.672 gap -0.0023\n"}
+,{"stream_name":"stdout","time":3501.998777207,"data":"kap:1617478|THYAO label 1 p_pos 0.575 gap 0.0101\n"}
+,{"stream_name":"stdout","time":3503.027181805,"data":"kap:1548079|ANHYT label 1 p_pos 0.617 gap -0.012\n"}
+,{"stream_name":"stdout","time":3504.478449152,"data":"kap:1603738|ALBRK label 0 p_pos 0.127 gap 0.0047\n"}
+,{"stream_name":"stdout","time":3505.499596396,"data":"kap:1566624|PETKM label 0 p_pos 0.326 gap 0.0001\n"}
+,{"stream_name":"stdout","time":3506.698714913,"data":"kap:1561345|ODAS label 0 p_pos 0.35 gap -0.0022\n"}
+,{"stream_name":"stdout","time":3508.582351924,"data":"kap:1564747|ECZYT label 1 p_pos 0.328 gap -0.0108\n"}
+,{"stream_name":"stdout","time":3510.751784008,"data":"kap:1560558|KARSN label 0 p_pos 0.855 gap 0.0407\n"}
+,{"stream_name":"stdout","time":3513.59078712,"data":"kap:1616476|LOGO label 0 p_pos 0.408 gap 0.0092\n"}
+,{"stream_name":"stdout","time":3513.597014698,"data":"=== ALL DONE\n"}
+,{"stream_name":"stderr","time":3516.960726591,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3516.960754421,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3517.204821794,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3517.204845668,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3517.999654118,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3519.010534006,"data":"[NbConvertApp] Writing 298160 bytes to __results__.html\n"}
+]

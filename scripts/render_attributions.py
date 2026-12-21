@@ -56,15 +56,17 @@ def to_html(examples, path):
 
 
 def body_words(words):
-    """Drop the company-name segment and the 'KAP bildirimi: ... Bildirimi yapan: ... (CODE)' template lines."""
+    """Company-name segment (the model's first input), a '|' separator, then the text without the
+    'KAP bildirimi: ... Bildirimi yapan: ... (CODE)' template lines."""
+    company = [w for w in words if w["segment"] == 0]
     ws = [w for w in words if w["segment"] == 1] or words
     texts = [w["word"] for w in ws]
     if "yapan" in texts:
         start = texts.index("yapan")
         close = next((i for i in range(start, len(texts)) if texts[i] == ")"), None)
         if close is not None:
-            return ws[close + 1:]
-    return ws
+            ws = ws[close + 1:]
+    return company + [{"word": "|", "score": 0.0, "segment": 0}] + ws if company else ws
 
 
 def to_png(examples, path, max_words):

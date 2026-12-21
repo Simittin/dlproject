@@ -1,6 +1,6 @@
 # Roadmap
 
-Follows the proposal (`Dl_Proposal (1).pdf`) section by section. Status as of 20 December 2026;
+Follows the proposal (`Dl_Proposal (1).pdf`) section by section. Status as of 21 December 2026;
 deadline **Thursday 24 December 2026**.
 
 ## Proposal in one paragraph
@@ -50,6 +50,10 @@ Legend: ✅ done · ⏳ to do
 - ✅ Second encoder: XLM-R base (1 seed) — 0.906 vs BERTurk 0.924 macro-F1 overall
 - ✅ Price validation (`results/price_validation.md`): KAP labels and predictions line up with 2-day abnormal returns; news do not
 - ✅ Domain-adaptive pretraining (FinBERTurk, Kaggle): BERTurk + 6 h MLM on our pre-validation financial corpus (47 M tokens); 0.923 ± 0.002 overall vs BERTurk 0.924 ± 0.001 — no significant gain
+- ✅ FinTurkBERT (existing Turkish financial DAPT model): fine-tuned 0.923 overall, best on KAP (0.940); off-the-shelf 0.818 — fine-tuning on our labels adds +0.104 (p < 0.001)
+- ✅ Significance tests (`results/significance.md`): paired bootstrap + McNemar for all main comparisons
+- ✅ Explainability: baseline n-grams (`results/explain_baseline.md`); BERTurk Integrated Gradients (`results/attributions_berturk.*`) — content cues plus a strong company-name prior
+- ✅ Related work notes (`docs/related_work.md`)
 
 ## 4. Timeline (proposal Section VI)
 

@@ -1,0 +1,24 @@
+{
+ "model": "ff112/FinTurkBERT",
+ "setting": "off-the-shelf (no training on our data)",
+ "test": {
+  "all": {
+   "n": 4428,
+   "accuracy": 0.8412,
+   "macro_f1": 0.8183,
+   "share_argmax_neutral": 0.9076
+  },
+  "kap": {
+   "n": 877,
+   "accuracy": 0.8141,
+   "macro_f1": 0.6846,
+   "share_argmax_neutral": 0.9909
+  },
+  "news": {
+   "n": 3551,
+   "accuracy": 0.8479,
+   "macro_f1": 0.8345,
+   "share_argmax_neutral": 0.8871
+  }
+ }
+}

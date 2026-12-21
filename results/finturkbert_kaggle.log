@@ -1,0 +1,75 @@
+[{"stream_name":"stderr","time":50.561282348,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":61.421634479,"data":"\rLoading weights:   0%|          | 0/201 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 201/201 [00:00\u003c00:00, 2561.96it/s]\n"}
+,{"stream_name":"stdout","time":126.163195385,"data":"off-the-shelf: {\"all\": {\"n\": 4428, \"accuracy\": 0.8412, \"macro_f1\": 0.8183, \"share_argmax_neutral\": 0.9076}, \"kap\": {\"n\": 877, \"accuracy\": 0.8141, \"macro_f1\": 0.6846, \"share_argmax_neutral\": 0.9909}, \"news\": {\"n\": 3551, \"accuracy\": 0.8479, \"macro_f1\": 0.8345, \"share_argmax_neutral\": 0.8871}}\n"}
+,{"stream_name":"stdout","time":126.211617379,"data":"\n"}
+,{"stream_name":"stdout","time":126.211638147,"data":"=== fine-tune FinTurkBERT seed 42\n"}
+,{"stream_name":"stdout","time":135.49124377,"data":"{'train': 11981, 'val': 3967, 'test': 4428} device cuda\n"}
+,{"stream_name":"stderr","time":136.012655934,"data":"[transformers] You passed `num_labels=2` which is incompatible to the `id2label` map of length `3`.\n"}
+,{"stream_name":"stderr","time":136.221771277,"data":"\rLoading weights:   0%|          | 0/201 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 201/201 [00:00\u003c00:00, 2634.58it/s]\n"}
+,{"stream_name":"stderr","time":136.232169767,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: ff112/FinTurkBERT\n"}
+,{"stream_name":"stderr","time":136.232191975,"data":"Key               | Status   |                                                                                       \n"}
+,{"stream_name":"stderr","time":136.232197894,"data":"------------------+----------+---------------------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":136.232202654,"data":"classifier.weight | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([3, 768]) vs model:torch.Size([2, 768])\n"}
+,{"stream_name":"stderr","time":136.232207395,"data":"classifier.bias   | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([3]) vs model:torch.Size([2])          \n"}
+,{"stream_name":"stderr","time":136.232212225,"data":"\n"}
+,{"stream_name":"stderr","time":136.232216439,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":136.232220781,"data":"- MISMATCH:\tckpt weights were loaded, but they did not match the original empty weight shapes.\n"}
+,{"stream_name":"stdout","time":953.5277766950001,"data":"{'epoch': 1, 'train_loss': 0.2713, 'val_macro_f1': 0.9147, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":1760.649967149,"data":"{'epoch': 2, 'train_loss': 0.133, 'val_macro_f1': 0.9117, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":2567.238797586,"data":"{'epoch': 3, 'train_loss': 0.0804, 'val_macro_f1': 0.924, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":3375.011237252,"data":"{'epoch': 4, 'train_loss': 0.052, 'val_macro_f1': 0.9189, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":3465.930400034,"data":"test  all: n=4428 accuracy=0.9275 macro_f1=0.9224\n"}
+,{"stream_name":"stdout","time":3465.930453118,"data":"test  kap: n=877 accuracy=0.9532 macro_f1=0.9385\n"}
+,{"stream_name":"stdout","time":3465.930459459,"data":"test news: n=3551 accuracy=0.9211 macro_f1=0.9179\n"}
+,{"stream_name":"stdout","time":3465.930637154,"data":"-\u003e /kaggle/working/results/transformer_FinTurkBERT_kap+news_seed42.json\n"}
+,{"stream_name":"stdout","time":3471.797435443,"data":"\n"}
+,{"stream_name":"stdout","time":3471.797469284,"data":"=== fine-tune FinTurkBERT seed 43\n"}
+,{"stream_name":"stdout","time":3480.030260325,"data":"{'train': 11981, 'val': 3967, 'test': 4428} device cuda\n"}
+,{"stream_name":"stderr","time":3480.579742828,"data":"[transformers] You passed `num_labels=2` which is incompatible to the `id2label` map of length `3`.\n"}
+,{"stream_name":"stderr","time":3480.78335241,"data":"\rLoading weights:   0%|          | 0/201 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 201/201 [00:00\u003c00:00, 2818.19it/s]\n"}
+,{"stream_name":"stderr","time":3480.789598987,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: ff112/FinTurkBERT\n"}
+,{"stream_name":"stderr","time":3480.789632975,"data":"Key               | Status   |                                                                                       \n"}
+,{"stream_name":"stderr","time":3480.789638441,"data":"------------------+----------+---------------------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":3480.78964291,"data":"classifier.bias   | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([3]) vs model:torch.Size([2])          \n"}
+,{"stream_name":"stderr","time":3480.789646626,"data":"classifier.weight | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([3, 768]) vs model:torch.Size([2, 768])\n"}
+,{"stream_name":"stderr","time":3480.78965015,"data":"\n"}
+,{"stream_name":"stderr","time":3480.789653305,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3480.789656458,"data":"- MISMATCH:\tckpt weights were loaded, but they did not match the original empty weight shapes.\n"}
+,{"stream_name":"stdout","time":4297.472577478,"data":"{'epoch': 1, 'train_loss': 0.2672, 'val_macro_f1': 0.9055, 'secs': 807}\n"}
+,{"stream_name":"stdout","time":5104.123698926,"data":"{'epoch': 2, 'train_loss': 0.1307, 'val_macro_f1': 0.9188, 'secs': 806}\n"}
+,{"stream_name":"stdout","time":5910.448472266,"data":"{'epoch': 3, 'train_loss': 0.0833, 'val_macro_f1': 0.9233, 'secs': 806}\n"}
+,{"stream_name":"stdout","time":6716.008588224,"data":"{'epoch': 4, 'train_loss': 0.0531, 'val_macro_f1': 0.9223, 'secs': 805}\n"}
+,{"stream_name":"stdout","time":6806.802136689,"data":"test  all: n=4428 accuracy=0.9293 macro_f1=0.9243\n"}
+,{"stream_name":"stdout","time":6806.802174766,"data":"test  kap: n=877 accuracy=0.9521 macro_f1=0.9363\n"}
+,{"stream_name":"stdout","time":6806.802186706,"data":"test news: n=3551 accuracy=0.9237 macro_f1=0.9206\n"}
+,{"stream_name":"stdout","time":6806.802508604,"data":"-\u003e /kaggle/working/results/transformer_FinTurkBERT_kap+news_seed43.json\n"}
+,{"stream_name":"stdout","time":6808.250336339,"data":"\n"}
+,{"stream_name":"stdout","time":6808.25039138,"data":"=== fine-tune FinTurkBERT seed 44\n"}
+,{"stream_name":"stdout","time":6816.53270259,"data":"{'train': 11981, 'val': 3967, 'test': 4428} device cuda\n"}
+,{"stream_name":"stderr","time":6817.049430135,"data":"[transformers] You passed `num_labels=2` which is incompatible to the `id2label` map of length `3`.\n"}
+,{"stream_name":"stderr","time":6817.255536486,"data":"\rLoading weights:   0%|          | 0/201 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 201/201 [00:00\u003c00:00, 2733.60it/s]\n"}
+,{"stream_name":"stderr","time":6817.261530713,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: ff112/FinTurkBERT\n"}
+,{"stream_name":"stderr","time":6817.261552432,"data":"Key               | Status   |                                                                                       \n"}
+,{"stream_name":"stderr","time":6817.261560915,"data":"------------------+----------+---------------------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":6817.261564211,"data":"classifier.weight | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([3, 768]) vs model:torch.Size([2, 768])\n"}
+,{"stream_name":"stderr","time":6817.261577758,"data":"classifier.bias   | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([3]) vs model:torch.Size([2])          \n"}
+,{"stream_name":"stderr","time":6817.261580364,"data":"\n"}
+,{"stream_name":"stderr","time":6817.261582574,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6817.261584948,"data":"- MISMATCH:\tckpt weights were loaded, but they did not match the original empty weight shapes.\n"}
+,{"stream_name":"stdout","time":7633.463240878,"data":"{'epoch': 1, 'train_loss': 0.28, 'val_macro_f1': 0.8997, 'secs': 806}\n"}
+,{"stream_name":"stdout","time":8439.7666516,"data":"{'epoch': 2, 'train_loss': 0.1332, 'val_macro_f1': 0.9179, 'secs': 806}\n"}
+,{"stream_name":"stdout","time":9246.290826689,"data":"{'epoch': 3, 'train_loss': 0.0843, 'val_macro_f1': 0.9218, 'secs': 806}\n"}
+,{"stream_name":"stdout","time":10052.658553014,"data":"{'epoch': 4, 'train_loss': 0.0557, 'val_macro_f1': 0.9206, 'secs': 806}\n"}
+,{"stream_name":"stdout","time":10143.411997495,"data":"test  all: n=4428 accuracy=0.9271 macro_f1=0.922\n"}
+,{"stream_name":"stdout","time":10143.412036081,"data":"test  kap: n=877 accuracy=0.959 macro_f1=0.9449\n"}
+,{"stream_name":"stdout","time":10143.412048869,"data":"test news: n=3551 accuracy=0.9192 macro_f1=0.9161\n"}
+,{"stream_name":"stdout","time":10143.412363218,"data":"-\u003e /kaggle/working/results/transformer_FinTurkBERT_kap+news_seed44.json\n"}
+,{"stream_name":"stdout","time":10144.845581238,"data":"\n"}
+,{"stream_name":"stdout","time":10144.845621223,"data":"=== ALL DONE\n"}
+,{"stream_name":"stderr","time":10148.663212825,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10148.663240238,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10149.049023349,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10149.049048022,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":10149.998260812,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":10151.410948003,"data":"[NbConvertApp] Writing 289124 bytes to __results__.html\n"}
+]

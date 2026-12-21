@@ -11,3 +11,4 @@ Macro-F1 and accuracy on the chronological test split (2026-01 – 2026-06); mea
 | XLM-R (FacebookAI/xlm-roberta-base) | KAP | 1 (seeds 42) | 0.903 | 0.926 | 0.830 | 0.838 | 0.844 | 0.855 |
 | XLM-R (FacebookAI/xlm-roberta-base) | KAP + news | 1 (seeds 42) | 0.907 | 0.929 | 0.904 | 0.906 | 0.906 | 0.911 |
 | FinBERTurk (ours: BERTurk + domain-adaptive pretraining) | KAP + news | 3 (seeds 42, 43, 44) | 0.931 ± 0.005 | 0.948 ± 0.003 | 0.920 ± 0.002 | 0.923 ± 0.002 | 0.923 ± 0.002 | 0.928 ± 0.002 |
+| FinTurkBERT (ff112/FinTurkBERT, fine-tuned) | KAP + news | 3 (seeds 42, 43, 44) | 0.940 ± 0.004 | 0.955 ± 0.004 | 0.918 ± 0.002 | 0.921 ± 0.002 | 0.923 ± 0.001 | 0.928 ± 0.001 |

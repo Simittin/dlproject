@@ -24,6 +24,8 @@ Test split 2026-01 – 2026-06, macro-F1 (accuracy); BERTurk mean ± std over 3 
 | XLM-R base (1 seed) | KAP | 0.903 (0.926) | 0.830 (0.838) | 0.844 (0.855) |
 | XLM-R base (1 seed) | KAP + news | 0.907 (0.929) | 0.904 (0.906) | 0.906 (0.911) |
 | FinBERTurk (ours, 3 seeds) | KAP + news | 0.931 ± 0.005 (0.948) | 0.920 ± 0.002 (0.923) | 0.923 ± 0.002 (0.928) |
+| FinTurkBERT (fine-tuned, 3 seeds) | KAP + news | 0.940 ± 0.004 (0.955) | 0.918 ± 0.002 (0.921) | 0.923 ± 0.001 (0.928) |
+| FinTurkBERT (off-the-shelf, no training on our data) | — | 0.685 (0.814) | 0.835 (0.848) | 0.818 (0.841) |
 
 - The fine-tuned transformer beats the baseline in every setting.
 - Adding news to the training data mainly helps on news (0.837 → 0.922 for BERTurk); on KAP the gain is
@@ -32,6 +34,10 @@ Test split 2026-01 – 2026-06, macro-F1 (accuracy); BERTurk mean ± std over 3 
 - The Turkish-specific encoder (BERTurk) beats the multilingual XLM-R base by about 1.8 points macro-F1 overall.
 - Domain-adaptive pretraining (FinBERTurk) does not give a significant gain: +0.004 on KAP, −0.002 on news,
   all within one standard deviation over seeds.
+- FinTurkBERT, pretrained on a larger Turkish financial corpus, is the best model on KAP (0.940) — a small,
+  borderline-significant gain over BERTurk — and equal overall. Used off the shelf it reaches only 0.818
+  (0.685 on KAP, where it calls 99 % of disclosures neutral): fine-tuning on our company-level labels adds
+  +0.104 macro-F1 (p < 0.001).
 
 ### Significance ([`results/significance.md`](results/significance.md))
 
@@ -42,6 +48,8 @@ Paired bootstrap (10,000 resamples) and McNemar tests on the same test pairs (se
 | BERTurk vs TF-IDF (KAP + news) | +0.050 [+0.040, +0.059] | < 0.001 |
 | BERTurk vs XLM-R (KAP + news) | +0.019 [+0.011, +0.026] | < 0.001 |
 | FinBERTurk vs BERTurk (KAP + news) | −0.004 [−0.009, +0.002] | 0.18 |
+| FinTurkBERT vs BERTurk (KAP + news) | −0.002 [−0.007, +0.003]; on KAP +0.012 [+0.001, +0.023] | 0.45; KAP 0.046 |
+| FinTurkBERT fine-tuned vs off-the-shelf | +0.104 [+0.092, +0.116] | < 0.001 |
 | TF-IDF: KAP + news vs KAP only | +0.307 [+0.289, +0.325] | < 0.001 |
 | XLM-R: KAP + news vs KAP only | +0.062 [+0.051, +0.073] | < 0.001 |
 
@@ -49,8 +57,10 @@ On the KAP test subset alone, adding news to training makes no significant diffe
 
 ### Domain-adaptive pretraining: FinBERTurk
 
-No Turkish encoder pretrained on financial text was found on Hugging Face (only BERTurk models fine-tuned on
-small sentiment sets, and large generative models). Following FinBERT, BERTurk was further pretrained with
+The closest existing model, FinTurkBERT (`ff112/FinTurkBERT`, an open-source project), adapts BERTurk to
+Turkish financial text by domain-adaptive pretraining for sentence-level three-class sentiment. We instead
+pretrain on our own corpus, restricted to the training period, and evaluate on company-level labels.
+Following FinBERT, BERTurk was further pretrained with
 masked language modeling on our own unlabeled financial corpus — KAP disclosures, finance-section news and
 company news published **before the validation period** (108,876 documents, 47.1 M tokens) — for 6 h on a
 Kaggle T4 (9,066 steps, 1.55 epochs, 128-token blocks, batch 64, lr 5e-5), then fine-tuned like BERTurk.
@@ -66,6 +76,17 @@ matching noise rather than model mistakes: basketball results matched to sponsor
 Anadolu Efes), "Türkiye Sigorta Birliği" matched to Türkiye Sigorta, buyback notices labeled negative.
 The model is well calibrated: above 0.95 confidence its error rate is 2.7 %.
 
+### Explainability
+
+- Baseline ([`results/explain_baseline.md`](results/explain_baseline.md)): the strongest word n-grams are
+  meaningful ("zarardan kâra geçiş", "temettü", "yeni" vs "iptal", "kârdan zarara", "soruşturma", "tasfiye"),
+  next to dataset-specific spurious cues ("2022", "chp", "suriye").
+- BERTurk, Integrated Gradients on nine KAP test disclosures ([`results/attributions_berturk.png`](results/attributions_berturk.png),
+  all nine in `results/attributions_berturk.html`): the model reads content ("negatiftir" in a rating outlook,
+  "% -86" in a profit change, "vefatı") but leans heavily on the **company name** — a per-company prior
+  learned from the label distribution. In the Karsan example the name and a +17 % revenue line outweigh the
+  rest of a report the LLM labeled negative.
+
 ### Price validation ([`results/price_validation.md`](results/price_validation.md))
 
 Event study against the BIST 100 (day 0 = first close after publication). For KAP, positive labels are
@@ -77,9 +98,12 @@ t = 11.5; no difference on the day before), and the models' test predictions sho
 
 ## Data
 
-KAP notifications and news (6 national news sites, 8 Telegram channels, RSS) about 95 Borsa Istanbul
-companies, 1 Jan 2023 – 1 Jul 2026 (the news archive starts in Oct 2023). The data is **not** stored in this
-repository: news texts are copyrighted and the archives are large.
+We collected the data ourselves with our own scrapers: KAP notifications (disclosure pages, form fields and
+attachments) and news from 6 national news sites (sitemaps), 8 Telegram channels and RSS feeds, about 95
+Borsa Istanbul companies, 1 Jan 2023 – 1 Jul 2026 (the news archive starts in Oct 2023). The news was then
+cleaned, deduplicated (exact and near-duplicate) and filtered for relevance (company matching, list-type items
+with more than five companies dropped); KAP was filtered to the disclosure types that carry company news.
+The data is **not** stored in this repository: news texts are copyrighted and the archives are large.
 
 | Stage | KAP | News |
 |---|---|---|
@@ -155,7 +179,11 @@ scripts/significance.py           paired bootstrap + McNemar tests between model
 scripts/fetch_prices.py           daily prices (Yahoo Finance) for the 95 stocks and BIST 100
 scripts/build_mlm_corpus.py       unlabeled pre-validation financial corpus for domain-adaptive pretraining
 scripts/plot_dapt_loss.py         MLM loss curve figure
+scripts/explain_baseline.py       most influential word n-grams of the baseline
+scripts/render_attributions.py    Integrated-Gradients attributions -> HTML, figure, table
 kaggle/finberturk/                Kaggle kernel: domain-adaptive pretraining + fine-tuning (FinBERTurk)
+kaggle/finturkbert/               Kaggle kernel: FinTurkBERT off-the-shelf + fine-tuned
+kaggle/explain/                   Kaggle kernel: fine-tune + save BERTurk, Integrated Gradients
 kaggle/turkish-encoders/          Kaggle kernel for other Turkish encoders (prepared, not run)
 labeling/PROMPT.md                labeling instructions given to the LLM
 labeling/vllm_label.py            labeling with an open model (vLLM)

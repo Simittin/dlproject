@@ -10,6 +10,8 @@ Test split, n = 4428; 10000 paired bootstrap resamples; 95 % intervals.
 | TF-IDF (KAP) | 0.865 [0.837, 0.891] | 0.492 [0.476, 0.508] | 0.568 [0.552, 0.583] |
 | BERTurk (KAP+news) | 0.927 [0.907, 0.946] | 0.923 [0.913, 0.931] | 0.924 [0.916, 0.932] |
 | FinBERTurk (KAP+news) | 0.928 [0.908, 0.948] | 0.918 [0.908, 0.927] | 0.921 [0.912, 0.929] |
+| FinTurkBERT (KAP+news) | 0.939 [0.919, 0.956] | 0.918 [0.908, 0.927] | 0.922 [0.914, 0.930] |
+| FinTurkBERT (off-the-shelf) | 0.685 [0.644, 0.723] | 0.835 [0.822, 0.847] | 0.818 [0.806, 0.831] |
 | XLM-R (KAP+news) | 0.907 [0.884, 0.928] | 0.904 [0.893, 0.913] | 0.906 [0.897, 0.914] |
 | XLM-R (KAP) | 0.903 [0.879, 0.924] | 0.830 [0.817, 0.842] | 0.844 [0.833, 0.855] |
 
@@ -23,6 +25,15 @@ Test split, n = 4428; 10000 paired bootstrap resamples; 95 % intervals.
 | FinBERTurk (KAP+news) vs BERTurk (KAP+news) | kap | +0.002 [-0.012, +0.015] | 0.834 | +0.002 [-0.008, +0.013] | 12 / 10 | 0.832 |
 | FinBERTurk (KAP+news) vs BERTurk (KAP+news) | news | -0.005 [-0.011, +0.001] | 0.105 | -0.005 [-0.011, +0.001] | 47 / 64 | 0.129 |
 | FinBERTurk (KAP+news) vs BERTurk (KAP+news) | all | -0.004 [-0.009, +0.002] | 0.183 | -0.003 [-0.009, +0.002] | 59 / 74 | 0.225 |
+| FinTurkBERT (KAP+news) vs BERTurk (KAP+news) | kap | +0.012 [+0.001, +0.023] | 0.046 | +0.009 [+0.001, +0.018] | 12 / 4 | 0.077 |
+| FinTurkBERT (KAP+news) vs BERTurk (KAP+news) | news | -0.005 [-0.011, +0.001] | 0.143 | -0.004 [-0.011, +0.001] | 52 / 68 | 0.171 |
+| FinTurkBERT (KAP+news) vs BERTurk (KAP+news) | all | -0.002 [-0.007, +0.003] | 0.451 | -0.002 [-0.007, +0.003] | 64 / 72 | 0.548 |
+| FinTurkBERT (KAP+news) vs FinBERTurk (KAP+news) | kap | +0.010 [-0.004, +0.025] | 0.147 | +0.007 [-0.003, +0.017] | 14 / 8 | 0.286 |
+| FinTurkBERT (KAP+news) vs FinBERTurk (KAP+news) | news | +0.000 [-0.006, +0.007] | 0.972 | +0.000 [-0.006, +0.006] | 65 / 64 | 1.000 |
+| FinTurkBERT (KAP+news) vs FinBERTurk (KAP+news) | all | +0.002 [-0.004, +0.007] | 0.597 | +0.002 [-0.004, +0.007] | 79 / 72 | 0.625 |
+| FinTurkBERT (KAP+news) vs FinTurkBERT (off-the-shelf) | kap | +0.254 [+0.214, +0.296] | < 0.001 | +0.139 [+0.113, +0.165] | 140 / 18 | < 0.001 |
+| FinTurkBERT (KAP+news) vs FinTurkBERT (off-the-shelf) | news | +0.083 [+0.071, +0.096] | < 0.001 | +0.073 [+0.062, +0.085] | 349 / 89 | < 0.001 |
+| FinTurkBERT (KAP+news) vs FinTurkBERT (off-the-shelf) | all | +0.104 [+0.092, +0.116] | < 0.001 | +0.086 [+0.076, +0.097] | 489 / 107 | < 0.001 |
 | BERTurk (KAP+news) vs XLM-R (KAP+news) | kap | +0.020 [+0.001, +0.040] | 0.046 | +0.015 [+0.000, +0.030] | 28 / 15 | 0.066 |
 | BERTurk (KAP+news) vs XLM-R (KAP+news) | news | +0.019 [+0.011, +0.028] | < 0.001 | +0.019 [+0.011, +0.027] | 145 / 77 | < 0.001 |
 | BERTurk (KAP+news) vs XLM-R (KAP+news) | all | +0.019 [+0.011, +0.026] | < 0.001 | +0.018 [+0.011, +0.025] | 173 / 92 | < 0.001 |

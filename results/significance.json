@@ -154,6 +154,82 @@
     ]
    }
   },
+  "FinTurkBERT (KAP+news)": {
+   "all": {
+    "macro_f1": 0.9224,
+    "macro_f1_ci": [
+     0.9143,
+     0.9305
+    ],
+    "accuracy": 0.9275,
+    "accuracy_ci": [
+     0.92,
+     0.9352
+    ]
+   },
+   "kap": {
+    "macro_f1": 0.9385,
+    "macro_f1_ci": [
+     0.9195,
+     0.956
+    ],
+    "accuracy": 0.9532,
+    "accuracy_ci": [
+     0.9384,
+     0.9669
+    ]
+   },
+   "news": {
+    "macro_f1": 0.9179,
+    "macro_f1_ci": [
+     0.9082,
+     0.9273
+    ],
+    "accuracy": 0.9211,
+    "accuracy_ci": [
+     0.9119,
+     0.9302
+    ]
+   }
+  },
+  "FinTurkBERT (off-the-shelf)": {
+   "all": {
+    "macro_f1": 0.8183,
+    "macro_f1_ci": [
+     0.8063,
+     0.8307
+    ],
+    "accuracy": 0.8412,
+    "accuracy_ci": [
+     0.8306,
+     0.8521
+    ]
+   },
+   "kap": {
+    "macro_f1": 0.6846,
+    "macro_f1_ci": [
+     0.6445,
+     0.7228
+    ],
+    "accuracy": 0.8141,
+    "accuracy_ci": [
+     0.7879,
+     0.8392
+    ]
+   },
+   "news": {
+    "macro_f1": 0.8345,
+    "macro_f1_ci": [
+     0.8217,
+     0.8474
+    ],
+    "accuracy": 0.8479,
+    "accuracy_ci": [
+     0.8361,
+     0.8598
+    ]
+   }
+  },
   "XLM-R (KAP+news)": {
    "all": {
     "macro_f1": 0.9057,
@@ -330,6 +406,156 @@
     "mcnemar_a_right_b_wrong": 47,
     "mcnemar_a_wrong_b_right": 64,
     "p_mcnemar": 0.1285
+   }
+  },
+  "FinTurkBERT (KAP+news) vs BERTurk (KAP+news)": {
+   "all": {
+    "diff_macro_f1": -0.0021,
+    "diff_macro_f1_ci": [
+     -0.0075,
+     0.0033
+    ],
+    "p_bootstrap": 0.4512,
+    "diff_accuracy": -0.0018,
+    "diff_accuracy_ci": [
+     -0.0068,
+     0.0034
+    ],
+    "mcnemar_a_right_b_wrong": 64,
+    "mcnemar_a_wrong_b_right": 72,
+    "p_mcnemar": 0.5485
+   },
+   "kap": {
+    "diff_macro_f1": 0.0116,
+    "diff_macro_f1_ci": [
+     0.0005,
+     0.0233
+    ],
+    "p_bootstrap": 0.0458,
+    "diff_accuracy": 0.0091,
+    "diff_accuracy_ci": [
+     0.0011,
+     0.0182
+    ],
+    "mcnemar_a_right_b_wrong": 12,
+    "mcnemar_a_wrong_b_right": 4,
+    "p_mcnemar": 0.07681
+   },
+   "news": {
+    "diff_macro_f1": -0.0049,
+    "diff_macro_f1_ci": [
+     -0.0113,
+     0.0014
+    ],
+    "p_bootstrap": 0.1432,
+    "diff_accuracy": -0.0045,
+    "diff_accuracy_ci": [
+     -0.0107,
+     0.0014
+    ],
+    "mcnemar_a_right_b_wrong": 52,
+    "mcnemar_a_wrong_b_right": 68,
+    "p_mcnemar": 0.1706
+   }
+  },
+  "FinTurkBERT (KAP+news) vs FinBERTurk (KAP+news)": {
+   "all": {
+    "diff_macro_f1": 0.0016,
+    "diff_macro_f1_ci": [
+     -0.0043,
+     0.0075
+    ],
+    "p_bootstrap": 0.5972,
+    "diff_accuracy": 0.0016,
+    "diff_accuracy_ci": [
+     -0.0038,
+     0.007
+    ],
+    "mcnemar_a_right_b_wrong": 79,
+    "mcnemar_a_wrong_b_right": 72,
+    "p_mcnemar": 0.6255
+   },
+   "kap": {
+    "diff_macro_f1": 0.0101,
+    "diff_macro_f1_ci": [
+     -0.0035,
+     0.0245
+    ],
+    "p_bootstrap": 0.1474,
+    "diff_accuracy": 0.0068,
+    "diff_accuracy_ci": [
+     -0.0034,
+     0.0171
+    ],
+    "mcnemar_a_right_b_wrong": 14,
+    "mcnemar_a_wrong_b_right": 8,
+    "p_mcnemar": 0.2863
+   },
+   "news": {
+    "diff_macro_f1": 0.0001,
+    "diff_macro_f1_ci": [
+     -0.0064,
+     0.0066
+    ],
+    "p_bootstrap": 0.9718,
+    "diff_accuracy": 0.0003,
+    "diff_accuracy_ci": [
+     -0.0059,
+     0.0065
+    ],
+    "mcnemar_a_right_b_wrong": 65,
+    "mcnemar_a_wrong_b_right": 64,
+    "p_mcnemar": 1.0
+   }
+  },
+  "FinTurkBERT (KAP+news) vs FinTurkBERT (off-the-shelf)": {
+   "all": {
+    "diff_macro_f1": 0.104,
+    "diff_macro_f1_ci": [
+     0.0919,
+     0.1161
+    ],
+    "p_bootstrap": 0.0,
+    "diff_accuracy": 0.0863,
+    "diff_accuracy_ci": [
+     0.0757,
+     0.0969
+    ],
+    "mcnemar_a_right_b_wrong": 489,
+    "mcnemar_a_wrong_b_right": 107,
+    "p_mcnemar": 6.588e-55
+   },
+   "kap": {
+    "diff_macro_f1": 0.2538,
+    "diff_macro_f1_ci": [
+     0.2139,
+     0.2961
+    ],
+    "p_bootstrap": 0.0,
+    "diff_accuracy": 0.1391,
+    "diff_accuracy_ci": [
+     0.1129,
+     0.1653
+    ],
+    "mcnemar_a_right_b_wrong": 140,
+    "mcnemar_a_wrong_b_right": 18,
+    "p_mcnemar": 1.347e-24
+   },
+   "news": {
+    "diff_macro_f1": 0.0833,
+    "diff_macro_f1_ci": [
+     0.071,
+     0.0958
+    ],
+    "p_bootstrap": 0.0,
+    "diff_accuracy": 0.0732,
+    "diff_accuracy_ci": [
+     0.062,
+     0.0848
+    ],
+    "mcnemar_a_right_b_wrong": 349,
+    "mcnemar_a_wrong_b_right": 89,
+    "p_mcnemar": 3.547e-35
    }
   },
   "BERTurk (KAP+news) vs XLM-R (KAP+news)": {

@@ -1,0 +1,4675 @@
+[
+ {
+  "id": "kap:1561055|ASELS",
+  "company": "ASELS",
+  "title": "Geleceğe Dönük Değerlendirmeler",
+  "label": 1,
+  "pred": 1,
+  "p_pos": 0.6721,
+  "target": 0.7177,
+  "completeness_gap": -0.0023,
+  "words": [
+   {
+    "word": "Aselsan",
+    "score": 0.5622502863407135,
+    "segment": 0
+   },
+   {
+    "word": "KAP",
+    "score": -0.020471826195716858,
+    "segment": 1
+   },
+   {
+    "word": "bildirimi",
+    "score": -0.06672140210866928,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.0653960183262825,
+    "segment": 1
+   },
+   {
+    "word": "Geleceğe",
+    "score": -0.00471885222941637,
+    "segment": 1
+   },
+   {
+    "word": "Dönük",
+    "score": -0.039308893494307995,
+    "segment": 1
+   },
+   {
+    "word": "Değerlendirmeler",
+    "score": -0.05834908038377762,
+    "segment": 1
+   },
+   {
+    "word": "Bildirimi",
+    "score": -0.028022019658237696,
+    "segment": 1
+   },
+   {
+    "word": "yapan",
+    "score": 0.040906406939029694,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.04624012112617493,
+    "segment": 1
+   },
+   {
+    "word": "ASELSAN",
+    "score": 0.0666034915484488,
+    "segment": 1
+   },
+   {
+    "word": "ELEKTRONİK",
+    "score": 0.008884611539542675,
+    "segment": 1
+   },
+   {
+    "word": "SANAYİ",
+    "score": 0.05151499900966883,
+    "segment": 1
+   },
+   {
+    "word": "VE",
+    "score": -0.005793335847556591,
+    "segment": 1
+   },
+   {
+    "word": "TİCARET",
+    "score": 0.017892474308609962,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": -0.00915974099189043,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.03264260292053223,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": -0.009922543540596962,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.005356064066290855,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.013816667720675468,
+    "segment": 1
+   },
+   {
+    "word": "ASELS",
+    "score": -0.0209660604596138,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.020632851868867874,
+    "segment": 1
+   },
+   {
+    "word": "Özet",
+    "score": -0.03146209940314293,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.010513097047805786,
+    "segment": 1
+   },
+   {
+    "word": "ASELSAN",
+    "score": 0.03712518885731697,
+    "segment": 1
+   },
+   {
+    "word": "'",
+    "score": 0.010687965899705887,
+    "segment": 1
+   },
+   {
+    "word": "ın",
+    "score": -0.053996481001377106,
+    "segment": 1
+   },
+   {
+    "word": "Geleceğe",
+    "score": 0.007057035807520151,
+    "segment": 1
+   },
+   {
+    "word": "Dönük",
+    "score": 0.009802250191569328,
+    "segment": 1
+   },
+   {
+    "word": "Beklentileri",
+    "score": 0.03977623116225004,
+    "segment": 1
+   },
+   {
+    "word": "Açıklamalar",
+    "score": -0.01831069216132164,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.03419597074389458,
+    "segment": 1
+   },
+   {
+    "word": "ASELSAN",
+    "score": 0.07845608331263065,
+    "segment": 1
+   },
+   {
+    "word": "2026",
+    "score": 0.014558412600308657,
+    "segment": 1
+   },
+   {
+    "word": "yılı",
+    "score": -0.0259668231010437,
+    "segment": 1
+   },
+   {
+    "word": "konsolide",
+    "score": 0.044265775475651026,
+    "segment": 1
+   },
+   {
+    "word": "finansal",
+    "score": 0.0006402120925486088,
+    "segment": 1
+   },
+   {
+    "word": "sonuçlarına",
+    "score": 0.006216761656105518,
+    "segment": 1
+   },
+   {
+    "word": "ilişkin",
+    "score": -0.03077608346939087,
+    "segment": 1
+   },
+   {
+    "word": "beklentileri",
+    "score": -0.0011523449793457985,
+    "segment": 1
+   },
+   {
+    "word": "aşağıda",
+    "score": -0.017818350344896317,
+    "segment": 1
+   },
+   {
+    "word": "sunulmaktadır",
+    "score": -0.004036561585962772,
+    "segment": 1
+   },
+   {
+    "word": ";",
+    "score": -0.0038339258171617985,
+    "segment": 1
+   },
+   {
+    "word": "2026",
+    "score": 0.044373417273163795,
+    "segment": 1
+   },
+   {
+    "word": "Hedef",
+    "score": 0.035163089632987976,
+    "segment": 1
+   },
+   {
+    "word": "TMS",
+    "score": -0.011794432997703552,
+    "segment": 1
+   },
+   {
+    "word": "29",
+    "score": -0.010990913957357407,
+    "segment": 1
+   },
+   {
+    "word": "Dahil",
+    "score": 0.001818244345486164,
+    "segment": 1
+   },
+   {
+    "word": "Konsolide",
+    "score": -0.028587638400495052,
+    "segment": 1
+   },
+   {
+    "word": "Gelirlerdeki",
+    "score": 0.0020534400828182697,
+    "segment": 1
+   },
+   {
+    "word": "Artış",
+    "score": 0.050130488350987434,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.036042772233486176,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": -0.039172977209091187,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.007497841492295265,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.03385615721344948,
+    "segment": 1
+   },
+   {
+    "word": ">",
+    "score": 0.02089560218155384,
+    "segment": 1
+   },
+   {
+    "word": "%",
+    "score": -0.004522206261754036,
+    "segment": 1
+   },
+   {
+    "word": "10",
+    "score": 0.001350001897662878,
+    "segment": 1
+   },
+   {
+    "word": "Konsolide",
+    "score": 0.04398912936449051,
+    "segment": 1
+   },
+   {
+    "word": "Kur",
+    "score": 0.01573178544640541,
+    "segment": 1
+   },
+   {
+    "word": "Farkından",
+    "score": 0.01120062218979001,
+    "segment": 1
+   },
+   {
+    "word": "Arındırılmış",
+    "score": -0.06606008857488632,
+    "segment": 1
+   },
+   {
+    "word": "FAVÖK",
+    "score": 0.05833839159458876,
+    "segment": 1
+   },
+   {
+    "word": "Marjı",
+    "score": 0.01598607888445258,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.010016648098826408,
+    "segment": 1
+   },
+   {
+    "word": ">",
+    "score": 0.00392001960426569,
+    "segment": 1
+   },
+   {
+    "word": "%",
+    "score": -0.02086396887898445,
+    "segment": 1
+   },
+   {
+    "word": "24",
+    "score": 0.00567982392385602,
+    "segment": 1
+   },
+   {
+    "word": "Konsolide",
+    "score": 0.012597053777426481,
+    "segment": 1
+   },
+   {
+    "word": "Yatırım",
+    "score": -0.013158587738871574,
+    "segment": 1
+   },
+   {
+    "word": "Harcamaları",
+    "score": 0.015818585641682148,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.005507584195584059,
+    "segment": 1
+   },
+   {
+    "word": ">",
+    "score": 0.00619019940495491,
+    "segment": 1
+   },
+   {
+    "word": "50",
+    "score": 0.006667189300060272,
+    "segment": 1
+   },
+   {
+    "word": "Milyar",
+    "score": 0.06571347266435623,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": -0.015131735242903233,
+    "segment": 1
+   }
+  ]
+ },
+ {
+  "id": "kap:1617478|THYAO",
+  "company": "THYAO",
+  "title": "Özel Durum Açıklaması (Genel)",
+  "label": 1,
+  "pred": 1,
+  "p_pos": 0.575,
+  "target": 0.3021,
+  "completeness_gap": 0.0101,
+  "words": [
+   {
+    "word": "Türk",
+    "score": 0.08607080578804016,
+    "segment": 0
+   },
+   {
+    "word": "Hava",
+    "score": -0.048269666731357574,
+    "segment": 0
+   },
+   {
+    "word": "Yolları",
+    "score": 0.053232673555612564,
+    "segment": 0
+   },
+   {
+    "word": "KAP",
+    "score": -0.054739683866500854,
+    "segment": 1
+   },
+   {
+    "word": "bildirimi",
+    "score": -0.007321512326598167,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.002519733738154173,
+    "segment": 1
+   },
+   {
+    "word": "Özel",
+    "score": -0.006103959400206804,
+    "segment": 1
+   },
+   {
+    "word": "Durum",
+    "score": -0.013506093062460423,
+    "segment": 1
+   },
+   {
+    "word": "Açıklaması",
+    "score": -0.01444319449365139,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.009313122369349003,
+    "segment": 1
+   },
+   {
+    "word": "Genel",
+    "score": -0.00018649548292160034,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.005189509131014347,
+    "segment": 1
+   },
+   {
+    "word": "Bildirimi",
+    "score": -0.021055421326309443,
+    "segment": 1
+   },
+   {
+    "word": "yapan",
+    "score": 0.0010106135159730911,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.01268048956990242,
+    "segment": 1
+   },
+   {
+    "word": "TÜRK",
+    "score": 0.02302675135433674,
+    "segment": 1
+   },
+   {
+    "word": "HAVA",
+    "score": -0.005713341757655144,
+    "segment": 1
+   },
+   {
+    "word": "YOLLARI",
+    "score": -0.03593067452311516,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": -0.00643486762419343,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.04619428142905235,
+    "segment": 1
+   },
+   {
+    "word": "O",
+    "score": -0.009008237160742283,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.008357019163668156,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.046129874885082245,
+    "segment": 1
+   },
+   {
+    "word": "THYAO",
+    "score": 0.08046743180602789,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.0018912951927632093,
+    "segment": 1
+   },
+   {
+    "word": "Özet",
+    "score": -0.019189564511179924,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.01660892181098461,
+    "segment": 1
+   },
+   {
+    "word": "Yeni",
+    "score": -0.02652507647871971,
+    "segment": 1
+   },
+   {
+    "word": "Hat",
+    "score": -0.04989824816584587,
+    "segment": 1
+   },
+   {
+    "word": "Açılışı",
+    "score": 0.06630751490592957,
+    "segment": 1
+   },
+   {
+    "word": "Açıklamalar",
+    "score": -0.005097530782222748,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.03125661239027977,
+    "segment": 1
+   },
+   {
+    "word": "Ortaklığımız",
+    "score": 0.029869663529098034,
+    "segment": 1
+   },
+   {
+    "word": "Yönetim",
+    "score": 0.009845676831901073,
+    "segment": 1
+   },
+   {
+    "word": "Kurulu",
+    "score": 0.011499541811645031,
+    "segment": 1
+   },
+   {
+    "word": "'",
+    "score": 0.007848279550671577,
+    "segment": 1
+   },
+   {
+    "word": "nca",
+    "score": -0.0012387356255203485,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": 0.0051894886419177055,
+    "segment": 1
+   },
+   {
+    "word": "imkanlar",
+    "score": 0.00978085957467556,
+    "segment": 1
+   },
+   {
+    "word": "ve",
+    "score": -0.0018326682038605213,
+    "segment": 1
+   },
+   {
+    "word": "pazar",
+    "score": 0.02433231845498085,
+    "segment": 1
+   },
+   {
+    "word": "koşullarına",
+    "score": 0.024988949298858643,
+    "segment": 1
+   },
+   {
+    "word": "bağlı",
+    "score": -0.02392195537686348,
+    "segment": 1
+   },
+   {
+    "word": "olarak",
+    "score": 0.004084079992026091,
+    "segment": 1
+   },
+   {
+    "word": "Peru",
+    "score": 0.04352245060727,
+    "segment": 1
+   },
+   {
+    "word": "'",
+    "score": 0.0073525914922356606,
+    "segment": 1
+   },
+   {
+    "word": "nun",
+    "score": 0.004523009527474642,
+    "segment": 1
+   },
+   {
+    "word": "başkenti",
+    "score": 0.046588458120822906,
+    "segment": 1
+   },
+   {
+    "word": "Lima",
+    "score": -0.00672167120501399,
+    "segment": 1
+   },
+   {
+    "word": "'",
+    "score": -0.00437269126996398,
+    "segment": 1
+   },
+   {
+    "word": "ya",
+    "score": -0.0023146471939980984,
+    "segment": 1
+   },
+   {
+    "word": "tarifeli",
+    "score": 0.020742295309901237,
+    "segment": 1
+   },
+   {
+    "word": "sefer",
+    "score": 0.03146456182003021,
+    "segment": 1
+   },
+   {
+    "word": "başlatılmasına",
+    "score": 0.08429578877985477,
+    "segment": 1
+   },
+   {
+    "word": "karar",
+    "score": 0.019980136305093765,
+    "segment": 1
+   },
+   {
+    "word": "verilmiştir",
+    "score": 0.026522580534219742,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.01445979904383421,
+    "segment": 1
+   }
+  ]
+ },
+ {
+  "id": "kap:1548079|ANHYT",
+  "company": "ANHYT",
+  "title": "Finansal Rapor",
+  "label": 1,
+  "pred": 1,
+  "p_pos": 0.6169,
+  "target": 0.4765,
+  "completeness_gap": -0.012,
+  "words": [
+   {
+    "word": "Anadolu",
+    "score": -0.012359097599983215,
+    "segment": 0
+   },
+   {
+    "word": "Hayat",
+    "score": 0.05560602247714996,
+    "segment": 0
+   },
+   {
+    "word": "Emeklilik",
+    "score": 0.0037975162267684937,
+    "segment": 0
+   },
+   {
+    "word": "KAP",
+    "score": 0.009330406785011292,
+    "segment": 1
+   },
+   {
+    "word": "bildirimi",
+    "score": -0.06343687744811177,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.033548399806022644,
+    "segment": 1
+   },
+   {
+    "word": "Finansal",
+    "score": -0.018176225945353508,
+    "segment": 1
+   },
+   {
+    "word": "Rapor",
+    "score": -0.01941099390387535,
+    "segment": 1
+   },
+   {
+    "word": "Bildirimi",
+    "score": -0.03866780176758766,
+    "segment": 1
+   },
+   {
+    "word": "yapan",
+    "score": 0.018893318250775337,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.023342367261648178,
+    "segment": 1
+   },
+   {
+    "word": "ANADOLU",
+    "score": 0.10408207797445357,
+    "segment": 1
+   },
+   {
+    "word": "HAYAT",
+    "score": 0.12799419648945332,
+    "segment": 1
+   },
+   {
+    "word": "EMEKLİLİK",
+    "score": 0.028162360657006502,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": -0.0012818588875234127,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.007198147475719452,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": 0.0030495598912239075,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.02012542262673378,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.007892307825386524,
+    "segment": 1
+   },
+   {
+    "word": "ANHYT",
+    "score": 0.012687493581324816,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.02449405938386917,
+    "segment": 1
+   },
+   {
+    "word": "Finansal",
+    "score": 0.008330745622515678,
+    "segment": 1
+   },
+   {
+    "word": "sonuçlar",
+    "score": 0.04912862926721573,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": -0.0006702379323542118,
+    "segment": 1
+   },
+   {
+    "word": "dönem",
+    "score": -0.006254557054489851,
+    "segment": 1
+   },
+   {
+    "word": "2025",
+    "score": 0.027046848321333528,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": 0.0028737373650074005,
+    "segment": 1
+   },
+   {
+    "word": "01",
+    "score": -0.012936387211084366,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.009676365181803703,
+    "segment": 1
+   },
+   {
+    "word": "01",
+    "score": -0.0008760393830016255,
+    "segment": 1
+   },
+   {
+    "word": "–",
+    "score": 0.015906451269984245,
+    "segment": 1
+   },
+   {
+    "word": "2025",
+    "score": 0.04194080294109881,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": 0.00228787399828434,
+    "segment": 1
+   },
+   {
+    "word": "12",
+    "score": 0.00909331999719143,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": 0.0010109128197655082,
+    "segment": 1
+   },
+   {
+    "word": "31",
+    "score": -0.0012234309688210487,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.021560925990343094,
+    "segment": 1
+   },
+   {
+    "word": "Net",
+    "score": -0.00424755597487092,
+    "segment": 1
+   },
+   {
+    "word": "dönem",
+    "score": 0.018730338662862778,
+    "segment": 1
+   },
+   {
+    "word": "kârı",
+    "score": 0.031247954815626144,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.009666415862739086,
+    "segment": 1
+   },
+   {
+    "word": "ana",
+    "score": 0.0019437400624155998,
+    "segment": 1
+   },
+   {
+    "word": "ortaklık",
+    "score": 0.02463112398982048,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.013115199282765388,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.0009810714982450008,
+    "segment": 1
+   },
+   {
+    "word": "5",
+    "score": 0.006914889439940453,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -7.725832983851433e-05,
+    "segment": 1
+   },
+   {
+    "word": "994",
+    "score": 0.006953773088753223,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.0061319973319768906,
+    "segment": 1
+   },
+   {
+    "word": "213",
+    "score": 0.007275878451764584,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.005005629733204842,
+    "segment": 1
+   },
+   {
+    "word": "205",
+    "score": 0.011908992193639278,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.025155842304229736,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.01219947636127472,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": 0.00024420698173344135,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": 0.02311336062848568,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": -0.0035094767808914185,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": 0.0093681113794446,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.004860495217144489,
+    "segment": 1
+   },
+   {
+    "word": "4",
+    "score": -0.0014507636660709977,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.0008950962219387293,
+    "segment": 1
+   },
+   {
+    "word": "305",
+    "score": 0.012145239859819412,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.02081933617591858,
+    "segment": 1
+   },
+   {
+    "word": "802",
+    "score": 0.001281900331377983,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.012824387289583683,
+    "segment": 1
+   },
+   {
+    "word": "455",
+    "score": 0.0048767635598778725,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.010781299322843552,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": -0.009827992878854275,
+    "segment": 1
+   },
+   {
+    "word": "değişim",
+    "score": 0.002339666709303856,
+    "segment": 1
+   },
+   {
+    "word": "%",
+    "score": -0.0030284328386187553,
+    "segment": 1
+   },
+   {
+    "word": "+",
+    "score": 0.027612771838903427,
+    "segment": 1
+   },
+   {
+    "word": "39",
+    "score": 0.006752611603587866,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.012317744083702564,
+    "segment": 1
+   }
+  ]
+ },
+ {
+  "id": "kap:1603738|ALBRK",
+  "company": "ALBRK",
+  "title": "Finansal Rapor",
+  "label": 0,
+  "pred": 0,
+  "p_pos": 0.1267,
+  "target": -1.9308,
+  "completeness_gap": 0.0047,
+  "words": [
+   {
+    "word": "Albaraka",
+    "score": -0.3259139135479927,
+    "segment": 0
+   },
+   {
+    "word": "Türk",
+    "score": -0.036458820104599,
+    "segment": 0
+   },
+   {
+    "word": "KAP",
+    "score": -0.031564194709062576,
+    "segment": 1
+   },
+   {
+    "word": "bildirimi",
+    "score": -0.04408455640077591,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.01932811550796032,
+    "segment": 1
+   },
+   {
+    "word": "Finansal",
+    "score": 0.008045433089137077,
+    "segment": 1
+   },
+   {
+    "word": "Rapor",
+    "score": -0.03753814101219177,
+    "segment": 1
+   },
+   {
+    "word": "Bildirimi",
+    "score": -0.04639469180256128,
+    "segment": 1
+   },
+   {
+    "word": "yapan",
+    "score": 0.0023697749711573124,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.0022983672097325325,
+    "segment": 1
+   },
+   {
+    "word": "ALBARAKA",
+    "score": 0.04459869675338268,
+    "segment": 1
+   },
+   {
+    "word": "TÜRK",
+    "score": 0.0005777031183242798,
+    "segment": 1
+   },
+   {
+    "word": "KATILIM",
+    "score": 0.0007634186185896397,
+    "segment": 1
+   },
+   {
+    "word": "BANKASI",
+    "score": -0.032112473621964455,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": 0.006665186490863562,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.014684377238154411,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": -0.00745140016078949,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.0006327703595161438,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.01792307011783123,
+    "segment": 1
+   },
+   {
+    "word": "ALBRK",
+    "score": -0.02244060067459941,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": -0.001978043233975768,
+    "segment": 1
+   },
+   {
+    "word": "ALK",
+    "score": -0.01417942764237523,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.004789864178746939,
+    "segment": 1
+   },
+   {
+    "word": "Finansal",
+    "score": -0.01532885991036892,
+    "segment": 1
+   },
+   {
+    "word": "sonuçlar",
+    "score": 0.013578744605183601,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": -0.012981884181499481,
+    "segment": 1
+   },
+   {
+    "word": "dönem",
+    "score": 0.007539020851254463,
+    "segment": 1
+   },
+   {
+    "word": "2026",
+    "score": -0.018252855632454157,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": 0.004514001775532961,
+    "segment": 1
+   },
+   {
+    "word": "01",
+    "score": -0.03840269893407822,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.006193059030920267,
+    "segment": 1
+   },
+   {
+    "word": "01",
+    "score": -0.01793660596013069,
+    "segment": 1
+   },
+   {
+    "word": "–",
+    "score": -0.006619629450142384,
+    "segment": 1
+   },
+   {
+    "word": "2026",
+    "score": -0.02334463782608509,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.009009809233248234,
+    "segment": 1
+   },
+   {
+    "word": "03",
+    "score": -0.012814768590033054,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.010520244017243385,
+    "segment": 1
+   },
+   {
+    "word": "31",
+    "score": -0.02856174297630787,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.000918293371796608,
+    "segment": 1
+   },
+   {
+    "word": "Esas",
+    "score": -0.06027546525001526,
+    "segment": 1
+   },
+   {
+    "word": "faaliyet",
+    "score": -0.01814066246151924,
+    "segment": 1
+   },
+   {
+    "word": "kârı",
+    "score": -0.025363455526530743,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.02631104737520218,
+    "segment": 1
+   },
+   {
+    "word": "1",
+    "score": -0.025576261803507805,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.006713529117405415,
+    "segment": 1
+   },
+   {
+    "word": "106",
+    "score": -0.025842804461717606,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.014766503125429153,
+    "segment": 1
+   },
+   {
+    "word": "946",
+    "score": -0.011155440821312368,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": -0.003946911543607712,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": -0.0030947073828428984,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.027006641030311584,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": -0.024266986176371574,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": 0.0020863167010247707,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": -0.013072803616523743,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": -0.0033401905093342066,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.019406799226999283,
+    "segment": 1
+   },
+   {
+    "word": "8",
+    "score": -0.023304060101509094,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.007446021772921085,
+    "segment": 1
+   },
+   {
+    "word": "001",
+    "score": -0.037135567516088486,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.0010655459482222795,
+    "segment": 1
+   },
+   {
+    "word": "748",
+    "score": -0.027163605205714703,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": -0.01822856441140175,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": -0.012256785295903683,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": -0.019794950261712074,
+    "segment": 1
+   },
+   {
+    "word": "değişim",
+    "score": -0.01883828267455101,
+    "segment": 1
+   },
+   {
+    "word": "%",
+    "score": -0.16077770292758942,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.07102041691541672,
+    "segment": 1
+   },
+   {
+    "word": "86",
+    "score": -0.1469877064228058,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.004281947854906321,
+    "segment": 1
+   },
+   {
+    "word": "Net",
+    "score": -0.020183932036161423,
+    "segment": 1
+   },
+   {
+    "word": "dönem",
+    "score": 0.0019151349551975727,
+    "segment": 1
+   },
+   {
+    "word": "kârı",
+    "score": 0.01564103364944458,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.033537380397319794,
+    "segment": 1
+   },
+   {
+    "word": "ana",
+    "score": -0.026453454047441483,
+    "segment": 1
+   },
+   {
+    "word": "ortaklık",
+    "score": 0.010795125737786293,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.001433058176189661,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.017787566408514977,
+    "segment": 1
+   },
+   {
+    "word": "903",
+    "score": -0.01324548153206706,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.009247282519936562,
+    "segment": 1
+   },
+   {
+    "word": "788",
+    "score": -0.022895731846801937,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": -0.001472660107538104,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": -0.004994604736566544,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": 0.0006427713669836521,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": -0.012021789327263832,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": 0.0022996554616838694,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": -0.0039411610923707485,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": 0.004206585697829723,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.006854117847979069,
+    "segment": 1
+   },
+   {
+    "word": "7",
+    "score": -0.017010271549224854,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.0059656486846506596,
+    "segment": 1
+   },
+   {
+    "word": "846",
+    "score": -0.024412157014012337,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.023517806082963943,
+    "segment": 1
+   },
+   {
+    "word": "456",
+    "score": -0.027594550512731075,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": -0.013258089311420918,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": -0.015683209523558617,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": 0.004462407901883125,
+    "segment": 1
+   },
+   {
+    "word": "değişim",
+    "score": -0.009139501489698887,
+    "segment": 1
+   },
+   {
+    "word": "%",
+    "score": -0.13051310181617737,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.03791135177016258,
+    "segment": 1
+   },
+   {
+    "word": "88",
+    "score": -0.14242549240589142,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.028329968452453613,
+    "segment": 1
+   }
+  ]
+ },
+ {
+  "id": "kap:1566624|PETKM",
+  "company": "PETKM",
+  "title": "Kredi Derecelendirmesi",
+  "label": 0,
+  "pred": 0,
+  "p_pos": 0.3256,
+  "target": -0.728,
+  "completeness_gap": 0.0001,
+  "words": [
+   {
+    "word": "Petkim",
+    "score": -0.5334238111972809,
+    "segment": 0
+   },
+   {
+    "word": "KAP",
+    "score": -0.0285350251942873,
+    "segment": 1
+   },
+   {
+    "word": "bildirimi",
+    "score": 0.020388084463775158,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.01990743726491928,
+    "segment": 1
+   },
+   {
+    "word": "Kredi",
+    "score": -0.05000348761677742,
+    "segment": 1
+   },
+   {
+    "word": "Derecelendirmesi",
+    "score": 0.05848290724679828,
+    "segment": 1
+   },
+   {
+    "word": "Bildirimi",
+    "score": -0.01617663586512208,
+    "segment": 1
+   },
+   {
+    "word": "yapan",
+    "score": 0.030499130487442017,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.00991675816476345,
+    "segment": 1
+   },
+   {
+    "word": "PETKİM",
+    "score": 0.05793135706335306,
+    "segment": 1
+   },
+   {
+    "word": "PETROKİMYA",
+    "score": 0.33807393815368414,
+    "segment": 1
+   },
+   {
+    "word": "HOLDİNG",
+    "score": 0.07630940107628703,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": 0.01205053087323904,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.010813739150762558,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": -0.00045063765719532967,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.02859913744032383,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.0037812036462128162,
+    "segment": 1
+   },
+   {
+    "word": "PETKM",
+    "score": 0.12359918840229511,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.01796654984354973,
+    "segment": 1
+   },
+   {
+    "word": "Özet",
+    "score": -0.02334662526845932,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.006507366895675659,
+    "segment": 1
+   },
+   {
+    "word": "Kredi",
+    "score": -0.06081123650074005,
+    "segment": 1
+   },
+   {
+    "word": "derecelendirmesi",
+    "score": 0.02852027304470539,
+    "segment": 1
+   },
+   {
+    "word": "Açıklamalar",
+    "score": -0.01981569081544876,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.01293028425425291,
+    "segment": 1
+   },
+   {
+    "word": "Moody",
+    "score": -0.0013856636360287666,
+    "segment": 1
+   },
+   {
+    "word": "'",
+    "score": 0.010267017409205437,
+    "segment": 1
+   },
+   {
+    "word": "s",
+    "score": 0.0017621447332203388,
+    "segment": 1
+   },
+   {
+    "word": "Investors",
+    "score": -0.017337370896711946,
+    "segment": 1
+   },
+   {
+    "word": "Services",
+    "score": -0.0005104863084852695,
+    "segment": 1
+   },
+   {
+    "word": "Ltd",
+    "score": -0.020664606243371964,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.010718859732151031,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.002274381462484598,
+    "segment": 1
+   },
+   {
+    "word": "\"",
+    "score": -0.024990268051624298,
+    "segment": 1
+   },
+   {
+    "word": "Moody",
+    "score": -0.011170632671564817,
+    "segment": 1
+   },
+   {
+    "word": "'",
+    "score": 0.0042261285707354546,
+    "segment": 1
+   },
+   {
+    "word": "s",
+    "score": 0.007009737193584442,
+    "segment": 1
+   },
+   {
+    "word": "\"",
+    "score": -0.0020966115407645702,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.009500529617071152,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": -0.0036913808435201645,
+    "segment": 1
+   },
+   {
+    "word": "Şirketimizin",
+    "score": -0.061094514559954405,
+    "segment": 1
+   },
+   {
+    "word": "uzun",
+    "score": -0.008805639110505581,
+    "segment": 1
+   },
+   {
+    "word": "vadeli",
+    "score": -0.03608101233839989,
+    "segment": 1
+   },
+   {
+    "word": "kredi",
+    "score": -0.045012377202510834,
+    "segment": 1
+   },
+   {
+    "word": "notunu",
+    "score": -0.02389666810631752,
+    "segment": 1
+   },
+   {
+    "word": "Caa1",
+    "score": 0.039384886622428894,
+    "segment": 1
+   },
+   {
+    "word": "olarak",
+    "score": 0.01928885653614998,
+    "segment": 1
+   },
+   {
+    "word": "teyit",
+    "score": -0.03999542444944382,
+    "segment": 1
+   },
+   {
+    "word": "etmiştir",
+    "score": -0.005046228878200054,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.006349687464535236,
+    "segment": 1
+   },
+   {
+    "word": "Not",
+    "score": 0.02599710039794445,
+    "segment": 1
+   },
+   {
+    "word": "görünümü",
+    "score": -0.06840144842863083,
+    "segment": 1
+   },
+   {
+    "word": "negatiftir",
+    "score": -0.3894217414781451,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.027635842561721802,
+    "segment": 1
+   }
+  ]
+ },
+ {
+  "id": "kap:1561345|ODAS",
+  "company": "ODAS",
+  "title": "Özel Durum Açıklaması (Genel)",
+  "label": 0,
+  "pred": 0,
+  "p_pos": 0.3499,
+  "target": -0.6196,
+  "completeness_gap": -0.0022,
+  "words": [
+   {
+    "word": "Odaş",
+    "score": -0.286287859082222,
+    "segment": 0
+   },
+   {
+    "word": "Elektrik",
+    "score": -0.09888054430484772,
+    "segment": 0
+   },
+   {
+    "word": "KAP",
+    "score": -0.04874034598469734,
+    "segment": 1
+   },
+   {
+    "word": "bildirimi",
+    "score": -0.009287744760513306,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.0007709420751780272,
+    "segment": 1
+   },
+   {
+    "word": "Özel",
+    "score": -0.007159597240388393,
+    "segment": 1
+   },
+   {
+    "word": "Durum",
+    "score": -0.03418926149606705,
+    "segment": 1
+   },
+   {
+    "word": "Açıklaması",
+    "score": -0.016503293067216873,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": 0.0060514286160469055,
+    "segment": 1
+   },
+   {
+    "word": "Genel",
+    "score": -0.023020673543214798,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.004920931998640299,
+    "segment": 1
+   },
+   {
+    "word": "Bildirimi",
+    "score": -0.04783238098025322,
+    "segment": 1
+   },
+   {
+    "word": "yapan",
+    "score": 0.018021345138549805,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.00026623811572790146,
+    "segment": 1
+   },
+   {
+    "word": "ODAŞ",
+    "score": 0.07840960845351219,
+    "segment": 1
+   },
+   {
+    "word": "ELEKTRİK",
+    "score": 0.01618433091789484,
+    "segment": 1
+   },
+   {
+    "word": "ÜRETİM",
+    "score": 0.010302525945007801,
+    "segment": 1
+   },
+   {
+    "word": "SANAYİ",
+    "score": 0.015409610234200954,
+    "segment": 1
+   },
+   {
+    "word": "TİCARET",
+    "score": 0.03205821570008993,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": 0.002574692713096738,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.0017212675884366035,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": -0.012266093865036964,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.00014365557581186295,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.019262243062257767,
+    "segment": 1
+   },
+   {
+    "word": "ODAS",
+    "score": 0.11782860103994608,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.005398869048804045,
+    "segment": 1
+   },
+   {
+    "word": "Özet",
+    "score": -0.016763800755143166,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.0021555067505687475,
+    "segment": 1
+   },
+   {
+    "word": "Yönetim",
+    "score": -0.008485881611704826,
+    "segment": 1
+   },
+   {
+    "word": "Kurulu",
+    "score": -0.00974080990999937,
+    "segment": 1
+   },
+   {
+    "word": "Üyesi",
+    "score": -0.014569454826414585,
+    "segment": 1
+   },
+   {
+    "word": "Vefatı",
+    "score": -0.11500007100403309,
+    "segment": 1
+   },
+   {
+    "word": "Açıklamalar",
+    "score": -0.03501058742403984,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.007643432356417179,
+    "segment": 1
+   },
+   {
+    "word": "Şirketimizde",
+    "score": 0.01579020358622074,
+    "segment": 1
+   },
+   {
+    "word": "Yönetim",
+    "score": -0.006451372057199478,
+    "segment": 1
+   },
+   {
+    "word": "Kurulu",
+    "score": -0.005112040787935257,
+    "segment": 1
+   },
+   {
+    "word": "üyesi",
+    "score": 0.0010115059558302164,
+    "segment": 1
+   },
+   {
+    "word": "olarak",
+    "score": 0.011015676893293858,
+    "segment": 1
+   },
+   {
+    "word": "görev",
+    "score": -0.0014564399607479572,
+    "segment": 1
+   },
+   {
+    "word": "yapmakta",
+    "score": 0.0024422183632850647,
+    "segment": 1
+   },
+   {
+    "word": "olan",
+    "score": 0.004343393258750439,
+    "segment": 1
+   },
+   {
+    "word": "Sayın",
+    "score": 0.006156688556075096,
+    "segment": 1
+   },
+   {
+    "word": "Hafize",
+    "score": 0.011281940620392561,
+    "segment": 1
+   },
+   {
+    "word": "Ayşegül",
+    "score": 0.014815891161561012,
+    "segment": 1
+   },
+   {
+    "word": "Özal",
+    "score": 0.008811483159661293,
+    "segment": 1
+   },
+   {
+    "word": "vefat",
+    "score": -0.08402487635612488,
+    "segment": 1
+   },
+   {
+    "word": "etmiştir",
+    "score": -0.01659891940653324,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.003372475039213896,
+    "segment": 1
+   },
+   {
+    "word": "Merhumeye",
+    "score": 0.02380177192389965,
+    "segment": 1
+   },
+   {
+    "word": "Allah",
+    "score": 0.008771443739533424,
+    "segment": 1
+   },
+   {
+    "word": "'",
+    "score": 0.009477866813540459,
+    "segment": 1
+   },
+   {
+    "word": "tan",
+    "score": 0.007991538383066654,
+    "segment": 1
+   },
+   {
+    "word": "rahmet",
+    "score": 0.008317646570503712,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": 0.013185026124119759,
+    "segment": 1
+   },
+   {
+    "word": "ailesi",
+    "score": 0.013100160285830498,
+    "segment": 1
+   },
+   {
+    "word": "ve",
+    "score": 0.00909717008471489,
+    "segment": 1
+   },
+   {
+    "word": "yakınlarına",
+    "score": 0.004219687543809414,
+    "segment": 1
+   },
+   {
+    "word": "başsağlığı",
+    "score": -0.004997089505195618,
+    "segment": 1
+   },
+   {
+    "word": "dileriz",
+    "score": 0.009237612597644329,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.013667048886418343,
+    "segment": 1
+   },
+   {
+    "word": "Sayın",
+    "score": -0.001146258320659399,
+    "segment": 1
+   },
+   {
+    "word": "Hafize",
+    "score": 0.007493123412132263,
+    "segment": 1
+   },
+   {
+    "word": "Ayşegül",
+    "score": 0.009843138977885246,
+    "segment": 1
+   },
+   {
+    "word": "Özal",
+    "score": -0.0036607999354600906,
+    "segment": 1
+   },
+   {
+    "word": "'",
+    "score": -0.005760836414992809,
+    "segment": 1
+   },
+   {
+    "word": "ın",
+    "score": -0.007828827947378159,
+    "segment": 1
+   },
+   {
+    "word": "vefatı",
+    "score": -0.03722783550620079,
+    "segment": 1
+   },
+   {
+    "word": "nedeniyle",
+    "score": 0.006794491782784462,
+    "segment": 1
+   },
+   {
+    "word": "boşalan",
+    "score": 0.026980680413544178,
+    "segment": 1
+   },
+   {
+    "word": "Yönetim",
+    "score": -0.0017806412652134895,
+    "segment": 1
+   },
+   {
+    "word": "Kurulu",
+    "score": 0.0019273092038929462,
+    "segment": 1
+   },
+   {
+    "word": "Üyeliği",
+    "score": 0.007208863738924265,
+    "segment": 1
+   },
+   {
+    "word": "görevine",
+    "score": -0.004453584551811218,
+    "segment": 1
+   },
+   {
+    "word": "ilişkin",
+    "score": -0.04324942082166672,
+    "segment": 1
+   },
+   {
+    "word": "atama",
+    "score": -0.03238910436630249,
+    "segment": 1
+   },
+   {
+    "word": "yapıldığında",
+    "score": -0.006642620544880629,
+    "segment": 1
+   },
+   {
+    "word": "kamuoyunun",
+    "score": -0.01609804667532444,
+    "segment": 1
+   },
+   {
+    "word": "bilgisine",
+    "score": -0.03051174059510231,
+    "segment": 1
+   },
+   {
+    "word": "ayrıca",
+    "score": -0.027319258078932762,
+    "segment": 1
+   },
+   {
+    "word": "sunulacaktır",
+    "score": -0.04312925226986408,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.015854351222515106,
+    "segment": 1
+   }
+  ]
+ },
+ {
+  "id": "kap:1564747|ECZYT",
+  "company": "ECZYT",
+  "title": "Finansal Rapor",
+  "label": 1,
+  "pred": 0,
+  "p_pos": 0.3277,
+  "target": -0.7187,
+  "completeness_gap": -0.0108,
+  "words": [
+   {
+    "word": "Eczacıbaşı",
+    "score": 0.05329834669828415,
+    "segment": 0
+   },
+   {
+    "word": "Yatırım",
+    "score": 0.373566210269928,
+    "segment": 0
+   },
+   {
+    "word": "KAP",
+    "score": -0.010135513730347157,
+    "segment": 1
+   },
+   {
+    "word": "bildirimi",
+    "score": -0.0032022222876548767,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.012862782925367355,
+    "segment": 1
+   },
+   {
+    "word": "Finansal",
+    "score": -0.009229384362697601,
+    "segment": 1
+   },
+   {
+    "word": "Rapor",
+    "score": -0.03580238297581673,
+    "segment": 1
+   },
+   {
+    "word": "Bildirimi",
+    "score": -0.034453924745321274,
+    "segment": 1
+   },
+   {
+    "word": "yapan",
+    "score": -0.018109573051333427,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.014741415157914162,
+    "segment": 1
+   },
+   {
+    "word": "ECZACIBAŞI",
+    "score": 0.024428626988083124,
+    "segment": 1
+   },
+   {
+    "word": "YATIRIM",
+    "score": -0.1958545818924904,
+    "segment": 1
+   },
+   {
+    "word": "HOLDİNG",
+    "score": -0.06401792913675308,
+    "segment": 1
+   },
+   {
+    "word": "ORTAKLIĞI",
+    "score": -0.04541056230664253,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": -0.019322557374835014,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.031836993992328644,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": -0.010271829552948475,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.017655517905950546,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": 0.00614596251398325,
+    "segment": 1
+   },
+   {
+    "word": "ECZYT",
+    "score": -0.03385371947661042,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.01351175457239151,
+    "segment": 1
+   },
+   {
+    "word": "Finansal",
+    "score": 0.03267476335167885,
+    "segment": 1
+   },
+   {
+    "word": "sonuçlar",
+    "score": 0.04632177948951721,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": -0.012559845112264156,
+    "segment": 1
+   },
+   {
+    "word": "dönem",
+    "score": 0.014655343256890774,
+    "segment": 1
+   },
+   {
+    "word": "2025",
+    "score": -0.054282087832689285,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.00637220311909914,
+    "segment": 1
+   },
+   {
+    "word": "01",
+    "score": -0.052316173911094666,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.035846732556819916,
+    "segment": 1
+   },
+   {
+    "word": "01",
+    "score": -0.013986038975417614,
+    "segment": 1
+   },
+   {
+    "word": "–",
+    "score": -0.027411378920078278,
+    "segment": 1
+   },
+   {
+    "word": "2025",
+    "score": -0.02450565155595541,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.040570519864559174,
+    "segment": 1
+   },
+   {
+    "word": "12",
+    "score": 0.00860101729631424,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.03071386180818081,
+    "segment": 1
+   },
+   {
+    "word": "31",
+    "score": 0.041562896221876144,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.01115191075950861,
+    "segment": 1
+   },
+   {
+    "word": "Hasılat",
+    "score": -0.02181769534945488,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.012966590002179146,
+    "segment": 1
+   },
+   {
+    "word": "0",
+    "score": 0.005168261006474495,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.013691303320229053,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.010479258373379707,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": -0.0077604572288692,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": 0.013906564563512802,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": -0.0002298080362379551,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": -0.0008233074331656098,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.018811989575624466,
+    "segment": 1
+   },
+   {
+    "word": "0",
+    "score": -0.005877470597624779,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.023813597857952118,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.0014973134966567159,
+    "segment": 1
+   },
+   {
+    "word": "Brüt",
+    "score": -0.00791902537457645,
+    "segment": 1
+   },
+   {
+    "word": "kâr",
+    "score": 0.003023417666554451,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.014718166552484035,
+    "segment": 1
+   },
+   {
+    "word": "0",
+    "score": -0.010558901354670525,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.01650938019156456,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": 0.0020759617909789085,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": 0.000975379254668951,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": 0.0025218953378498554,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": 0.009894835762679577,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": -0.00025451299734413624,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.025560328736901283,
+    "segment": 1
+   },
+   {
+    "word": "0",
+    "score": -0.0051864576525986195,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.008448183536529541,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.033388517796993256,
+    "segment": 1
+   },
+   {
+    "word": "Esas",
+    "score": -0.030974486842751503,
+    "segment": 1
+   },
+   {
+    "word": "faaliyet",
+    "score": -0.02437625080347061,
+    "segment": 1
+   },
+   {
+    "word": "kârı",
+    "score": 0.015933983959257603,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.04550880938768387,
+    "segment": 1
+   },
+   {
+    "word": "430",
+    "score": -0.016719560138881207,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.0036197842564433813,
+    "segment": 1
+   },
+   {
+    "word": "220",
+    "score": -0.0446186400949955,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.006347318179905415,
+    "segment": 1
+   },
+   {
+    "word": "923",
+    "score": -0.015672079753130674,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.017063148319721222,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.015681443735957146,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": 0.004025014583021402,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": 0.008480420336127281,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": 0.004188702441751957,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": -0.005635577253997326,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.022166702896356583,
+    "segment": 1
+   },
+   {
+    "word": "626",
+    "score": -0.012526037637144327,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.021953701972961426,
+    "segment": 1
+   },
+   {
+    "word": "584",
+    "score": -0.0005170656368136406,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.06517928838729858,
+    "segment": 1
+   },
+   {
+    "word": "967",
+    "score": -0.021286760922521353,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": -0.00853903777897358,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": -0.0039426591247320175,
+    "segment": 1
+   },
+   {
+    "word": "değişim",
+    "score": -0.03873366117477417,
+    "segment": 1
+   },
+   {
+    "word": "%",
+    "score": -0.19537056982517242,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": 0.011087547987699509,
+    "segment": 1
+   },
+   {
+    "word": "31",
+    "score": -0.2011227309703827,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.008032565005123615,
+    "segment": 1
+   },
+   {
+    "word": "Net",
+    "score": 0.015056338161230087,
+    "segment": 1
+   },
+   {
+    "word": "dönem",
+    "score": -0.013478931039571762,
+    "segment": 1
+   },
+   {
+    "word": "kârı",
+    "score": 0.01658234535716474,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.015740923583507538,
+    "segment": 1
+   },
+   {
+    "word": "ana",
+    "score": -0.011743839830160141,
+    "segment": 1
+   },
+   {
+    "word": "ortaklık",
+    "score": 0.05509684979915619,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.005068117752671242,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.048641324043273926,
+    "segment": 1
+   },
+   {
+    "word": "820",
+    "score": -0.03384772315621376,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.008197123184800148,
+    "segment": 1
+   },
+   {
+    "word": "434",
+    "score": -0.035338804591447115,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.01487026084214449,
+    "segment": 1
+   },
+   {
+    "word": "249",
+    "score": 0.004069777671247721,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": -0.0018054177053272724,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.0019620582461357117,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": -0.014573111198842525,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": 0.003038184018805623,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": 0.00205154693685472,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": 0.000777198001742363,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 5.56502491235733e-05,
+    "segment": 1
+   },
+   {
+    "word": "580",
+    "score": -0.0092011874075979,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.0020156807731837034,
+    "segment": 1
+   },
+   {
+    "word": "562",
+    "score": 0.010052251629531384,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.0065284669399261475,
+    "segment": 1
+   },
+   {
+    "word": "442",
+    "score": 0.009172632824629545,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": -0.012690567411482334,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": 0.015122656710445881,
+    "segment": 1
+   },
+   {
+    "word": "değişim",
+    "score": 0.005792487412691116,
+    "segment": 1
+   },
+   {
+    "word": "%",
+    "score": -0.031172964721918106,
+    "segment": 1
+   },
+   {
+    "word": "+",
+    "score": 0.04907425865530968,
+    "segment": 1
+   },
+   {
+    "word": "41",
+    "score": -0.048383116722106934,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.03821547329425812,
+    "segment": 1
+   }
+  ]
+ },
+ {
+  "id": "kap:1560558|KARSN",
+  "company": "KARSN",
+  "title": "Finansal Rapor",
+  "label": 0,
+  "pred": 1,
+  "p_pos": 0.8548,
+  "target": 1.7731,
+  "completeness_gap": 0.0407,
+  "words": [
+   {
+    "word": "Karsan",
+    "score": 0.5008158683776855,
+    "segment": 0
+   },
+   {
+    "word": "KAP",
+    "score": 0.054845768958330154,
+    "segment": 1
+   },
+   {
+    "word": "bildirimi",
+    "score": -0.30079665780067444,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.18532130122184753,
+    "segment": 1
+   },
+   {
+    "word": "Finansal",
+    "score": -0.45436155796051025,
+    "segment": 1
+   },
+   {
+    "word": "Rapor",
+    "score": -0.06470318138599396,
+    "segment": 1
+   },
+   {
+    "word": "Bildirimi",
+    "score": 0.02734869346022606,
+    "segment": 1
+   },
+   {
+    "word": "yapan",
+    "score": -0.06847552955150604,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.12813395261764526,
+    "segment": 1
+   },
+   {
+    "word": "KARSAN",
+    "score": 0.8371923565864563,
+    "segment": 1
+   },
+   {
+    "word": "OTOMOTİV",
+    "score": -0.00525972805917263,
+    "segment": 1
+   },
+   {
+    "word": "SANAYİİ",
+    "score": 0.053394083864986897,
+    "segment": 1
+   },
+   {
+    "word": "VE",
+    "score": 0.21140263974666595,
+    "segment": 1
+   },
+   {
+    "word": "TİCARET",
+    "score": 0.35731544345617294,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": 0.018279120326042175,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.07806214690208435,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": 0.011518185958266258,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.05964486300945282,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": 0.02468462847173214,
+    "segment": 1
+   },
+   {
+    "word": "KARSN",
+    "score": 0.24439698085188866,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.00932765007019043,
+    "segment": 1
+   },
+   {
+    "word": "Özet",
+    "score": 0.06693814694881439,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.003938945010304451,
+    "segment": 1
+   },
+   {
+    "word": "2025",
+    "score": 0.11746557243168354,
+    "segment": 1
+   },
+   {
+    "word": "Yılı",
+    "score": 0.05942847579717636,
+    "segment": 1
+   },
+   {
+    "word": "Konsolide",
+    "score": -0.02872607484459877,
+    "segment": 1
+   },
+   {
+    "word": "Finansal",
+    "score": -0.10184115171432495,
+    "segment": 1
+   },
+   {
+    "word": "Rapor",
+    "score": 0.02140471711754799,
+    "segment": 1
+   },
+   {
+    "word": "Finansal",
+    "score": -0.020238030701875687,
+    "segment": 1
+   },
+   {
+    "word": "sonuçlar",
+    "score": 0.05305734649300575,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": 0.02578110806643963,
+    "segment": 1
+   },
+   {
+    "word": "dönem",
+    "score": -0.007811081130057573,
+    "segment": 1
+   },
+   {
+    "word": "2025",
+    "score": 0.0631937769940123,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": 0.029666805639863014,
+    "segment": 1
+   },
+   {
+    "word": "01",
+    "score": -0.0016199219971895218,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": 0.02256491407752037,
+    "segment": 1
+   },
+   {
+    "word": "01",
+    "score": -0.004117337055504322,
+    "segment": 1
+   },
+   {
+    "word": "–",
+    "score": 0.04934937506914139,
+    "segment": 1
+   },
+   {
+    "word": "2025",
+    "score": 0.021786238066852093,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": 0.02352246642112732,
+    "segment": 1
+   },
+   {
+    "word": "12",
+    "score": -0.00681353360414505,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": 0.007783918641507626,
+    "segment": 1
+   },
+   {
+    "word": "31",
+    "score": -0.03724070265889168,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.0013470073463395238,
+    "segment": 1
+   },
+   {
+    "word": "Hasılat",
+    "score": 0.09520708583295345,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.02208900824189186,
+    "segment": 1
+   },
+   {
+    "word": "16",
+    "score": -0.021706245839595795,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.043321795761585236,
+    "segment": 1
+   },
+   {
+    "word": "599",
+    "score": 0.01836997549980879,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.007106045261025429,
+    "segment": 1
+   },
+   {
+    "word": "038",
+    "score": 0.012022667564451694,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": 0.0038024215027689934,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.016934512183070183,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.014963341876864433,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": -0.010150878690183163,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": 0.002648078603670001,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": -0.014114261604845524,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": -0.020077552646398544,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.0200288575142622,
+    "segment": 1
+   },
+   {
+    "word": "14",
+    "score": -0.03350823372602463,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.023186732083559036,
+    "segment": 1
+   },
+   {
+    "word": "224",
+    "score": 0.038519591093063354,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.0372946560382843,
+    "segment": 1
+   },
+   {
+    "word": "493",
+    "score": -0.007282739505171776,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": 0.018472231924533844,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.01504393108189106,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": -0.014747795648872852,
+    "segment": 1
+   },
+   {
+    "word": "değişim",
+    "score": -0.01546183880418539,
+    "segment": 1
+   },
+   {
+    "word": "%",
+    "score": 0.05274204537272453,
+    "segment": 1
+   },
+   {
+    "word": "+",
+    "score": 0.019502578303217888,
+    "segment": 1
+   },
+   {
+    "word": "17",
+    "score": -0.016604740172624588,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.026056360453367233,
+    "segment": 1
+   },
+   {
+    "word": "Brüt",
+    "score": 0.03175479732453823,
+    "segment": 1
+   },
+   {
+    "word": "kâr",
+    "score": 0.046794045716524124,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.0010821050964295864,
+    "segment": 1
+   },
+   {
+    "word": "4",
+    "score": -0.006140159443020821,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.012753445655107498,
+    "segment": 1
+   },
+   {
+    "word": "599",
+    "score": 0.02049907110631466,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.012712609022855759,
+    "segment": 1
+   },
+   {
+    "word": "703",
+    "score": 0.019339030608534813,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": -0.0007955709006637335,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.0069099245592951775,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": 0.0015518367290496826,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": -0.003453535959124565,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": 0.006220944691449404,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": -0.012990044429898262,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": -0.03005390055477619,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.00937253050506115,
+    "segment": 1
+   },
+   {
+    "word": "2",
+    "score": -0.05375422537326813,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.11992040276527405,
+    "segment": 1
+   },
+   {
+    "word": "854",
+    "score": -0.05374990031123161,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.08843100070953369,
+    "segment": 1
+   },
+   {
+    "word": "223",
+    "score": -0.012348330579698086,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": -0.001231260597705841,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.015693804249167442,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": 0.003719668835401535,
+    "segment": 1
+   },
+   {
+    "word": "değişim",
+    "score": -0.023663658648729324,
+    "segment": 1
+   },
+   {
+    "word": "%",
+    "score": 0.053886547684669495,
+    "segment": 1
+   },
+   {
+    "word": "+",
+    "score": 0.014896216802299023,
+    "segment": 1
+   },
+   {
+    "word": "61",
+    "score": -0.027929622679948807,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.02043367177248001,
+    "segment": 1
+   },
+   {
+    "word": "Esas",
+    "score": 0.002233496168628335,
+    "segment": 1
+   },
+   {
+    "word": "faaliyet",
+    "score": 0.008169366046786308,
+    "segment": 1
+   },
+   {
+    "word": "kârı",
+    "score": 0.0021094530820846558,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.007724865339696407,
+    "segment": 1
+   },
+   {
+    "word": "2",
+    "score": -0.03829103708267212,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.06976266205310822,
+    "segment": 1
+   },
+   {
+    "word": "672",
+    "score": 0.018612918443977833,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.021243680268526077,
+    "segment": 1
+   },
+   {
+    "word": "205",
+    "score": 0.03387498343363404,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": 0.015672806650400162,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.02788332663476467,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": 0.0013064825907349586,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": 0.009164645336568356,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": 0.02272452414035797,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": 0.0025626919232308865,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": 0.014772078022360802,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.022224601358175278,
+    "segment": 1
+   },
+   {
+    "word": "1",
+    "score": -0.031447768211364746,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.1595034897327423,
+    "segment": 1
+   },
+   {
+    "word": "329",
+    "score": -0.01369526982307434,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.1122441440820694,
+    "segment": 1
+   },
+   {
+    "word": "879",
+    "score": 0.01761817978695035,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": 0.019798312336206436,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.14070549607276917,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": 0.003143266774713993,
+    "segment": 1
+   },
+   {
+    "word": "değişim",
+    "score": -0.02279222011566162,
+    "segment": 1
+   },
+   {
+    "word": "%",
+    "score": 0.12870065867900848,
+    "segment": 1
+   },
+   {
+    "word": "+",
+    "score": -0.03421226143836975,
+    "segment": 1
+   },
+   {
+    "word": "101",
+    "score": -0.005703589878976345,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.0008742902427911758,
+    "segment": 1
+   },
+   {
+    "word": "Net",
+    "score": 0.012930558994412422,
+    "segment": 1
+   },
+   {
+    "word": "dönem",
+    "score": -0.005660581402480602,
+    "segment": 1
+   },
+   {
+    "word": "kârı",
+    "score": 0.08612123131752014,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": 0.0010530203580856323,
+    "segment": 1
+   },
+   {
+    "word": "ana",
+    "score": -0.014465856365859509,
+    "segment": 1
+   },
+   {
+    "word": "ortaklık",
+    "score": 0.008894162252545357,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.003080496098846197,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.006923243869096041,
+    "segment": 1
+   },
+   {
+    "word": "0",
+    "score": -0.03219875320792198,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": -0.040536511689424515,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.01539811585098505,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.04466065764427185,
+    "segment": 1
+   },
+   {
+    "word": "önceki",
+    "score": -0.027377977967262268,
+    "segment": 1
+   },
+   {
+    "word": "yılın",
+    "score": -0.019179532304406166,
+    "segment": 1
+   },
+   {
+    "word": "aynı",
+    "score": -0.0028819236904382706,
+    "segment": 1
+   },
+   {
+    "word": "dönemi",
+    "score": -0.026898730546236038,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.0013331715017557144,
+    "segment": 1
+   },
+   {
+    "word": "29",
+    "score": -0.053036000579595566,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.09308859705924988,
+    "segment": 1
+   },
+   {
+    "word": "955",
+    "score": 6.195902824401855e-05,
+    "segment": 1
+   },
+   {
+    "word": "bin",
+    "score": -0.025832928717136383,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": -0.0003710482269525528,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.0021018702536821365,
+    "segment": 1
+   }
+  ]
+ },
+ {
+  "id": "kap:1616476|LOGO",
+  "company": "LOGO",
+  "title": "Payların Geri Alınmasına İlişkin Bildirim",
+  "label": 0,
+  "pred": 0,
+  "p_pos": 0.4079,
+  "target": -0.3728,
+  "completeness_gap": 0.0092,
+  "words": [
+   {
+    "word": "Logo",
+    "score": -0.0009142942726612091,
+    "segment": 0
+   },
+   {
+    "word": "Yazılım",
+    "score": 0.15540599822998047,
+    "segment": 0
+   },
+   {
+    "word": "KAP",
+    "score": -0.011298464611172676,
+    "segment": 1
+   },
+   {
+    "word": "bildirimi",
+    "score": -0.20318017154932022,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.06378842890262604,
+    "segment": 1
+   },
+   {
+    "word": "Payların",
+    "score": -0.029802231118083,
+    "segment": 1
+   },
+   {
+    "word": "Geri",
+    "score": -0.10452906787395477,
+    "segment": 1
+   },
+   {
+    "word": "Alınmasına",
+    "score": -0.09354795515537262,
+    "segment": 1
+   },
+   {
+    "word": "İlişkin",
+    "score": -0.0501706562936306,
+    "segment": 1
+   },
+   {
+    "word": "Bildirim",
+    "score": -0.08369657769799232,
+    "segment": 1
+   },
+   {
+    "word": "Bildirimi",
+    "score": -0.07709569483995438,
+    "segment": 1
+   },
+   {
+    "word": "yapan",
+    "score": 0.026427529752254486,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.02634155936539173,
+    "segment": 1
+   },
+   {
+    "word": "LOGO",
+    "score": 0.018718854058533907,
+    "segment": 1
+   },
+   {
+    "word": "YAZILIM",
+    "score": 0.052508920431137085,
+    "segment": 1
+   },
+   {
+    "word": "SANAYİ",
+    "score": 0.027838646434247494,
+    "segment": 1
+   },
+   {
+    "word": "VE",
+    "score": 0.0032027498818933964,
+    "segment": 1
+   },
+   {
+    "word": "TİCARET",
+    "score": 0.00053352490067482,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": -0.0031295022927224636,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.012106094509363174,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": 0.014795707538723946,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.023850655183196068,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": 0.0027871807105839252,
+    "segment": 1
+   },
+   {
+    "word": "LOGO",
+    "score": 0.008763771504163742,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.0030960608273744583,
+    "segment": 1
+   },
+   {
+    "word": "Özet",
+    "score": 0.017098188400268555,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": 0.011140210554003716,
+    "segment": 1
+   },
+   {
+    "word": "Pay",
+    "score": 0.00871102511882782,
+    "segment": 1
+   },
+   {
+    "word": "Geri",
+    "score": -0.023466531187295914,
+    "segment": 1
+   },
+   {
+    "word": "Alım",
+    "score": -0.005873976740986109,
+    "segment": 1
+   },
+   {
+    "word": "Programı",
+    "score": 0.014360543340444565,
+    "segment": 1
+   },
+   {
+    "word": "Çerçevesinde",
+    "score": 0.03566725458949804,
+    "segment": 1
+   },
+   {
+    "word": "Pay",
+    "score": 0.022208670154213905,
+    "segment": 1
+   },
+   {
+    "word": "Alımı",
+    "score": 0.0026672412641346455,
+    "segment": 1
+   },
+   {
+    "word": "Geri",
+    "score": -0.03161848336458206,
+    "segment": 1
+   },
+   {
+    "word": "Alım",
+    "score": 0.003053559921681881,
+    "segment": 1
+   },
+   {
+    "word": "İşlemini",
+    "score": -0.011811901815235615,
+    "segment": 1
+   },
+   {
+    "word": "Gerçekleştiren",
+    "score": -0.006823424715548754,
+    "segment": 1
+   },
+   {
+    "word": "Ortaklık",
+    "score": 0.013575565069913864,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.01664278283715248,
+    "segment": 1
+   },
+   {
+    "word": "LOGO",
+    "score": 0.0035717980936169624,
+    "segment": 1
+   },
+   {
+    "word": "YAZILIM",
+    "score": 0.04724071454256773,
+    "segment": 1
+   },
+   {
+    "word": "SANAYİ",
+    "score": 0.005309480940923095,
+    "segment": 1
+   },
+   {
+    "word": "VE",
+    "score": 0.000312365940771997,
+    "segment": 1
+   },
+   {
+    "word": "TİCARET",
+    "score": -0.00946718454360962,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": 0.00021182885393500328,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.0019603963010013103,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": -0.01340242475271225,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.015297677367925644,
+    "segment": 1
+   },
+   {
+    "word": "Geri",
+    "score": -0.0212584026157856,
+    "segment": 1
+   },
+   {
+    "word": "Alım",
+    "score": -0.019471701234579086,
+    "segment": 1
+   },
+   {
+    "word": "İşlemine",
+    "score": -0.04351455997675657,
+    "segment": 1
+   },
+   {
+    "word": "Konu",
+    "score": -0.0267820805311203,
+    "segment": 1
+   },
+   {
+    "word": "Ortaklık",
+    "score": -0.005330399610102177,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.010474396869540215,
+    "segment": 1
+   },
+   {
+    "word": "LOGO",
+    "score": -0.05614558234810829,
+    "segment": 1
+   },
+   {
+    "word": "YAZILIM",
+    "score": -0.09010274335741997,
+    "segment": 1
+   },
+   {
+    "word": "SANAYİ",
+    "score": -0.029848319478332996,
+    "segment": 1
+   },
+   {
+    "word": "VE",
+    "score": -0.005944001022726297,
+    "segment": 1
+   },
+   {
+    "word": "TİCARET",
+    "score": 3.601983189582825e-05,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": -0.005289627704769373,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.007758259307593107,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": 0.0005183350294828415,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.0027847844175994396,
+    "segment": 1
+   },
+   {
+    "word": "Geri",
+    "score": -0.04298972710967064,
+    "segment": 1
+   },
+   {
+    "word": "Alım",
+    "score": -0.010215429589152336,
+    "segment": 1
+   },
+   {
+    "word": "İşleminin",
+    "score": -0.027860541362315416,
+    "segment": 1
+   },
+   {
+    "word": "Niteliği",
+    "score": -0.02387966401875019,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.020228952169418335,
+    "segment": 1
+   },
+   {
+    "word": "Geri",
+    "score": -0.03604500740766525,
+    "segment": 1
+   },
+   {
+    "word": "Alım",
+    "score": -0.004238143563270569,
+    "segment": 1
+   },
+   {
+    "word": "Programı",
+    "score": 0.005249888636171818,
+    "segment": 1
+   },
+   {
+    "word": "Çerçevesinde",
+    "score": -0.00888120848685503,
+    "segment": 1
+   },
+   {
+    "word": "Yönetim",
+    "score": 0.01404088456183672,
+    "segment": 1
+   },
+   {
+    "word": "Kurulu",
+    "score": 0.01964310184121132,
+    "segment": 1
+   },
+   {
+    "word": "Karar",
+    "score": -0.009338106960058212,
+    "segment": 1
+   },
+   {
+    "word": "Tarihi",
+    "score": -0.002751014195382595,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.019931072369217873,
+    "segment": 1
+   },
+   {
+    "word": "22",
+    "score": -0.006851930636912584,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.0138336680829525,
+    "segment": 1
+   },
+   {
+    "word": "11",
+    "score": -0.006369751412421465,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.006037489511072636,
+    "segment": 1
+   },
+   {
+    "word": "2024",
+    "score": 0.02557134535163641,
+    "segment": 1
+   },
+   {
+    "word": "Varsa",
+    "score": -0.006018608808517456,
+    "segment": 1
+   },
+   {
+    "word": "Geri",
+    "score": -0.01627848669886589,
+    "segment": 1
+   },
+   {
+    "word": "Alım",
+    "score": 0.003278137184679508,
+    "segment": 1
+   },
+   {
+    "word": "Programının",
+    "score": -0.0061848778277635574,
+    "segment": 1
+   },
+   {
+    "word": "Uygulanacağı",
+    "score": 0.010674115270376205,
+    "segment": 1
+   },
+   {
+    "word": "Süre",
+    "score": -0.020279016345739365,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.00504663959145546,
+    "segment": 1
+   },
+   {
+    "word": "Pay",
+    "score": 0.0006316527724266052,
+    "segment": 1
+   },
+   {
+    "word": "geri",
+    "score": -0.007709657773375511,
+    "segment": 1
+   },
+   {
+    "word": "alımının",
+    "score": 0.017151623032987118,
+    "segment": 1
+   },
+   {
+    "word": "onaylandığı",
+    "score": -0.005627096630632877,
+    "segment": 1
+   },
+   {
+    "word": "genel",
+    "score": -0.0048282030038535595,
+    "segment": 1
+   },
+   {
+    "word": "kurul",
+    "score": -0.004960570950061083,
+    "segment": 1
+   },
+   {
+    "word": "tarihinden",
+    "score": -0.008507375605404377,
+    "segment": 1
+   },
+   {
+    "word": "itibaren",
+    "score": -0.007023446727544069,
+    "segment": 1
+   },
+   {
+    "word": "azami",
+    "score": -0.026254095137119293,
+    "segment": 1
+   },
+   {
+    "word": "3",
+    "score": 0.0031052667181938887,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.0013127401471138,
+    "segment": 1
+   },
+   {
+    "word": "üç",
+    "score": -0.006186279468238354,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": -0.0024933600798249245,
+    "segment": 1
+   },
+   {
+    "word": "yıl",
+    "score": 0.021601106971502304,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.023075254634022713,
+    "segment": 1
+   },
+   {
+    "word": "Geri",
+    "score": 0.01606217958033085,
+    "segment": 1
+   },
+   {
+    "word": "Alıma",
+    "score": 0.0020630788058042526,
+    "segment": 1
+   },
+   {
+    "word": "Konu",
+    "score": -0.013423544354736805,
+    "segment": 1
+   },
+   {
+    "word": "Azami",
+    "score": 0.012043533846735954,
+    "segment": 1
+   },
+   {
+    "word": "Pay",
+    "score": 0.005035636015236378,
+    "segment": 1
+   },
+   {
+    "word": "Miktarı",
+    "score": 0.003360544564202428,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": -0.00184696726500988,
+    "segment": 1
+   },
+   {
+    "word": "Nominal",
+    "score": -0.0166085259988904,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.006664765067398548,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.012669438496232033,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.008893890306353569,
+    "segment": 1
+   },
+   {
+    "word": "8",
+    "score": -0.010909187607467175,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.03719807416200638,
+    "segment": 1
+   },
+   {
+    "word": "299",
+    "score": 0.005396413151174784,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.01275473739951849,
+    "segment": 1
+   },
+   {
+    "word": "326",
+    "score": 0.02308120671659708,
+    "segment": 1
+   },
+   {
+    "word": "Geri",
+    "score": 0.00951007753610611,
+    "segment": 1
+   },
+   {
+    "word": "Alım",
+    "score": 0.004093995317816734,
+    "segment": 1
+   },
+   {
+    "word": "İçin",
+    "score": 0.005317635368555784,
+    "segment": 1
+   },
+   {
+    "word": "Ayrılan",
+    "score": 0.013099456205964088,
+    "segment": 1
+   },
+   {
+    "word": "Fonun",
+    "score": 0.01102628675289452,
+    "segment": 1
+   },
+   {
+    "word": "Toplam",
+    "score": 0.020901665091514587,
+    "segment": 1
+   },
+   {
+    "word": "Tutarı",
+    "score": 0.0357465036213398,
+    "segment": 1
+   },
+   {
+    "word": "(",
+    "score": 0.014316314831376076,
+    "segment": 1
+   },
+   {
+    "word": "TL",
+    "score": 0.014323534443974495,
+    "segment": 1
+   },
+   {
+    "word": ")",
+    "score": 0.003609156236052513,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.0154486745595932,
+    "segment": 1
+   },
+   {
+    "word": "600",
+    "score": 0.01103282906115055,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.037925343960523605,
+    "segment": 1
+   },
+   {
+    "word": "000",
+    "score": 0.003981509245932102,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.05388282239437103,
+    "segment": 1
+   },
+   {
+    "word": "000",
+    "score": -0.002699977718293667,
+    "segment": 1
+   },
+   {
+    "word": "Ek",
+    "score": -0.007382847368717194,
+    "segment": 1
+   },
+   {
+    "word": "Açıklamalar",
+    "score": -0.011281697545200586,
+    "segment": 1
+   },
+   {
+    "word": ":",
+    "score": -0.008418027311563492,
+    "segment": 1
+   },
+   {
+    "word": "25",
+    "score": -0.0028101203497499228,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.01454717293381691,
+    "segment": 1
+   },
+   {
+    "word": "11",
+    "score": -0.0065121836960315704,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.033814240247011185,
+    "segment": 1
+   },
+   {
+    "word": "2024",
+    "score": 0.01184910861775279,
+    "segment": 1
+   },
+   {
+    "word": "tarihli",
+    "score": -0.011914316564798355,
+    "segment": 1
+   },
+   {
+    "word": "Özel",
+    "score": 0.014524309895932674,
+    "segment": 1
+   },
+   {
+    "word": "Durum",
+    "score": -0.0008134441450238228,
+    "segment": 1
+   },
+   {
+    "word": "Açıklamamız",
+    "score": -0.00699207978323102,
+    "segment": 1
+   },
+   {
+    "word": "ile",
+    "score": 0.003957959823310375,
+    "segment": 1
+   },
+   {
+    "word": "kamuya",
+    "score": 0.0014961219858378172,
+    "segment": 1
+   },
+   {
+    "word": "duyurulan",
+    "score": 0.04752260260283947,
+    "segment": 1
+   },
+   {
+    "word": "Pay",
+    "score": 0.007760937791317701,
+    "segment": 1
+   },
+   {
+    "word": "Geri",
+    "score": 0.016626697033643723,
+    "segment": 1
+   },
+   {
+    "word": "Alım",
+    "score": 0.0066951606422662735,
+    "segment": 1
+   },
+   {
+    "word": "Programı",
+    "score": 0.009477274492383003,
+    "segment": 1
+   },
+   {
+    "word": "kapsamında",
+    "score": -0.014717798680067062,
+    "segment": 1
+   },
+   {
+    "word": ";",
+    "score": 0.005895048379898071,
+    "segment": 1
+   },
+   {
+    "word": "11",
+    "score": -0.007545298431068659,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.0015764622949063778,
+    "segment": 1
+   },
+   {
+    "word": "06",
+    "score": 0.00013873237185180187,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.008085852488875389,
+    "segment": 1
+   },
+   {
+    "word": "2026",
+    "score": -0.008168622152879834,
+    "segment": 1
+   },
+   {
+    "word": "tarihinde",
+    "score": -0.022928353399038315,
+    "segment": 1
+   },
+   {
+    "word": "Logo",
+    "score": 0.08493645489215851,
+    "segment": 1
+   },
+   {
+    "word": "Yazılım",
+    "score": -0.06642580032348633,
+    "segment": 1
+   },
+   {
+    "word": "San",
+    "score": -0.020089242607355118,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.024617567658424377,
+    "segment": 1
+   },
+   {
+    "word": "ve",
+    "score": 0.00342555926181376,
+    "segment": 1
+   },
+   {
+    "word": "Tic",
+    "score": 0.004012619145214558,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.00960549060255289,
+    "segment": 1
+   },
+   {
+    "word": "A",
+    "score": 0.005825558211654425,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.008917499333620071,
+    "segment": 1
+   },
+   {
+    "word": "Ş",
+    "score": -0.0022497321479022503,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": 0.0003814477240666747,
+    "segment": 1
+   },
+   {
+    "word": "payları",
+    "score": -0.026195227168500423,
+    "segment": 1
+   },
+   {
+    "word": "ile",
+    "score": -0.009315119124948978,
+    "segment": 1
+   },
+   {
+    "word": "ilgili",
+    "score": -0.06549690663814545,
+    "segment": 1
+   },
+   {
+    "word": "olarak",
+    "score": -0.013909011147916317,
+    "segment": 1
+   },
+   {
+    "word": "141",
+    "score": 0.016746530774980783,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": 0.005017081741243601,
+    "segment": 1
+   },
+   {
+    "word": "20",
+    "score": 0.00650989543646574,
+    "segment": 1
+   },
+   {
+    "word": "-",
+    "score": -0.0027465466409921646,
+    "segment": 1
+   },
+   {
+    "word": "144",
+    "score": 0.032134270295500755,
+    "segment": 1
+   },
+   {
+    "word": ",",
+    "score": 0.006779711693525314,
+    "segment": 1
+   },
+   {
+    "word": "70",
+    "score": -0.007252710871398449,
+    "segment": 1
+   },
+   {
+    "word": "fiyat",
+    "score": 0.0311284102499485,
+    "segment": 1
+   },
+   {
+    "word": "aralığından",
+    "score": 0.02811909280717373,
+    "segment": 1
+   },
+   {
+    "word": "92",
+    "score": -0.03321423381567001,
+    "segment": 1
+   },
+   {
+    "word": ".",
+    "score": -0.03342597931623459,
+    "segment": 1
+   },
+   {
+    "word": "353",
+    "score": 0.016692571341991425,
+    "segment": 1
+   },
+   {
+    "word": "adet",
+    "score": -0.07716373354196548,
+    "segment": 1
+   }
+  ]
+ }
+]

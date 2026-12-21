@@ -92,7 +92,10 @@ def main():
     print({k: len(v) for k, v in d.items()}, "device", device, flush=True)
 
     tok = AutoTokenizer.from_pretrained(args.model)
-    model = AutoModelForSequenceClassification.from_pretrained(args.model, num_labels=2).to(device)
+    # ignore_mismatched_sizes: checkpoints that already carry a classifier with another label count
+    # (e.g. FinTurkBERT, 3 classes) get a fresh 2-class head
+    model = AutoModelForSequenceClassification.from_pretrained(args.model, num_labels=2,
+                                                               ignore_mismatched_sizes=True).to(device)
     loaders = {s: DataLoader(encode(tok, d[s], args.max_len), batch_size=args.batch_size, shuffle=(s == "train"),
                              collate_fn=collate(tok)) for s in d}
     counts = np.bincount(d["train"]["label"], minlength=2)
