@@ -70,7 +70,7 @@ Legend: ✅ done · ⏳ to do
 
 | Risk | What happened |
 |---|---|
-| Insufficient labeled data | 20,453 binary pairs after filtering; enough for stable results (seed std ≤ 0.009) |
+| Insufficient labeled data | 20,663 binary pairs after filtering; enough for stable results (seed std ≤ 0.009) |
 | Low label quality | Two-LLM agreement measured; neutral/low-confidence dropped; error analysis shows remaining noise (sports-team names, name clashes) |
 | Class imbalance | KAP 80 % positive; class weights in both models; macro F1 reported |
 | Labeling cost / quota | Claude quota ran out after 5,080 pairs; switched to an open model on AWS (~17 $ in credits); FinBERTurk trained on Kaggle's free GPU |
