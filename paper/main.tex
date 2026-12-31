@@ -8,6 +8,7 @@
 \usepackage{booktabs}
 \usepackage{url}
 \usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
 
 \begin{document}
 
@@ -15,22 +16,19 @@
 
 \author{\IEEEauthorblockN{Ahmet Melih Bostanc{\i}eri (20220808063) \qquad Egemen \c{C}am\"oz\"u (20220808076)}
 \IEEEauthorblockA{Department of Computer Engineering, Akdeniz University, Antalya, T\"urkiye}}
-% TODO: add e-mail addresses if required
 
 \maketitle
 
 \begin{abstract}
-News about Borsa Istanbul companies is spread over regulatory disclosures on the Public Disclosure Platform
-(KAP) and many news outlets. We build a Turkish dataset that labels each KAP disclosure and news item as
-positive or negative \emph{for the specific company it concerns}. We collected 50,520 KAP disclosures and
-1.46\,M news items (2023--2026) with our own scrapers, cleaned, deduplicated and company-matched them, and
-labeled 65,326 (item, company) pairs with large language models; 20,663 pairs carry a confident binary
-label. Fine-tuned Turkish encoders reach 0.92--0.94 macro-F1 on a chronologically held-out test period,
-5 points above a TF-IDF baseline ($p<0.001$). Training on news in addition to KAP is essential for news
-(+0.09 macro-F1) and neutral for KAP. Further domain-adaptive pretraining on our own corpus does not help,
-while an existing Turkish financial encoder used without our labels reaches only 0.82. Labels and
-predictions for disclosures line up with two-day abnormal stock returns, and attributions show that the
-model combines content cues with a learned company prior.
+Video presentation: \url{https://youtu.be/I6I-orK6w9k}.
+We wanted to know whether news about Borsa Istanbul companies can be read automatically as good or bad for
+one specific company, and whether that reading has anything to do with the share price. We collected 50,520
+disclosures from the Public Disclosure Platform (KAP) and 1.46\,M news items, matched them to 95 companies, and
+labeled 65,326 (item, company) pairs with an open language model. After dropping neutral and low-confidence
+labels, 20,663 pairs were left. On the first half of 2026, which no model saw in training, a fine-tuned BERTurk
+reaches 0.924 macro-F1 against 0.875 for TF-IDF with logistic regression. Six hours of extra pretraining
+on our own financial text changed nothing measurable. KAP labels agree with two-day abnormal returns, while news
+labels do not in the test period. The model also relies on the company name, not only on the content.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -38,54 +36,44 @@ financial NLP, Turkish, sentiment analysis, entity-level classification, LLM ann
 \end{IEEEkeywords}
 
 \section{Introduction}
-Investors in Borsa Istanbul (BIST) follow two text streams: mandatory disclosures on KAP and the coverage
-of the same events by news sites and messaging channels. The streams are large, repetitive and in Turkish,
-and the same item can matter differently for different companies (an oil-price story is good for a
-refiner and bad for an airline). A model that tells whether an item is positive or negative \emph{for a
-given company} would help retail investors triage this flow. English financial sentiment models
-\cite{araci2019finbert} and entity-level English datasets \cite{sinha2022sentfin,tang2023finentity} do not
-cover Turkish disclosures, and Turkish work so far targets sentence-level sentiment or stock-level return
-prediction \cite{yildiz2026macro,finturkbert2026,sivri2024bist30}.
+Both of us follow the stock market, and we want to build a product in this area; our graduation project is on
+the same subject. We were curious whether there is a relation between the news about a company and its share price. To study it we first needed a model that reads a text and says
+whether it is good or bad for a company, and we wanted one small enough to run ourselves instead of paying an
+API for every item.
 
-Our contributions are:
+The same text can be good for one company and bad for another. One headline in our test set says that Continental will double its
+number of dealers in Turkey. That is good news for Continental, but our data contains the item for Goodyear and
+Brisa, its competitors, and for them the label is negative. Our own model got both of these wrong and gave positive a probability of 1.00.
+
+Investors in Borsa Istanbul (BIST) read two kinds of text: the disclosures that companies must publish on KAP,
+and the news. We cover both, in Turkish. We contribute:
 \begin{itemize}
-\item a new Turkish dataset of KAP disclosures and news labeled at the (item, company) level for 95 BIST
-companies, built from our own collection with cleaning, deduplication and relevance filtering;
-\item a scalable LLM labeling pipeline whose labels we check by two-LLM agreement and by an event study on
-stock prices;
-\item a benchmark of a TF-IDF baseline and four Turkish/multilingual encoders, including our own
-domain-adapted model, with a KAP-only vs.\ KAP+news ablation and paired significance tests;
-\item an error and attribution analysis that exposes label noise and a company-name shortcut.
+\item a dataset of KAP disclosures and news for 95 BIST companies, where each label belongs to an (item, company)
+pair;
+\item a comparison of TF-IDF with four fine-tuned encoders on a chronological split, with a KAP-only vs.\ KAP+news
+ablation and paired significance tests;
+\item a test of further pretraining on 47\,M tokens of our own financial text, which did not help;
+\item a check of the labels against stock returns, and an analysis of what the model gets wrong.
 \end{itemize}
 
 \section{Related Work}
-FinBERT \cite{araci2019finbert} further pretrains BERT \cite{devlin2019bert} on financial text for
-sentence-level English sentiment. SEntFiN \cite{sinha2022sentfin} and FinEntity \cite{tang2023finentity}
-annotate sentiment per entity in English news by hand, which is the closest task definition to ours.
-LLMs have been used to score headlines for return prediction \cite{lopezlira2023chatgpt} and as annotators
-whose labels train smaller models \cite{gilardi2023chatgpt,deng2023llmfin}. For Turkish, Y{\i}ld{\i}z and Kaya
-\cite{yildiz2026macro} label 59\,k news texts on eight BIST stocks with an LLM ensemble and use them to
-predict weekly return direction; FinTurkBERT \cite{finturkbert2026} adapts BERTurk to financial text for
-sentence-level three-class sentiment; Sivri \cite{sivri2024bist30} classifies BIST30 news with an ensemble.
-Unlike these, we classify each disclosure or news item \emph{for the company it concerns}, cover KAP
-filings, validate labels against prices instead of using them as features, and compare fine-tuned
-encoders, including domain-adaptive pretraining \cite{gururangan2020dapt}, on the same split.
+The closest task definition is SEntFiN \cite{sinha2022sentfin}: 10,753 English news headlines in which people
+annotated the sentiment for each entity. We share the idea of one label per entity, but our texts are Turkish, are
+full articles and filings instead of headlines, and are labeled by a language model.
+
+The closest work on our market is by Y{\i}ld{\i}z and Kaya \cite{yildiz2026macro}. They label about 59,000 Turkish
+news texts on eight BIST stocks with three language models and use the result to predict the direction of weekly
+returns. We do not predict returns. We classify the text for a company, include KAP disclosures, and use prices only
+afterwards to check the labels. FinTurkBERT \cite{finturkbert2026} is a BERTurk model adapted to Turkish financial
+text for sentence-level sentiment with three classes. It does not take a company as input. We use it as one of our
+models, both as published and fine-tuned on our labels.
+
+FinBERT \cite{araci2019finbert} is the English model that made further pretraining on financial text popular, and
+Gururangan et al.\ \cite{gururangan2020dapt} studied the same step for several domains. Our FinBERTurk follows
+this recipe. Lopez-Lira and Tang \cite{lopezlira2023chatgpt} score English headlines with ChatGPT and relate the
+scores to next-day returns; we use the language model only as an annotator and train smaller models on its labels.
 
 \section{Data}
-\subsection{Collection and cleaning}
-We collected the data ourselves with our own scrapers (Table~\ref{tab:data}). \emph{KAP:} 50,520
-disclosures (Dec 2022--Oct 2026) that concern 95 tracked companies, with form fields and attachment text.
-We keep 26 disclosure types that carry company news (e.g.\ material events, financial reports, buybacks,
-dividends, new contracts, ratings) and drop routine ones (circuit-breaker notices, debt-instrument and
-warrant notices, forms, governance reports). The text is the title, summary and form fields without legal
-boilerplate; financial reports are summarized from the income statement (revenue, operating and net profit,
-change vs.\ the same period of the previous year). \emph{News:} 1.46\,M items from six national news sites,
-eight Telegram channels and RSS feeds (Oct 2023 onward). Items are cleaned (period 1 Jan 2023--1 Jul 2026,
-minimum length), matched to companies by name aliases and ticker codes (longest match first; tickers that
-are ordinary words are excluded), and deduplicated (exact text and near duplicates with word-shingle Jaccard
-$\geq0.7$ for the same company within 72\,h). Items naming more than five companies (price lists, market
-summaries) are dropped as irrelevant. One item yields one \emph{pair} per company it names.
-
 \begin{table}[t]
 \caption{Dataset construction and label statistics}
 \label{tab:data}
@@ -109,56 +97,68 @@ Negative share in test & 25.9\,\% & 40.7\,\% \\
 \end{tabular}
 \end{table}
 
-\subsection{Labeling}
-An LLM receives each pair (company, text) with fixed instructions and returns \emph{positive},
-\emph{negative} or \emph{neutral} and a confidence (high/medium/low); it is told to judge only the content
-at publication time, not later price moves. Claude Sonnet~5.5 labeled the first 5,080 KAP pairs before its
-usage quota ran out; all 65,326 pairs were then labeled with Qwen2.5-14B-Instruct-AWQ \cite{qwen2024qwen25}
-served by vLLM \cite{kwon2023vllm} on one cloud GPU, with output constrained to the label schema. On the
-5,080 shared pairs the two LLMs agree on 65.0\,\% of the three-class labels (Cohen's $\kappa=0.39$); most
-disagreements are positive vs.\ neutral (Qwen is more conservative, e.g.\ on daily buyback notices), and
-where both give a direction they agree on it for \textbf{96.4\,\%} of pairs. We use the Qwen labels for all
-data, keep pairs that are not neutral and not low-confidence as binary labels, and keep daily share-buyback
-notices once per company per month, since they are near-identical templates.
+\subsection{Collection}
+We wrote our own scrapers for KAP, six national news sites, eight Telegram channels and RSS feeds. The study period
+is 1 January 2023 to 1 July 2026. We chose to start the news archive in October 2023, so the first nine months
+contain KAP only. Our biggest problem while collecting the news was that sites blocked us when many requests came from the same IP address. We also live in a dormitory, and the internet connection there caused problems.
 
-\subsection{Split}
-The split is chronological: train before 1 Jul 2025, validation until 1 Jan 2026, test until 1 Jul 2026,
-with pairs from the three days before each boundary removed so that copies of a story do not straddle it.
-All texts are public disclosures or published news; no private personal data is collected, and names of
-people appear only as published. % TODO: state data availability (e.g. KAP texts + labels + news URLs released)
+\subsection{Cleaning and matching}
+Table~\ref{tab:data} shows how many items are left after each step. From KAP we keep 26 disclosure types that can carry company
+news, such as material events, financial reports, dividends and new contracts, and drop routine ones such as
+circuit-breaker and warrant notices. Financial reports are long tables, so we replace each with a short summary of
+revenue, operating profit and net profit and their change from the same period of the previous year.
+
+News items are matched to companies by name and ticker. Longer names are matched first, so that ``Vestel Beyaz
+E\c{s}ya'' is not also counted as ``Vestel''. Five tickers are ordinary words or names in Turkish (for example DEVA
+and LOGO) and are not used for matching. Only 41,293 of 1.28\,M cleaned news items name one of our companies.
+The same story often appears on several sites, so we remove exact copies and near copies (same company, within
+72\,hours, word-shingle Jaccard similarity of at least 0.7). Items that name more than five companies are mostly
+price lists and are skipped.
+
+\subsection{Labeling}
+The labeler receives one company and one text and answers \emph{positive}, \emph{negative} or \emph{neutral} with a
+confidence. The prompt tells it to judge only what the text says at publication time and to ignore anything it may
+know about later prices. We started with Claude Sonnet~5.5, but our quota ran out after 5,080 KAP pairs. We then
+labeled everything, including those pairs, with Qwen2.5-14B-Instruct-AWQ \cite{qwen2024qwen25} on one rented GPU
+using vLLM \cite{kwon2023vllm}.
+
+Because of this we have labels from two models for 5,080 pairs. They agree on only 65.0\,\% of the
+three-class labels ($\kappa=0.39$). Most of the disagreement is about what counts as neutral: Qwen calls daily
+buyback notices and routine dividends neutral more often. When both choose a direction, they choose the same one in
+96.4\,\% of pairs. This is why we drop neutral and low-confidence labels and train a binary classifier. Daily
+buyback notices are nearly identical, so we keep one per company per month.
+
+\subsection{Split and access}
+Training data ends on 30 June 2025, validation covers the second half of 2025 and the test set the first half of
+2026. We remove the three days before each boundary so that copies of one story do not fall on both sides. The news
+texts are copyrighted and we cannot share them. The repository has the code from cleaning to evaluation (not the
+scrapers), the labeling prompt, the metrics of every run and a sample of 990 KAP pairs labeled by Claude, with their
+disclosure numbers.
 
 \section{Method}
-\textbf{Input.} Each example is the sentence pair (company name, text), so that one item can receive
-different labels for different companies; texts are truncated to 256 tokens.
+\textbf{Input.} The encoders read the company name and the text as a sentence pair, cut to 256 tokens. The same text
+can therefore get different answers for different companies.
 
-\textbf{Baseline.} TF-IDF over word 1--2-grams and character 3--5-grams (200\,k features each) with
-class-weighted logistic regression; $C$ is chosen on the validation macro-F1.
+\textbf{Baseline.} TF-IDF over word 1--2-grams and character 3--5-grams (at most 200,000 features each), with the
+company name put in front of the text, and class-weighted logistic regression. We chose $C=4$ on the validation set
+for KAP+news.
 
-\textbf{Encoders.} We fine-tune BERTurk \cite{schweter2020berturk}, multilingual XLM-R base
-\cite{conneau2020xlmr}, FinTurkBERT \cite{finturkbert2026} (BERTurk further pretrained on about 1\,GB of
-Turkish financial text, whose three-class head we replace), and FinBERTurk, our own variant: BERTurk further
-pretrained with masked language modeling \cite{gururangan2020dapt} on 108,876 KAP and finance-news documents
-published \emph{before the validation period} (47.1\,M tokens, 128-token blocks, batch 64, learning rate
-$5\cdot10^{-5}$, 9,066 steps $\approx$ 1.55 epochs, 6\,h on a T4 GPU; MLM loss 1.44$\rightarrow$1.25).
-All encoders use AdamW (learning rate $2\cdot10^{-5}$, batch 32, 4 epochs, 10\,\% warm-up), class-weighted
-cross-entropy, and the epoch with the best validation macro-F1; BERTurk, FinBERTurk and FinTurkBERT are run
-with three seeds.
+\textbf{Encoders.} We fine-tune BERTurk \cite{schweter2020berturk}, the multilingual XLM-R base \cite{conneau2020xlmr},
+FinTurkBERT with a new two-class head, and our own FinBERTurk. For FinBERTurk we continued the masked language
+modeling of BERTurk on 108,876 KAP and finance-news documents (47.1\,M tokens), all published before the validation
+period. This took 9,066 steps, about six hours on a Kaggle T4, and the loss went from 1.44 to 1.25.
 
-\textbf{Evaluation.} We report accuracy and macro-F1 (classes are imbalanced) on the test period, for KAP,
-news and all pairs, and test differences between models on the same examples with a paired bootstrap
-(10,000 resamples) and McNemar's test.
+\textbf{Training.} All encoders use AdamW with learning rate $2\cdot10^{-5}$, batch size 32, four epochs, 10\,\% warm-up
+and class-weighted cross-entropy. We keep the epoch with the best validation macro-F1. We ran three seeds for each
+model except XLM-R, which has one.
+
+\textbf{Evaluation.} About three quarters of KAP test pairs are positive, so we report macro-F1 next to accuracy.
+Models are compared on the same test pairs with a paired bootstrap (10,000 resamples) and McNemar's test, using the
+seed-42 runs.
 
 \section{Experiments and Results}
-\subsection{Main results and ablation}
-Table~\ref{tab:main} shows the results. Every fine-tuned encoder beats the baseline; BERTurk trained on KAP
-and news gains 0.050 macro-F1 over TF-IDF overall ($p<0.001$, Table~\ref{tab:sig}). The Turkish-specific
-encoder beats multilingual XLM-R by 0.019 ($p<0.001$). The ablation shows that news training data is
-decisive for news (BERTurk 0.837$\rightarrow$0.922; TF-IDF 0.492$\rightarrow$0.874) but makes no
-significant difference on KAP for any model: disclosures form their own register, while models trained on
-disclosures transfer poorly to news. BERTurk transfers much better than TF-IDF (0.837 vs.\ 0.492 on news).
-
 \begin{table}[t]
-\caption{Test macro-F1 (accuracy for all pairs); mean $\pm$ std over 3 seeds where given}
+\caption{Test macro-F1 (accuracy for all pairs); mean $\pm$ std over 3 seeds; rows without $\pm$ are single runs}
 \label{tab:main}
 \centering
 \footnotesize
@@ -206,50 +206,74 @@ XLM-R: K+N vs.\ KAP & +.062 [.051, .073] & $<$.001 \\
 \centering
 \includegraphics[width=\textwidth]{figures/attributions.png}
 \caption{Integrated-Gradients attributions of BERTurk (K+N) for two KAP test disclosures; blue pushes
-towards positive, red towards negative. The first box is the company name (first input segment).}
+towards positive, red towards negative. The first box is the company name (first input segment). The explained model is a separate seed-42 training run (test macro-F1 .922).}
 \label{fig:attr}
 \end{figure*}
 
-\subsection{Domain-adaptive pretraining}
-Our FinBERTurk does not improve over BERTurk ($-0.004$, $p=0.18$), although its MLM loss on financial text
-dropped. FinTurkBERT, pretrained on a larger financial corpus, is the best model on KAP (0.940) with a small,
-borderline-significant gain ($+0.012$, $p=0.046$; McNemar $p=0.077$) and equal overall. Used without our
-labels (positive vs.\ negative probability of its own head) it reaches only 0.818 and calls 99\,\% of
-disclosures neutral; fine-tuning on our labels adds 0.104. The company-level labels, not further
-pretraining, drive performance.
+\subsection{Baseline, encoders and ablation}
+With KAP and news in training, BERTurk is 0.050 above TF-IDF (Tables~\ref{tab:main} and \ref{tab:sig}). It also beats
+XLM-R by 0.019, so a Turkish model was the better choice here. Still, 0.875 is a good score for TF-IDF, which does not need a GPU.
 
-\subsection{Price validation}
-We test whether labels reflect market reactions with an event study \cite{mackinlay1997event}: abnormal
-return is the stock return minus the BIST~100 return, and day 0 is the first close after publication.
-For KAP, pairs labeled positive are followed by a two-day abnormal return of +0.34\,pp and negative ones by
-$-1.38$\,pp (Welch $t=11.5$) with almost no difference on the day before; BERTurk's test predictions show
-the same split (+0.36 vs.\ $-0.97$\,pp, $t=3.7$). For news the link is weak: a difference already exists on
-the day before publication (stories reporting a price move, coarse timestamps), and there is none in the
-test period.
+For the ablation we trained the same models on KAP only. TF-IDF trained this way does badly on news (0.492). BERTurk trained on the same KAP data gets 0.837 on news, and adding news brings it to 0.922. On the KAP test
+set, adding news makes no significant difference for TF-IDF ($p=0.83$) or XLM-R ($p=0.70$). BERTurk moves from 0.918 to
+0.927, and all three seeds improve, but we did not run the paired test for this comparison.
 
-\subsection{Error analysis and attributions}
-BERTurk errs on 7.1\,\% of test pairs (TF-IDF: 11.8\,\%) and is well calibrated (2.7\,\% errors above
-0.95 confidence). Among disclosure types, financial reports, which require reading numbers, are the hardest.
-Many of the most confident errors are label or matching noise: basketball results matched to sponsor
-companies (T\"urk Telekom, Anadolu Efes), a sector association matched to an insurer, buybacks labeled
-negative. Integrated Gradients \cite{sundararajan2017ig} (Fig.~\ref{fig:attr}) shows that the model uses
-content cues (``negatiftir'' in a rating outlook, percentage changes) but also a strong \emph{company prior}
-learned from the label distribution; in the Karsan example the name and a revenue increase outweigh the
-rest of a report labeled negative. The baseline's top n-grams are similarly meaningful (``zarardan k\^ara
-ge\c{c}i\c{s}'', ``iptal'', ``soru\c{s}turma'') next to spurious, period-specific words.
+\subsection{Extra pretraining did not help}
+We expected FinBERTurk to be the best model, but the difference from BERTurk is $-0.004$ ($p=0.18$). We think the reason is that BERTurk already knows enough news-like Turkish, and that 12,000 labeled
+examples are enough to learn the rest. FinTurkBERT has the best KAP score (0.940), but this gain is borderline:
+$p=0.046$ with the bootstrap and $0.077$ with McNemar's test. Without our labels, FinTurkBERT gets 0.818 when
+we compare its positive and negative probabilities, and its own first choice is neutral for 99\,\% of the
+disclosures. Fine-tuning it on our labels adds 0.104.
+
+\subsection{Do the labels follow prices?}
+To answer our first question we run an event study \cite{mackinlay1997event}: the abnormal return is the stock
+return minus the BIST~100 return, and day 0 is the first close after publication. Over all KAP pairs, the two-day
+abnormal return is $+0.34$ points after a positive label and $-1.38$ after a negative one (Welch $t=11.5$). On the test
+set, BERTurk's predictions for KAP give $+0.36$ and $-0.97$ ($t=3.7$). However, in the test set the two groups already
+differ on the day \emph{before} publication ($+0.08$ and $-0.48$), so part of the information may have been known
+earlier.
+
+For news we find no such relation in the test period: $-0.14$ after positive and $-0.12$ after negative labels
+($p=0.87$). Over the whole period there is a small gap, but a similar gap exists the day before. Many news stories
+report a price move that has already happened. So we see a relation with prices for disclosures, but we could not show one for news.
+
+\subsection{Errors}
+BERTurk is wrong on 7.1\,\% of test pairs and TF-IDF on 11.8\,\%. We read the errors that the model was most sure about,
+and several are our own mistakes from the matching step. ``Be\c{s}ikta\c{s} GA\.{I}N, T\"urk Telekom'a ma\u{g}lup!'' is
+a basketball result, but it was matched to T\"urk Telekom and labeled positive because the team won. News about the
+insurance association T\"urkiye Sigorta Birli\u{g}i was matched to the company T\"urkiye Sigorta. Other errors are label
+errors, such as two buyback notices of Logo labeled negative.
+
+We also looked at the probabilities. When the model gives its answer a probability above 0.975, which it
+does for 85\,\% of the pairs, it is wrong 2.7\,\% of the time. Between 0.90 and 0.975 it is wrong 23.5\,\% of the time,
+so it is overconfident there.
+
+\subsection{What the model looks at}
+We computed Integrated Gradients \cite{sundararajan2017ig} for nine KAP test disclosures. The model does use content:
+in the Petkim example of Fig.~\ref{fig:attr}, ``negatiftir'' (is negative) in the rating outlook is one of the
+strongest words. But in most of the nine, the company name is among the strongest words as well. In the Karsan
+report the name and the revenue increase push the model to positive, although the label is negative. We think the model has learned which companies usually get good labels.
+
 \section{Discussion and Limitations}
-Our labels come from an LLM, not from experts or prices: the two LLMs agree on direction but differ on
-what is neutral, so the binary task partly inherits the labeler's threshold. Company matching by name
-introduces noise (sports clubs, name clashes) and the company prior means that a model may reproduce how a
-company is usually covered rather than read the item. The price link holds for disclosures but not for news
-in the test period, and the test window covers only six months; none of this is a trading strategy. News
-starts in October 2023, later than KAP, and its texts are copyrighted, which limits redistribution.
+The main limitation is that our test labels come from the same language model as our training labels. A macro-F1 of
+0.924 means that BERTurk agrees with Qwen, not that it agrees with a financial expert. The agreement
+between two language models and the KAP price result support the labels, but a hand-labeled test set would be a
+stronger check, and we leave it as future work.
+
+There are other limits. Matching by name confuses companies with sports teams and associations. The company-name
+shortcut means the model may fail when a company with a good record publishes bad news. The binary task leaves out
+neutral items, which are 68\,\% of the labeled pairs, so a real product would first need a step that filters them. The
+test period is six months, XLM-R has a single seed, and nothing here is a trading strategy.
+
+If we started again, we would filter out sports news before labeling, and we would try hiding the company name
+in part of the training examples to see how much of the score depends on it.
 
 \section{Conclusion}
-We built a Turkish, company-level dataset of KAP disclosures and news, labeled it at scale with LLMs and
-validated the labels against each other and against stock prices. Fine-tuned Turkish encoders reach
-0.92--0.94 macro-F1, clearly above a TF-IDF baseline; news data is needed for news, and our labels matter
-more than further financial pretraining. Code: \url{https://github.com/Simittin/dlproject}.
+We built a Turkish dataset in which every label belongs to a text and a company, and trained models on it. A
+fine-tuned BERTurk is clearly better than TF-IDF, news has to be in the training data if the model will be used on
+news, and our extra pretraining did not improve the results. Disclosures and prices move together in our
+data; for news we could not show it. The next step is a hand-labeled test set. Code:
+\url{https://github.com/Simittin/dlproject}.
 
 \bibliographystyle{IEEEtran}
 \bibliography{references}
