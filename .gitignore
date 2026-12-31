@@ -55,3 +55,6 @@ venv/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Project video (recordings, transcript, edits) - not committed
+video/
